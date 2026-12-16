@@ -15,7 +15,7 @@ The Troop has built a shed at the Bolton Transfer Station for the purpose of sor
 
 The local schedules, supplies, access, and sorting procedures below come from the 2013 handbook and require confirmation with the coordinator and town.
 
-The 2013 handbook described redeemable bottles and cans as the Troop's sole source of funds, used for camping, equipment, and advancement materials. Ask troop leaders whether the program and its funding arrangements are current.
+Collecting and redeeming bottles and cans is the Troop's primary fundraising activity.
 
 
 <a id="figuring-out-when-it-s-your-turn"></a>

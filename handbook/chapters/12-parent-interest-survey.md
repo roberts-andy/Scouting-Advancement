@@ -61,7 +61,6 @@ Expressing interest does not itself authorize overnight participation, driving, 
 ### Special Program Assistance
 
 - [ ] Service project supervision
-- [ ] Bolton Fair fundraising activities
 - [ ] Maintenance of equipment (with the Scout Quartermaster)
 - [ ] Bottles & Cans supervision/transportation
 - [ ] Fundraising sales

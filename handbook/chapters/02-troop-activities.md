@@ -103,11 +103,9 @@ Service to the community is important to our Troop. Examples include local trail
 
 ## Fundraising
 
-Fundraising is a necessary activity to our Troop: the funds raised by the Scouts help to pay for supplies, equipment, camp site fees, training and training materials, and advancement and related materials. Rather than door-to-door fundraising or seasonal activities (selling cookies, for example), Troop 1 raises money by doing the following:
+Fundraising is a necessary activity to our Troop: the funds raised by the Scouts help to pay for supplies, equipment, camp site fees, training and training materials, and advancement and related materials.
 
-- Bottles and Cans - The Troop's primary fundraising activity is collecting and redeeming bottles and cans. We collect returnable bottles and cans and sort them at the Troop's sorting shed at the Bolton Transfer Station. Periodically, sorted bottles and cans are hauled to a redemption center in Worcester. "Bottle and cans" is the Troop's sole source of funds, and it requires participation by all Scouts and parents in order to be successful. An entire chapter is devoted to this process. See 10. Bottles and Cans
-
-- Bolton Fair - The Troop assists the Bolton Fair Committee with setup and teardown.
+The Troop's primary fundraising activity is collecting and redeeming bottles and cans. We collect returnable bottles and cans and sort them at the Troop's sorting shed at the Bolton Transfer Station. Periodically, sorted bottles and cans are hauled to a redemption center in Worcester. The activity requires participation by all Scouts and parents in order to be successful. An entire chapter is devoted to this process. See 10. Bottles and Cans.
 
 
 <a id="youth-safety"></a>

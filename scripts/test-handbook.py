@@ -176,16 +176,16 @@ def check():
         missing = expected - actual
         replacements = {
             42: Counter(),
-            43: Counter({"auto": 1, "cinematography": 1, "communications": 1, "computers": 1}),
+            43: Counter({"auto": 1, "bolton": 1, "cinematography": 1, "communications": 1, "computers": 1, "fair": 1, "fundraising": 1, "activities": 1}),
             44: Counter({"lore": 1, "medicine": 1, "motor": 1, "boating": 1}),
         }
         missing -= replacements[number]
         assert not missing, f"Survey page {number} missing words: {missing}"
-    print("PASS: survey fields and choices retained apart from documented name updates.")
+    print("PASS: survey fields and choices retained apart from documented updates and removals.")
 
     required = {
         "01-introduction": ["Scouting America", "seven ranks", "As an American", "First Parish of Bolton is Troop 1's chartered organization", "Tuesdays during the school year from 7:00 to 8:30 PM in Davis Hall", "Scouts learn from the example set by their adult leaders"],
-        "02-troop-activities": ["two registered adult leaders age 21", "liquid fuels must not be used to start fires", "Summit Bechtel Reserve", "outdoor trips once a month during the school year", "two one-week summer camp opportunities each year: Treasure Valley and Camp Wanocksett", "Adults staying overnight at a Scouts BSA activity must have qualifying adult registration", "Catamount Lodge in Heart of New England Council", "have completed ILST", "ages 13 through 17 on the first day", "Parts A, B, and C", "unit leader recommendation", "2013 handbook described most trip fees", "Current trip fees, subsidies, payment arrangements, and refunds remain to be confirmed"],
+        "02-troop-activities": ["two registered adult leaders age 21", "liquid fuels must not be used to start fires", "Summit Bechtel Reserve", "outdoor trips once a month during the school year", "two one-week summer camp opportunities each year: Treasure Valley and Camp Wanocksett", "Adults staying overnight at a Scouts BSA activity must have qualifying adult registration", "Catamount Lodge in Heart of New England Council", "have completed ILST", "ages 13 through 17 on the first day", "Parts A, B, and C", "unit leader recommendation", "primary fundraising activity is collecting and redeeming bottles and cans", "2013 handbook described most trip fees", "Current trip fees, subsidies, payment arrangements, and refunds remain to be confirmed"],
         "03-troop-organization": ["Quinapoxet District, Heart of New England Council", "Scout Life", "First Parish of Bolton is Troop 1's chartered organization"],
         "04-expectations-of-the-scouts": ["assistant patrol leader is not", "alternative does not apply to Eagle", "Scouts develop their duty to God", "ILST helps Scouts understand their troop leadership roles", "national prerequisite for Scouts BSA members attending NYLT"],
         "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook", "each Tuesday during the school year from 7 PM to 8:30 PM in Davis Hall", "cancelled if schools are closed for a holiday or due to inclement weather", "visitors interested in learning more about the troop", "the Scouts clean up the area"],
@@ -193,7 +193,7 @@ def check():
         "07-scout-advancement": ["Scout rank does not require one", "not a retest", "review their progress"],
         "08-troop-administration": ["more than 72 hours", "prohibits youth drivers", "4.2.1.2", "whose Scout needs assistance with activity fees or required gear", "All inquiries are kept in strict confidence", "Current trip fees, payment arrangements, subsidies, and refunds remain to be confirmed", "registered female adult leader"],
         "09-troop-policies-and-procedures": ["Scout spirit is not measured by counting attendance", "two-year youth age-gap rule"],
-        "10-bottles-and-cans": ["two registered adult leaders age 21", "Forbush Mill Road"],
+        "10-bottles-and-cans": ["two registered adult leaders age 21", "Forbush Mill Road", "primary fundraising activity"],
         "11-parental-involvement": ["qualifying adult registration", "separate application"],
         "12-parent-interest-survey": ["American Indian Culture", "Health Care Professions", "Digital Technology"],
     }
@@ -202,6 +202,12 @@ def check():
         text = " ".join("".join(part) for part in document.pages.values())
         for phrase in phrases:
             assert phrase in text, f"{name}: revised content missing: {phrase}"
+    for path in CHAPTERS.glob("*.md"):
+        text = path.read_text(encoding="utf-8").lower()
+        assert "sole source of funds" not in text and "bolton fair" not in text, path
+        document = documents[path.with_suffix(".html")]
+        rendered = " ".join("".join(part) for part in document.pages.values()).lower()
+        assert "sole source of funds" not in rendered and "bolton fair" not in rendered, path
     contact_url = "https://www.troopwebhost.org/Troop1Bolton/Index.htm"
     for name in ("01-introduction", "02-troop-activities", "08-troop-administration",
                  "09-troop-policies-and-procedures", "10-bottles-and-cans"):
