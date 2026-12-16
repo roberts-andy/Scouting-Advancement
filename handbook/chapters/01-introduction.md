@@ -20,14 +20,16 @@ This Handbook helps the Scouts and parents of Troop 1 understand how their Troop
 
 This handbook supplements Scouting America guidelines as they apply to the Troop; it does not replace the Scouts BSA Handbook, Guide to Advancement, Guide to Safe Scouting, or other national publications.
 
-This draft has not been approved by the Troop Committee. Ask troop leaders for current trip, camp, and contact information. If this handbook conflicts with Scouting America policy, the national policy takes precedence; bring the discrepancy to the Troop Committee Chair.
+This draft has not been approved by the Troop Committee. Contact troop leaders through [Troop 1 on TroopWebHost](https://www.troopwebhost.org/Troop1Bolton/Index.htm) for current trip and camp information. If this handbook conflicts with Scouting America policy, the national policy takes precedence; bring the discrepancy to the Troop Committee Chair.
 
 
 <a id="about-scouting-and-troop-1"></a>
 
 ## About Scouting and Troop 1
 
-The original 2013 handbook recorded the following troop history and arrangements, which need local confirmation: Troop 1 was originally organized in 1920 and reorganized in March 1981 by Scoutmaster Wesley H. Durant, Jr. It identified First Parish of Bolton at 673 Main Street as the charter organization, the Rev. Richard F. Jones as its leader, Davis Hall as the Tuesday 7:00-8:30 PM meeting place during the school year, and Paul Casco as Scoutmaster. It also reported that more than 40 million boys had been Scouts and described the organization as the world's largest non-military youth organization; those figures and comparison have not been verified for a current edition. Ask troop leaders for the current charter partner, meeting arrangements, and leadership.
+First Parish of Bolton is Troop 1's chartered organization. The troop meets Tuesdays from 7:00 to 8:30 PM in Davis Hall at First Parish of Bolton.
+
+The original 2013 handbook recorded the following history and arrangements, which need local confirmation: Troop 1 was originally organized in 1920 and reorganized in March 1981 by Scoutmaster Wesley H. Durant, Jr. It identified the Rev. Richard F. Jones as First Parish's leader, said meetings were held during the school year, and named Paul Casco as Scoutmaster. It also reported that more than 40 million boys had been Scouts and described the organization as the world's largest non-military youth organization; those figures and comparison have not been verified for a current edition. Ask troop leaders about the troop's history, meeting calendar, and current leadership.
 
 
 <a id="program-goals"></a>

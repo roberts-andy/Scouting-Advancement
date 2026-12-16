@@ -48,7 +48,7 @@ For details, consult the [national high-adventure bases](https://www.scouting.or
 
 ### Trip Announcement, Sign-up, and Fees
 
-Ask troop leaders for the current campout schedule and calendar.
+Ask troop leaders through [Troop 1 on TroopWebHost](https://www.troopwebhost.org/Troop1Bolton/Index.htm) for the current campout schedule and calendar.
 
 Scouts and interested parents are requested to commit to attending camping trips two meetings prior to the trip's scheduled date. We understand plans change, but without a timely commitment, obtaining an accurate headcount for planning purposes (arranging food, transportation, a sufficient number of adult leaders, and so on) is difficult.
 

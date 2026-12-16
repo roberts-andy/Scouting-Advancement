@@ -184,11 +184,11 @@ def check():
     print("PASS: survey fields and choices retained apart from documented name updates.")
 
     required = {
-        "01-introduction": ["Scouting America", "seven ranks", "As an American"],
+        "01-introduction": ["Scouting America", "seven ranks", "As an American", "First Parish of Bolton is Troop 1's chartered organization", "Tuesdays from 7:00 to 8:30 PM in Davis Hall"],
         "02-troop-activities": ["two registered adult leaders age 21", "liquid fuels must not be used to start fires", "Summit Bechtel Reserve"],
-        "03-troop-organization": ["Heart of New England Council", "Scout Life"],
+        "03-troop-organization": ["Heart of New England Council", "Scout Life", "First Parish of Bolton is Troop 1's chartered organization"],
         "04-expectations-of-the-scouts": ["assistant patrol leader is not", "alternative does not apply to Eagle"],
-        "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook"],
+        "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook", "each Tuesday from 7 PM to 8:30 PM in Davis Hall", "confirm the current calendar, cancellation rule, and visitor arrangements"],
         "06-troop-committee": ["Safeguarding Youth training", "annually"],
         "07-scout-advancement": ["Scout rank does not require one", "not a retest"],
         "08-troop-administration": ["more than 72 hours", "prohibits youth drivers", "4.2.1.2"],
@@ -202,6 +202,10 @@ def check():
         text = " ".join("".join(part) for part in document.pages.values())
         for phrase in phrases:
             assert phrase in text, f"{name}: revised content missing: {phrase}"
+    contact_url = "https://www.troopwebhost.org/Troop1Bolton/Index.htm"
+    for name in ("01-introduction", "02-troop-activities", "08-troop-administration",
+                 "09-troop-policies-and-procedures", "10-bottles-and-cans"):
+        assert contact_url in documents[CHAPTERS / f"{name}.html"].links, f"{name}: missing contact link"
     for path in html_files:
         assert "Revision in progress" in path.read_text(encoding="utf-8"), f"{path}: missing draft notice"
     print("PASS: key policy and editorial updates and draft notices appear in generated pages.")

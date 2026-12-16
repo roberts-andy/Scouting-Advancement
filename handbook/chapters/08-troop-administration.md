@@ -109,7 +109,7 @@ For certain activities, the individual in charge of the trip must submit to the 
 
 The 2013 handbook required this information one week in advance for a Tour Permit. Confirm current forms, approvals, privacy practices, and deadlines with Heart of New England Council and troop leaders.
 
-Ask troop leaders for the current event signup process.
+Ask troop leaders through [Troop 1 on TroopWebHost](https://www.troopwebhost.org/Troop1Bolton/Index.htm) for the current event signup process.
 
 
 <a id="driving-rules-and-regulations"></a>

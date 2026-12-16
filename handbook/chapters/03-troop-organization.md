@@ -61,7 +61,7 @@ Council responsibilities include:
 
 ## Chartering Organization
 
-Scouts BSA troops generally partner with a chartered organization; Scouting America also describes council-sponsored units. The 2013 handbook identified First Parish of Bolton as Troop 1's charter partner, providing meeting and equipment-storage facilities and support for the Scouts. Ask troop leaders to confirm the current partner and facilities.
+First Parish of Bolton is Troop 1's chartered organization. The 2013 handbook described the parish as providing meeting and equipment-storage facilities and support for the Scouts; ask troop leaders to confirm the current facilities. Scouting America also describes council-sponsored units.
 
 
 <a id="troop-structure"></a>

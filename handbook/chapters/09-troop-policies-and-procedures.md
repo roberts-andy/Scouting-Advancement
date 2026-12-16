@@ -38,7 +38,7 @@ The primary means of communicating information to Scouts and parents are:
 
 - Email
 
-- The troop website, if available; ask troop leaders for its current address
+- [Troop 1 on TroopWebHost](https://www.troopwebhost.org/Troop1Bolton/Index.htm) for contacting troop leaders
 
 
 <a id="page-31"></a>
@@ -50,7 +50,7 @@ The primary means of communicating information to Scouts and parents are:
 
 ### Troop website
 
-The 2013 handbook described a troop website with the following information. Ask troop leaders which resources and address are current:
+Use [Troop 1 on TroopWebHost](https://www.troopwebhost.org/Troop1Bolton/Index.htm) to contact troop leaders. The 2013 handbook described a troop website with the following information; ask leaders which resources are currently available:
 
 - Information about upcoming Troop campouts and activities
 

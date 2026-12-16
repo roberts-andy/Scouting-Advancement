@@ -22,7 +22,7 @@ The 2013 handbook described redeemable bottles and cans as the Troop's sole sour
 
 ## Figuring Out when it's Your Turn
 
-Ask troop leaders for the current sorting and hauling schedule.
+Ask troop leaders through [Troop 1 on TroopWebHost](https://www.troopwebhost.org/Troop1Bolton/Index.htm) for the current sorting and hauling schedule.
 
 
 <a id="before-you-go"></a>
