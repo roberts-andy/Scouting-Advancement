@@ -89,7 +89,7 @@ Scouting offers merit badges in many areas of interest. See the [official merit 
 - National Youth Leadership Training - The 2013 handbook called the local course Rover Scout Training. Consult [national youth training](https://www.scouting.org/training/youth/) and ask troop leaders or the council about current dates, eligibility, selection, and fees.
 
 - The Order of the Arrow -- The Order of the Arrow (OA) is Scouting's honor society for camping and service. Youth eligibility includes rank, camping, leader approval, and election requirements; see [OA membership](https://noac.oa-scouting.org/about/membership). <a id="page-12"></a>
-The 2013 handbook named Grand Monadnock Lodge #309; ask the council to confirm the troop's current lodge and chapter.
+Troop 1 is affiliated with Catamount Lodge in Heart of New England Council; ask troop leaders or the council to confirm the current chapter. The 2013 handbook named Grand Monadnock Lodge #309.
 
 
 <a id="service-to-the-community"></a>

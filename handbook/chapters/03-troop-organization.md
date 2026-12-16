@@ -29,7 +29,7 @@ Scouting America maintains four [national high-adventure bases](https://www.scou
 
 ## Local Council - Heart of New England Council
 
-Troop 1 is in Heart of New England Council. The 2013 handbook identified the former Nashua Valley Council and Massasoit District; ask troop leaders or the council to confirm the current district, office, and Scout Shop arrangements.
+Troop 1 is in Quinapoxet District, Heart of New England Council. The 2013 handbook identified the former Nashua Valley Council and Massasoit District; ask troop leaders or the council to confirm current office and Scout Shop arrangements.
 
 The local council administers the Scouting program within its geographical boundaries. Like the National Council, it is led by volunteers, with administration performed by professional Scouters.
 

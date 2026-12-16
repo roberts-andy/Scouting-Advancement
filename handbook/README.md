@@ -1,7 +1,7 @@
 # Bolton Troop 1 Handbook
 
 **A Guide for Scouts and Parents**\
-Troop 1, Bolton, Massachusetts - Scouting America, Heart of New England Council
+Troop 1, Bolton, Massachusetts - Scouting America, Heart of New England Council, Quinapoxet District
 
 > **Revision in progress, not an approved troop handbook.** Based on the September 2013 handbook, this draft includes selected national-policy and editorial updates. Local practices, dates, fees, contacts, and other details still require troop confirmation. Before use, check [current Scouting safety guidance](https://www.scouting.org/health-and-safety/gss/) and [advancement resources](https://www.scouting.org/resources/guide-to-advancement/) and consult troop leaders.
 
