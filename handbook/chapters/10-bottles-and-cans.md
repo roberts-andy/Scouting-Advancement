@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
+> **Revised handbook; policy review is ongoing.** Publication does not establish committee approval. Based on the September 2013 edition; local details still need confirmation. See the [unresolved-items appendix](12-unresolved-items.md#unresolved-items), current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance, and troop leaders.
 
 <a id="page-37"></a>
 

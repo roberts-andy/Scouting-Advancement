@@ -9,7 +9,7 @@ foreach ($marker in @('<!-- HANDBOOK -->', '<!-- NAVIGATION -->', '<!-- ASSET-PR
 $landing = Get-Item (Join-Path $handbook 'README.md')
 $chapters = @(Get-ChildItem (Join-Path $handbook 'chapters') -Filter '*.md' -File | Sort-Object Name)
 if ($chapters.Count -ne 12) {
-    throw "Expected 12 chapter and survey Markdown files; found $($chapters.Count)."
+    throw "Expected 11 chapters and the unresolved-items appendix; found $($chapters.Count) files."
 }
 $landingMarkdown = Get-Content $landing.FullName -Raw
 $tocPattern = '(?m)^(?<indent> *)- \[(?<label>[^\]]+)\]\(chapters/(?<file>[^#]+)\.md#(?<anchor>[^)]+)\)'
@@ -46,7 +46,7 @@ foreach ($file in @($landing) + $chapters) {
     if ($file.FullName -eq $landing.FullName) {
         $body = [regex]::Replace($body, '(href="chapters/[^"#]+)\.md(?=[#"])', '$1.html')
         $target = Join-Path $handbook 'index.html'
-        $title = 'Bolton Troop 1 Handbook - Revision in Progress'
+        $title = 'Bolton Troop 1 Handbook - Revised Edition'
         $assetPrefix = ''
         $handbookHome = './'
         $chapterPrefix = 'chapters/'

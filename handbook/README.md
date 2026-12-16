@@ -3,7 +3,7 @@
 **A Guide for Scouts and Parents**\
 Troop 1, Bolton, Massachusetts - Scouting America, Heart of New England Council, Quinapoxet District
 
-> **Revision in progress, not an approved troop handbook.** Based on the September 2013 handbook, this draft includes selected national-policy and editorial updates. Local practices, dates, fees, contacts, and other details still require troop confirmation. Before use, check [current Scouting safety guidance](https://www.scouting.org/health-and-safety/gss/) and [advancement resources](https://www.scouting.org/resources/guide-to-advancement/) and consult troop leaders.
+> **Revised handbook; policy review is ongoing.** Based on the September 2013 edition, this publication includes selected policy and editorial updates. Publication does not establish committee approval. Local details still require confirmation; see the [unresolved-items appendix](chapters/12-unresolved-items.md#unresolved-items), current [safety guidance](https://www.scouting.org/health-and-safety/gss/) and [advancement resources](https://www.scouting.org/resources/guide-to-advancement/), and troop leaders.
 
 [Site home](../) | [Original PDF (44 pages)](source/bolton-troop-1-handbook-2013.pdf) | [Markdown contents](./README.md) | [Conversion and hosting notes](../README.md)
 
@@ -119,10 +119,8 @@ The linked contents below replace the printed contents on PDF pages 2-4. Page ma
   - [Before You Leave](chapters/10-bottles-and-cans.md#before-you-leave)
   - [Hauling](chapters/10-bottles-and-cans.md#hauling)
 - [11. Parental Involvement](chapters/11-parental-involvement.md#parental-involvement)
-- [Interest Survey for Parents of Troop 1 Bolton](chapters/12-parent-interest-survey.md#interest-survey-for-parents-of-troop-1-bolton)
-  - [Personal Information](chapters/12-parent-interest-survey.md#personal-information)
-  - [Ways You Want to Help](chapters/12-parent-interest-survey.md#ways-you-want-to-help)
-    - [General Activities](chapters/12-parent-interest-survey.md#general-activities)
-    - [Special Program Assistance](chapters/12-parent-interest-survey.md#special-program-assistance)
-    - [Scouting Skills Instruction](chapters/12-parent-interest-survey.md#scouting-skills-instruction)
-    - [Merit Badge Counseling](chapters/12-parent-interest-survey.md#merit-badge-counseling)
+- [Appendix: Unresolved Items](chapters/12-unresolved-items.md#unresolved-items)
+  - [General and troop organization](chapters/12-unresolved-items.md#general-and-troop-organization)
+  - [Activities, leadership and records](chapters/12-unresolved-items.md#activities-leadership-and-records)
+  - [Safety and troop policies](chapters/12-unresolved-items.md#safety-and-troop-policies)
+  - [Bottles and cans](chapters/12-unresolved-items.md#bottles-and-cans)

@@ -104,7 +104,9 @@ def check():
     assert len(source) == 45 and not source[-1].strip(), "Expected 44 source pages"
 
     markdown_files = sorted(CHAPTERS.glob("*.md"))
-    assert len(markdown_files) == 12, "Expected eleven chapters and the parent survey"
+    assert len(markdown_files) == 12, "Expected eleven chapters and an appendix"
+    assert not (CHAPTERS / "12-parent-interest-survey.md").exists()
+    assert not (CHAPTERS / "12-parent-interest-survey.html").exists()
     contents = (HANDBOOK / "README.md").read_text(encoding="utf-8")
     toc_entries = re.findall(
         r"(?m)^( +)- \[[^\]]+\]\(chapters/([^#]+)\.md#([^)]+)\)",
@@ -150,8 +152,7 @@ def check():
     assert "Mount Monadnock" in "".join(
         "".join(part) for part in documents[CHAPTERS / "02-troop-activities.html"].pages.values()
     ), "Geographical reference removed"
-    assert sum(doc.tables for doc in documents.values()) == 1, "Survey contact table missing"
-    assert set(pages) == {1, *range(5, 45)}, "Source page markers missing"
+    assert set(pages) == {1, *range(5, 42)}, "Source page markers missing"
 
     for number in range(5, 42):
         lines = source[number - 1].splitlines()
@@ -177,21 +178,18 @@ def check():
             assert overlap >= 0.30, f"Insufficient source overlap on revised page {number}: {overlap:.2f}"
     print("PASS: unchanged source pages match; revised body pages retain source context.")
 
-    survey_md = (CHAPTERS / "12-parent-interest-survey.md").read_text(encoding="utf-8")
-    survey = documents[CHAPTERS / "12-parent-interest-survey.html"]
-    survey_text = " ".join("".join(part) for part in survey.pages.values())
-    for text in (survey_md, survey_text):
-        for phrase in ("Preferred email", "Phone", "favorite hobbies and activities", "favorite sports",
-                       "Campouts (attend)", "Troop Committee membership", "First aid", "Outdoor cooking",
-                       "Merit badges or counseling interests", "Additional interests", "Print this page",
-                       "this site does not collect or submit personal information", "separate application"):
-            assert phrase in text, f"Printable survey missing: {phrase}"
-        for phrase in ("Phone (days)", "Phone (nights)", "Cell Phone", "Home E-mail address",
-                       "Work E-mail address", "American Business", "American Indian Culture"):
-            assert phrase not in text, f"Obsolete survey field or badge list remains: {phrase}"
-    assert "| Address |" not in survey_md, "Postal address should not be requested"
-    assert "https://www.scouting.org/skills/merit-badges/all/" in survey.links
-    print("PASS: printable survey retains volunteering and interests with simplified fields.")
+    appendix = (CHAPTERS / "12-unresolved-items.md").read_text(encoding="utf-8")
+    appendix_html = (CHAPTERS / "12-unresolved-items.html").read_text(encoding="utf-8")
+    audit = (ROOT / "reviews" / "2013-handbook-editorial-audit.md").read_text(encoding="utf-8")
+    unresolved = set(re.findall(
+        r"(?m)^\| ((?:F|C\d\d)-\d\d) \|.*\| (?:Partial|Deferred) —", audit
+    ))
+    for text in (appendix, appendix_html):
+        found = set(re.findall(r"\b(?:F|C\d\d)-\d\d\b", text))
+        assert found == unresolved, f"Appendix coverage mismatch: missing={unresolved-found}, extra={found-unresolved}"
+    for path in html_files:
+        assert "12-parent-interest-survey" not in path.read_text(encoding="utf-8"), f"{path}: survey reference remains"
+    print("PASS: appendix covers all unresolved audit findings; removed survey is absent.")
 
     required = {
         "01-introduction": ["Scouting America", "seven ranks", "As an American", "First Parish of Bolton is Troop 1's chartered organization", "Tuesdays during the school year from 7:00 to 8:30 PM in Davis Hall", "Scouts learn from the example set by their adult leaders"],
@@ -205,7 +203,6 @@ def check():
         "09-troop-policies-and-procedures": ["Scout spirit is not measured by counting attendance", "two-year youth age-gap rule"],
         "10-bottles-and-cans": ["two registered adult leaders age 21", "primary fundraising activity"],
         "11-parental-involvement": ["qualifying adult registration", "separate application"],
-        "12-parent-interest-survey": ["Merit badges or counseling interests", "official merit badge catalog"],
     }
     for name, phrases in required.items():
         document = documents[CHAPTERS / f"{name}.html"]
@@ -274,8 +271,8 @@ def check():
                  "09-troop-policies-and-procedures", "10-bottles-and-cans"):
         assert contact_url in documents[CHAPTERS / f"{name}.html"].links, f"{name}: missing contact link"
     for path in html_files:
-        assert "Revision in progress" in path.read_text(encoding="utf-8"), f"{path}: missing draft notice"
-    print("PASS: key policy and editorial updates and draft notices appear in generated pages.")
+        assert "policy review is ongoing" in path.read_text(encoding="utf-8"), f"{path}: missing review notice"
+    print("PASS: key policy and editorial updates and review notices appear in generated pages.")
 
     for path, document in documents.items():
         check_links(path, document.links, documents)
@@ -329,7 +326,7 @@ def check():
         check_links(path, links, markdown_docs)
     print("PASS: chapter contents, previous/next navigation, and HTML/Markdown links.")
     print("PASS: shared site navigation and stylesheet on every page.")
-    print("PASS: PDF checksum, heading structure, survey tables, and cover.")
+    print("PASS: PDF checksum, heading structure, and cover.")
 
 
 if __name__ == "__main__":
