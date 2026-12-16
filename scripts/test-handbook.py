@@ -184,11 +184,11 @@ def check():
     print("PASS: survey fields and choices retained apart from documented name updates.")
 
     required = {
-        "01-introduction": ["Scouting America", "seven ranks", "As an American", "First Parish of Bolton is Troop 1's chartered organization", "Tuesdays from 7:00 to 8:30 PM in Davis Hall", "Scouts learn from the example set by their adult leaders"],
+        "01-introduction": ["Scouting America", "seven ranks", "As an American", "First Parish of Bolton is Troop 1's chartered organization", "Tuesdays during the school year from 7:00 to 8:30 PM in Davis Hall", "Scouts learn from the example set by their adult leaders"],
         "02-troop-activities": ["two registered adult leaders age 21", "liquid fuels must not be used to start fires", "Summit Bechtel Reserve"],
         "03-troop-organization": ["Heart of New England Council", "Scout Life", "First Parish of Bolton is Troop 1's chartered organization"],
         "04-expectations-of-the-scouts": ["assistant patrol leader is not", "alternative does not apply to Eagle", "Scouts develop their duty to God"],
-        "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook", "each Tuesday from 7 PM to 8:30 PM in Davis Hall", "confirm the current calendar, cancellation rule, and visitor arrangements", "the Scouts clean up the area"],
+        "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook", "each Tuesday during the school year from 7 PM to 8:30 PM in Davis Hall", "cancelled if schools are closed for a holiday or due to inclement weather", "visitors interested in learning more about the troop", "the Scouts clean up the area"],
         "06-troop-committee": ["Safeguarding Youth training", "annually"],
         "07-scout-advancement": ["Scout rank does not require one", "not a retest", "review their progress"],
         "08-troop-administration": ["more than 72 hours", "prohibits youth drivers", "4.2.1.2", "whose Scout needs financial assistance", "registered female adult leader"],

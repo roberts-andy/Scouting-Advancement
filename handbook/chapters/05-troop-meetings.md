@@ -11,9 +11,9 @@
 
 # 5. Troop Meetings
 
-The troop meets each Tuesday from 7 PM to 8:30 PM in Davis Hall of the First Parish of Bolton.
+The troop meets each Tuesday during the school year from 7 PM to 8:30 PM in Davis Hall of the First Parish of Bolton. Meetings are cancelled if schools are closed for a holiday or due to inclement weather.
 
-The 2013 handbook described meetings during the school year, cancellations when schools closed for holidays or inclement weather, and attendance open to troop members, families, and interested visitors. Ask troop leaders to confirm the current calendar, cancellation rule, and visitor arrangements.
+Attendance is open to troop members, including Scouts, adult leaders, committee members, and member families, as well as visitors interested in learning more about the troop.
 
 
 <a id="attendance"></a>

@@ -27,9 +27,9 @@ This draft has not been approved by the Troop Committee. Contact troop leaders t
 
 ## About Scouting and Troop 1
 
-First Parish of Bolton is Troop 1's chartered organization. The troop meets Tuesdays from 7:00 to 8:30 PM in Davis Hall at First Parish of Bolton.
+First Parish of Bolton is Troop 1's chartered organization. The troop meets Tuesdays during the school year from 7:00 to 8:30 PM in Davis Hall at First Parish of Bolton.
 
-The original 2013 handbook recorded the following history and arrangements, which need local confirmation: Troop 1 was originally organized in 1920 and reorganized in March 1981 by Scoutmaster Wesley H. Durant, Jr. It identified the Rev. Richard F. Jones as First Parish's leader, said meetings were held during the school year, and named Paul Casco as Scoutmaster. It also reported that more than 40 million boys had been Scouts and described the organization as the world's largest non-military youth organization; those figures and comparison have not been verified for a current edition. Ask troop leaders about the troop's history, meeting calendar, and current leadership.
+The original 2013 handbook recorded the following history and arrangements, which need local confirmation: Troop 1 was originally organized in 1920 and reorganized in March 1981 by Scoutmaster Wesley H. Durant, Jr. It identified the Rev. Richard F. Jones as First Parish's leader and named Paul Casco as Scoutmaster. It also reported that more than 40 million boys had been Scouts and described the organization as the world's largest non-military youth organization; those figures and comparison have not been verified for a current edition. Ask troop leaders about the troop's history and current leadership.
 
 
 <a id="program-goals"></a>
