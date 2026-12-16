@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-18"></a>
 
@@ -13,7 +13,7 @@
 
 The development of a Scout is a lengthy process and comes about in various ways: from advancing in rank, camping with other Scouts, competing with other Scouts, and from serving in Troop leadership roles. Each of these activities and others contribute to the ongoing development of the Scout's leadership, personality, and character. Throughout his participation in Troop 1, it is expected that each Scout exhibit his evolving leadership and character primarily by his own good example.
 
-While the primary objective of the Troop is to provide a fun, challenging, and rewarding environment in which the scout can learn and apply new skills and grow as a young man, the Troop has certain expectations of all scouts (and, by extension, of the Troop's adult leaders and parent participants). This section attempts to convey the essence of these expectations.
+The Troop aims to provide a fun, challenging, and rewarding environment in which each Scout can learn, apply new skills, and grow. This section describes expectations for Scouts, adult leaders, and parent participants.
 
 
 <a id="scout-spirit"></a>
@@ -27,7 +27,7 @@ The essence of expectations for the Scout is Scout Spirit, which is living to th
 
 ## Participation
 
-The Scout must be willing to give his time, interest, and encouragement. Scouting is not an "as-interested" part time activity. The value of the program to the Scout, and vice versa, is directly dependent on the Scout's degree and continuity of participation. Scouts in Troop 1 are expected to participate in as many Troop Meetings, campouts, service projects, and other Troop activities as their time and other commitments allow. At a minimum, Scouts must participate in 50% of Troop meetings and 50% of Troop activities in order to be eligible to advance in rank.
+Scouts are encouraged to participate in troop meetings, campouts, service projects, and other activities as their circumstances allow. For ranks that require active participation, follow the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), including its alternative when a Scout does not meet a unit's reasonable activity expectations. A blanket 50% attendance threshold is not a condition for all ranks; Scout spirit is not measured by counting attendance.
 
 
 <a id="advancement-2"></a>
@@ -46,9 +46,9 @@ For a Scout to benefit from the Scouting Experience, he must grow, learn, and ma
 
 ## Positions of Responsibility
 
-As part of the Scout's development and advancement in rank beyond First Class, he must serve in positions of responsibility for specified periods during his time with Troop 1. Examples of positions include Patrol Leader, Assistant Patrol Leader, Quartermaster, and others. In this, the Troop relies on the Scout to actively perform his role as part of the junior leadership team. The Scoutmaster may remove a Scout from his position for poor attendance or for not performing his role as needed.
+Star, Life, and Eagle ranks require service in specified positions of responsibility for the period stated in each rank requirement. Examples include patrol leader and quartermaster; assistant patrol leader is not one of the listed qualifying positions for those ranks. Scouts are expected to carry out their responsibilities. Consult the current [rank requirements](https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/) for each rank.
 
-In larger troops there may not be enough "official" positions of responsibility for all Scouts who need to complete the requirement for rank advancement. As such, the Scoutmaster may assign a non-official role or project of responsibility to the Scout, with clearly defined requirements and duration.
+For Star and Life, an approved leadership project may be an alternative to a listed position under the applicable rank requirement. This project alternative does not apply to Eagle.
 
 To help further leadership skills, the Scout might be selected to participate in the Rover Scout Training program. This is a focused scout leadership training course that helps the Scout develop basic leadership skills and use those skills in each of a progression of leadership roles in the Troop.
 
@@ -59,7 +59,7 @@ To help further leadership skills, the Scout might be selected to participate in
 
 Much of the essence of the Scout Oath has to do with service... service to others, to country, to community, and to our environment. Service is essential to a Scout's advancement and it is also an essential element of Scout Spirit and the greater Scouting program. Each Scout is expected to support the Troop and his fellow Scouts in planned and supervised service projects on a regular basis.
 
-Certain ranks require the Scout to perform community services. All service projects must be approved in advance by the Scoutmaster, except as required by a merit badge, in which case it is left to the discretion of the merit badge counselor who also must approve of the service project in advance.
+Certain ranks and merit badges require service. Follow the specific requirement and its approval provisions; consult the Scoutmaster or merit badge counselor before planning a project.
 
 
 <a id="conduct"></a>

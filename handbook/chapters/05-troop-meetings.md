@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-20"></a>
 
@@ -18,9 +18,7 @@ The Troop meets each Tuesday during the school year from 7 PM to 8:30 PM in Davi
 
 ## Attendance
 
-Scouts and leaders are expected to attend every meeting. They are to arrive on time and wearing formal "Class A" uniform. The Class A uniform consists of:
-
-- The Boy Scout Handbook
+Scouts and leaders are expected to arrive on time and wearing the troop's formal "Class A" field uniform. Scouts should also bring their Scouts BSA Handbook. The 2013 uniform description was:
 
 - Button-down Scout shirt with all appropriate insignia; the shirt must be tucked into the Scout's pants.
 

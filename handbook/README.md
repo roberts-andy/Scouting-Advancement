@@ -1,22 +1,21 @@
 # Bolton Troop 1 Handbook
 
 **A Guide for Scouts and Parents**\
-Troop 1, Bolton, Massachusetts - Boy Scouts of America\
-September 2013 - [www.troop1bolton.org](http://www.troop1bolton.org)
+Troop 1, Bolton, Massachusetts - Scouting America, Heart of New England Council
 
-> **Historical document, not current policy.** This is a transcription of the September 2013 handbook, not a revised handbook or current safety or advancement guidance. Names, fees, contacts, membership language, council information, links, and policies are retained as published. In particular, do not rely on its youth-protection, medical, transportation, or advancement rules for present-day activities. Consult [current Scouting safety guidance](https://www.scouting.org/health-and-safety/gss/) and [current advancement resources](https://www.scouting.org/resources/guide-to-advancement/).
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 handbook, this draft includes selected national-policy and editorial updates. Local practices, dates, fees, contacts, and other details still require troop confirmation. Before use, check [current Scouting safety guidance](https://www.scouting.org/health-and-safety/gss/) and [advancement resources](https://www.scouting.org/resources/guide-to-advancement/) and consult troop leaders.
 
 [Site home](../) | [Original PDF (44 pages)](source/bolton-troop-1-handbook-2013.pdf) | [Markdown contents](./README.md) | [Conversion and hosting notes](../README.md)
 
 <a id="page-1"></a>
 
-![Nashua Valley Council, Massachusetts shoulder patch above the red Troop 1 numeral on a Scout uniform, from the original cover.](assets/troop-1-patch.jpg)
+![Historical Nashua Valley Council shoulder patch above the red Troop 1 numeral, from the 2013 cover.](assets/troop-1-patch.jpg)
 
 <a id="contents"></a>
 
 ## Contents
 
-The linked contents below replace the printed contents on PDF pages 2-4. Page references throughout this transcription refer to the original PDF, not web pagination.
+The linked contents below replace the printed contents on PDF pages 2-4. Page markers indicate the corresponding part of the original PDF, not web pagination; revised text may differ from the original.
 
 - [1. Introduction](chapters/01-introduction.md#introduction)
   - [Welcome to Troop 1 Bolton!](chapters/01-introduction.md#welcome-to-troop-1-bolton)
@@ -40,8 +39,8 @@ The linked contents below replace the printed contents on PDF pages 2-4. Page re
   - [Fundraising](chapters/02-troop-activities.md#fundraising)
   - [Youth Safety](chapters/02-troop-activities.md#youth-safety)
 - [3. Troop Organization](chapters/03-troop-organization.md#troop-organization)
-  - [Boy Scouts of America National Council](chapters/03-troop-organization.md#boy-scouts-of-america-national-council)
-  - [LOCAL COUNCIL - Nashua Valley Council](chapters/03-troop-organization.md#local-council-nashua-valley-council)
+  - [Scouting America National Council](chapters/03-troop-organization.md#boy-scouts-of-america-national-council)
+  - [Local Council - Heart of New England Council](chapters/03-troop-organization.md#local-council-nashua-valley-council)
   - [Chartering Organization](chapters/03-troop-organization.md#chartering-organization)
   - [Troop Structure](chapters/03-troop-organization.md#troop-structure)
     - [Patrols](chapters/03-troop-organization.md#patrols)
@@ -85,7 +84,7 @@ The linked contents below replace the printed contents on PDF pages 2-4. Page re
   - [Activities Fees](chapters/08-troop-administration.md#activities-fees)
   - [Medical Records](chapters/08-troop-administration.md#medical-records)
   - [Advancement Records](chapters/08-troop-administration.md#advancement-records)
-  - [BSA Certification Requirements for Adult Leaders](chapters/08-troop-administration.md#bsa-certification-requirements-for-adult-leaders)
+  - [Scouting America Requirements for Adult Leaders](chapters/08-troop-administration.md#bsa-certification-requirements-for-adult-leaders)
     - [Requirements for All Activities](chapters/08-troop-administration.md#requirements-for-all-activities)
     - [Trips Involving Swimming and/or Boating](chapters/08-troop-administration.md#trips-involving-swimming-and-or-boating)
     - [Trips Involving Climbing](chapters/08-troop-administration.md#trips-involving-climbing)
@@ -96,7 +95,7 @@ The linked contents below replace the printed contents on PDF pages 2-4. Page re
   - [Attendance](chapters/09-troop-policies-and-procedures.md#attendance-2)
   - [Activity Schedules](chapters/09-troop-policies-and-procedures.md#activity-schedules)
   - [Communication](chapters/09-troop-policies-and-procedures.md#communication)
-    - [www.troop1bolton.org](chapters/09-troop-policies-and-procedures.md#www-troop1bolton-org)
+    - [Troop website](chapters/09-troop-policies-and-procedures.md#www-troop1bolton-org)
     - [email](chapters/09-troop-policies-and-procedures.md#email)
   - [Uniforms](chapters/09-troop-policies-and-procedures.md#uniforms)
     - [Class A Uniform](chapters/09-troop-policies-and-procedures.md#class-a-uniform)

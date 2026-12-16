@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-30"></a>
 
@@ -16,17 +16,7 @@
 
 ## Attendance
 
-Scouts in Troop 1 are encouraged to participate in as many Troop and Patrol activities as possible. With other academic and extracurricular activities competing for the Scout's time it's often not possible to participate in all activities, but Troop 1 has the following minimum expectations of all Scouts desiring to advance in rank:
-
-- Demonstrate Scout Spirit by serving as a role model for other Scouts
-
-- Participate in at least 50% of Troop Meetings during the previous year
-
-- Participate in at least 50% of Troop campouts and other Troop-wide activities (day trips, troop service projects, troop ceremonies, etc.) during the previous year
-
-- While in a Position of Responsibility, make a reasonable effort to fulfill the duties of that position
-
-Most Scouts will meet these minimum expectations with a modest level of effort and participation, but those that do not will be ineligible to advance in rank until the minimum expectations are achieved. If there are extenuating circumstances that prevent a Scout from meeting these minimum expectations, they should be discussed with the Scoutmaster so that some other reasonable expectation can be agreed upon.
+Scouts are encouraged to participate in troop and patrol activities, demonstrate Scout spirit, and fulfill the duties of positions they accept. For ranks with an active-participation requirement, apply the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), including its alternative when a Scout does not meet a unit's reasonable activity expectations. Scout spirit is not measured by counting attendance, and a blanket 50% threshold is not a condition for all ranks.
 
 Owing to the importance of their roles, members of the Patrol Leaders Council are expected to have near perfect attendance.
 
@@ -35,7 +25,7 @@ Owing to the importance of their roles, members of the Patrol Leaders Council ar
 
 ## Activity Schedules
 
-Schedules for all activities are emailed to all Scouts and their parents, and they are also posted on the Troop 1 website, [www.troop1bolton.org](http://www.troop1bolton.org). In the case that e-mail or Internet access is not available, information is sent via US Mail as indicated in the following section.
+Ask troop leaders for the current activity schedule and communication options.
 
 
 <a id="communication"></a>
@@ -48,7 +38,7 @@ The primary means of communicating information to Scouts and parents are:
 
 - Email
 
-- The Troop website, [www.troop1bolton.org](http://www.troop1bolton.org)
+- The troop website, if available; ask troop leaders for its current address
 
 
 <a id="page-31"></a>
@@ -58,9 +48,9 @@ The primary means of communicating information to Scouts and parents are:
 
 <a id="www-troop1bolton-org"></a>
 
-### www.troop1bolton.org
+### Troop website
 
-The Troop website, [www.troop1bolton.org](http://www.troop1bolton.org), is actively maintained and refreshed, and it includes a wealth of current and reference information for Scout and parents alike, including:
+The 2013 handbook described a troop website with the following information. Ask troop leaders which resources and address are current:
 
 - Information about upcoming Troop campouts and activities
 
@@ -89,6 +79,8 @@ The Troop website, [www.troop1bolton.org](http://www.troop1bolton.org), is activ
 
 All current Scouts and/or their parents have registered email addresses with the webmaster. New Scouts provide this information when they apply for membership in the Troop.
 
+Private electronic communication between an adult leader and a youth must include another registered leader or a parent, as required by [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/).
+
 You can write the webmaster at any time to add or remove an email address or to correct an error. Multiple email addresses for a family are fine.
 
 If a Scout or his parents do not have access to email, communications will be sent via regular US Mail.
@@ -109,6 +101,8 @@ The Class A Uniform consists of a properly attired Scout Shirt and the Troop's g
 
 Merit badge sashes - Merit Badge sashes are worn only for Boards of Review, Courts of Honor, and Eagle ceremonies. They are worn over the right shoulder
 
+These are historical troop dress guidelines. A board of review must not reject a candidate solely for uniforming or require purchasing clothing; see the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/).
+
 
 <a id="page-32"></a>
 
@@ -118,7 +112,7 @@ OA sashes - OA sashes are worn only at OA events. They are also worn over the ri
 
 Class A uniforms must be worn to all meetings. They must also be worn for any event in which the Troop is seen by the general public or by other Scouts from other Troops (parades, to Camp Wanocksett, to Camporees, and so on).
 
-Scouts are responsible for purchasing their own Class A uniforms. You can find them at the Boy Scout Store in North Lancaster, and at Maynard Outdoor Store.
+The 2013 handbook said Scouts purchased their own Class A uniforms and named shops in North Lancaster and Maynard. Confirm current purchasing and assistance options with troop leaders.
 
 
 <a id="class-b-uniform"></a>
@@ -163,7 +157,7 @@ Possession by a Scout of any of the following items is forbidden during any Troo
 
 - Mace and other aerosols
 
-Note that approved knives can be carried only by Scouts who possess a Totin' Chip card. Scouts are expected to act with common sense and with a keen regard for the safety of others. See [http://www.scouting.org/scoutsource/BoyScouts/AdvancementandAwards/MeritBadges/totin.aspx](http://www.scouting.org/scoutsource/BoyScouts/AdvancementandAwards/MeritBadges/totin.aspx) to learn more about the Totin' Chip requirements.
+Note that approved knives can be carried only by Scouts who possess a Totin' Chip card. Scouts are expected to act with common sense and with a keen regard for the safety of others. See the current [Totin' Chip requirements](https://www.scouting.org/awards/awards-central/totin-chip/).
 
 
 <a id="page-33"></a>
@@ -212,6 +206,8 @@ If a Scout is on the receiving end of inappropriate behavior, he should report i
 ### Disciplinary Process
 
 The Scout's Parents, the Scoutmaster, and the Troop Committee are informed any time their son commits a disciplinary infraction. In addition to this communication, the following process is followed to resolve any and all disciplinary infractions:
+
+The following 2013 procedure needs troop and council review. Discipline must be constructive; isolation, humiliation, and ridicule are prohibited. See [Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/).
 
 1. First incident: The issue is discussed with the designated Adult Leader in charge of the activity and the Scout receives a verbal warning from the Scoutmaster.
 
@@ -262,7 +258,7 @@ Failure to meet the probation period requirements specified by the Troop Committ
 
 ### Parental Supervision
 
-The Scoutmaster may request that a parent accompany the Scout at all meetings and outings during probation or in circumstances in which the Scoutmaster or the Troop Committee deems parental supervision is warranted by either behavioral or medical circumstances.
+The 2013 policy allowed the Scoutmaster to request a parent accompany a Scout during probation or in other circumstances. Review accommodations individually with the family. Adults staying overnight must have qualifying registration, and one-on-one adult leader/youth contact is prohibited; see [Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/).
 
 
 <a id="troop-equipment"></a>
@@ -278,7 +274,7 @@ Generally speaking, the Quartermaster creates and maintains an inventory of all 
 
 ### Tents
 
-During a campout, Scouts choose a buddy to tent with. When the trip ends, one of these Scouts is given responsibility for the tent and reports the tent number to the Quartermaster or other Scout responsible for the gear on that trip.
+During a campout, adult leaders approve tenting arrangements under [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/), including separate youth/adult and male/female accommodations and the two-year youth age-gap rule, subject to the stated exceptions. When the trip ends, one Scout is given responsibility for the tent and reports the tent number to the Quartermaster or other Scout responsible for the gear on that trip.
 
 The Scout responsible for the tent must bring the tent home, set it up in a dry place (a garage or basement), and inspect it for any damage or missing parts. When aired out and dry, he must sweep the tent clean of any leaves or other debris and then carefully repack it. The tent must be returned to the Quartermaster at the next possible Troop meeting. When returning the tent, the Quartermaster must be advised of any damage that needs to be repaired or of any missing parts. If, upon inspection by the Quartermaster the tent's condition or packing is below standard, the tent will be reassigned to the Scout and he must rectify any issues.
 
@@ -292,7 +288,7 @@ The Scout responsible for the tent must bring the tent home, set it up in a dry 
 
 ### Damaged Equipment
 
-Any damaged or broken equipment broken will be replaced based on the following rules:
+Any damaged or broken equipment will be replaced based on the following rules:
 
 - If the equipment is damaged willfully or by negligence, the person who damaged it is responsible for repairing or replacing it.
 

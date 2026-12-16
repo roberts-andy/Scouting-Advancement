@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-23"></a>
 
@@ -11,7 +11,9 @@
 
 # 7. Scout Advancement
 
-Scouts join the Troop as a Scout and then have the opportunity to advance through the ranks in the following order:
+Youth join the Troop as members and can earn the following ranks in order:
+
+- Scout
 
 - Tenderfoot
 
@@ -27,21 +29,23 @@ Scouts join the Troop as a Scout and then have the opportunity to advance throug
 
 Every Scout is encouraged to achieve the next rank as these help the Scout develop new skills, grow and mature through increasing leadership opportunities, and to participate in advanced programs, such as High Adventure Camps, that require the use and demonstration of mastery of such skills. Scouts do not have to have been a Tiger, Cub, or Webelos Scout to join the Troop and to succeed as a Scout.
 
-While advancement is not a requirement of Scouts in Troop 1, the Committee firmly believes that a Scout will have the most satisfying experience by fully participating in every aspect of Scouting, including advancement and its associated activities. The Scouting program teaches Scouts life skills, and both tests and rewards that training through adventure programs and advancement in rank. The Scouting program is designed to rank all the Scouts by their abilities and achievements.
+Scouts BSA membership is generally for youth age 11 through 17; qualifying 10-year-olds may also join under the [national joining criteria](https://www.scouting.org/programs/scouts-bsa/faqs/).
+
+Advancement helps Scouts develop skills and confidence through individual progress and recognition; it is not a competition among Scouts.
 
 
 <a id="advancement-and-leadership"></a>
 
 ## Advancement and Leadership
 
-As Scouts advance in Scouting, they are expected to assume positions of responsibility in the Troop. Not only does this help the Troop function efficiently, but it also prepares Scouts for adult life. The BSA program is a Scout led program, and we expect the Troop to be run by the youth Scout leaders, with the guidance and assistance of the Scoutmaster and adult leaders.
+As Scouts advance in Scouting, they are expected to assume positions of responsibility in the Troop. Not only does this help the Troop function efficiently, but it also prepares Scouts for adult life. Scouts BSA is a youth-led program, with guidance and assistance from the Scoutmaster and adult leaders.
 
 
 <a id="the-importance-of-scout-spirit"></a>
 
 ## The Importance of Scout Spirit
 
-In addition to learning specific skills, a very important element of advancement is for a Scout to exhibit Scout Spirit and to participate in and contribute to Troop meetings and activities. The BSA defines Scout Spirit as follows:
+In addition to learning specific skills, a very important element of advancement is for a Scout to exhibit Scout Spirit and to participate in and contribute to Troop meetings and activities. The 2013 handbook described Scout Spirit as follows:
 
 Scout spirit applies to how a Scout lives and conducts his `daily' life. He shows Scout spirit by being a role model to his peers, living by the Scout Oath and Law. The concept of Scout spirit is not based on how many Scouting events or outings a Scout attends, but rather by how he helps bring out the best in others as a reflection of his own character and attitude in his `daily' life.
 
@@ -50,17 +54,7 @@ Scout spirit applies to how a Scout lives and conducts his `daily' life. He show
 
 *Source PDF page 24.*
 
-Scouts in Troop 1 are encouraged to participate in as many Troop and Patrol activities as possible. With other academic and extracurricular activities competing for the Scout's time it's often not possible to participate in all activities, but Troop 1 has the following minimum expectations of all Scouts desiring to advance in rank:
-
-- Demonstrate Scout Spirit by serving as a role model for other Scouts
-
-- Participate in at least 50% of Troop Meetings during the previous year
-
-- Participate in at least 50% of Troop campouts and other Troop-wide activities (day trips, troop service projects, troop ceremonies, etc.) during the previous year
-
-- While in a Position of Responsibility, make a reasonable effort to fulfill the duties of that position
-
-Most Scouts will meet these minimum expectations with a modest level of effort and participation, but those that do not will be ineligible to advance in rank until the minimum expectations are achieved. If there are extenuating circumstances that prevent a Scout from meeting these minimum expectations, they should be discussed with the Scoutmaster so that some other reasonable expectation can be agreed upon.
+Scouts are encouraged to participate in troop and patrol activities and to fulfill the duties of positions they accept. Scout spirit is not measured by counting attendance. For the active-participation requirement at applicable ranks, follow the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), including its alternative when a Scout does not meet the unit's reasonable activity expectations. No blanket 50% attendance rule applies to all ranks.
 
 
 <a id="the-advancement-process"></a>
@@ -75,7 +69,7 @@ In short, a Scout advances by:
 
 - Being tested on what he has learned
 
-- Successfully passing a review by the adult leadership
+- Participating in a board of review when required for the rank; Scout rank does not require one
 
 - Being recognized for his achievements.
 
@@ -88,7 +82,7 @@ The Leadership, it's Scoutmaster and Advancement Chair (a Troop Committee positi
 
 A Scout may at any time request an informal conference with the Scoutmaster or Committee Members to review his progress or discuss any issues or concerns.
 
-When specific rank skills are learned and all requirements have been met, which may include earning Merit Badges, performing community service, fulfilling a position of responsibility, and demonstrating Scout Spirit, the Scoutmaster will discuss with each Scout his progress and provide him with guidance. This session is referred to as a Scoutmaster's Conference. It prepares the Scout for a Board of Review, where he is interviewed by members of the Troop Committee on what he has learned towards achieving the rank.
+The Scoutmaster's conference is an opportunity to discuss a Scout's progress and goals. It need not be the last requirement completed before a board of review. A board of review is not a retest; membership and procedures depend on the rank. See the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/).
 
 
 <a id="page-25"></a>
@@ -100,7 +94,7 @@ When specific rank skills are learned and all requirements have been met, which 
 
 ## Courts of Honor
 
-Courts of Honor are held periodically to recognize the achievements of the boys as they advance in rank and obtain merit badges. We urge all parents or guardians and families to attend these events, to show your support and pride in the work your sons have demonstrated. When a Scout earns rank, parents or guardians are requested to pin the rank insignia on their son's Scout shirt.
+Courts of Honor are held periodically to recognize Scouts as they advance in rank and earn merit badges. Parents, guardians, and families are encouraged to attend and celebrate their Scouts' work.
 
 <!-- chapter-end -->
 

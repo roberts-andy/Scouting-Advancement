@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-26"></a>
 
@@ -18,7 +18,7 @@ This section describes some of the forms, procedures, rules, and regulations fol
 
 ## Dues
 
-Each Scout pays annual dues to the Troop. The dues are set annually by the Troop Committee and cover the Troop year, which runs from September 1 through August 31. A portion of the dues are sent to the Nashua Valley Council office to pay for the Scouts' registrations. The dues also pay for a subscription to Boys Life, the official monthly publication of the BSA that is mailed to each Scout. To remain in good standing in the Troop and in the Boy Scouts of America, dues must be paid promptly at the start of each year. A Scout is considered inactive when his dues are not paid.
+Ask the Troop Committee for current dues, registration fees, billing dates, financial assistance, and whether a [Scout Life](https://www.scouting.org/resources/scout-life-magazine/) subscription is included. National registration and unit dues are distinct; a board of review must not be delayed merely because unit dues are unpaid. See the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/).
 
 
 <a id="membership-documents"></a>
@@ -46,11 +46,9 @@ No Scout is ever denied the opportunity to participate in any activity because o
 
 ## Medical Records
 
-Medical records are vitally important and are taken very seriously by the Troop leadership. Each Scout, adult leader, and parent participant must have a current BSA medical record Form 3 on file with the Scoutmaster. This form is needed for any Scout activity, including campouts, trips, and summer camp, so that adult leaders have accurate information to provide to medical personnel in the event of an accident or medical emergency.
+All participants complete Parts A and B of the current [Annual Health and Medical Record](https://www.scouting.org/health-and-safety/ahmr/) for all Scouting activities, updating it at least annually. Part C, a pre-participation physical completed by a qualified medical provider, is required for long-term camps or events lasting more than 72 hours. Camps, venues, or state rules may have additional requirements. See [medical guidance](https://www.scouting.org/health-and-safety/gss/gss05/) and ask leaders how records are securely handled.
 
-The Medical Form 3 is filled out by both the parents and the family physician. Without an up to date medical form (defined as a medical form signed by a physician based upon a physical examination within one year of the end of the event the Scout or adult will be attending), no Scout or adult leader or parent can attend a non meeting scouting event.
-
-Medical Form 3 is available (as PDF) here: [http://www.nashuavalleybsa.org/cm/images/cw/W-145MedicalForm.pdf](http://www.nashuavalleybsa.org/cm/images/cw/W-145MedicalForm.pdf)
+The 2013 troop policy required an annual physician-signed form for every non-meeting event, a stricter local practice; ask leaders whether a separate local requirement continues.
 
 A copy of each participating Scout's and adult's medical record is brought by an adult leader on each activity to provide to medical personnel in the event of an accident. The adult leaders are present at all times, either in the camp or on the trail. Cell phones are typically carried by one or more adult leaders on all trips, but having them doesn't mean that there is always coverage in the areas the Scouts visit.
 
@@ -59,14 +57,14 @@ A copy of each participating Scout's and adult's medical record is brought by an
 
 ## Advancement Records
 
-The Scoutmaster and the Advancement Chair use a BSA approved software program to maintain each Scout's record of achievement. The record shows the Scout's rank, all of his merit badges earned (and when completed), his leadership positions, and the requirements satisfied for the next rank (and when completed). Copies are periodically distributed to each Scout to inform him of his current progress, but a Scout or his parent or guardian can request a copy of his current record of achievements from the Scoutmaster at any time. However, the responsibility for keeping a record of their progress primarily lies with each individual Scout. Scouts should bring their Boy Scout Handbook to Troop Meetings and campouts, and the Handbooks should be initialed by the Patrol Leader as requirements are completed.
+The Scoutmaster and Advancement Chair maintain each Scout's advancement record. Scouts should also keep their own records and bring their Scouts BSA Handbook to meetings and campouts. Rank requirements are tested and signed by an eligible person authorized by the unit leader; certain non-direct-contact adult leaders may not test or pass Scouts. Ask the Scoutmaster about troop procedures and see the Guide to Advancement, section 4.2.1.2.
 
 
 <a id="bsa-certification-requirements-for-adult-leaders"></a>
 
-## BSA Certification Requirements for Adult Leaders
+## Scouting America Requirements for Adult Leaders
 
-The physical and emotional health and safety of each boy is taken very seriously by Troop 1 and the BSA national organization. Two-deep adult leadership is practiced at all times. Any time the Troop goes on an outdoor trip such as campout or a hike, two adult leaders will be present.
+The physical and emotional health and safety of each Scout is important. All activities, including meetings, require at least two registered adult leaders age 21 or older. Every unit serving females must have a registered female adult leader age 21 or older; a registered female leader age 21 or older must be present at activities involving female youth or female adult program participants. Adults staying overnight must have qualifying registration. See [Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/).
 
 NOTE: If the proper number of certified adults is not available for an event, the event is cancelled.
 
@@ -80,23 +78,21 @@ NOTE: If the proper number of certified adults is not available for an event, th
 
 ### Requirements for All Activities
 
-At a minimum, one of the adult leaders must have completed and have a current BSA Youth Protection training certification. In addition, one adult is required to have a current certification in First Aid and CPR training.
+All registered volunteers must complete [Safeguarding Youth training](https://www.scouting.org/training/safeguarding-youth/) when joining and annually. First aid and CPR training are strongly recommended; some activities require specific certifications. The 2013 troop handbook required one adult with current first aid and CPR certification; ask leaders whether this stricter local practice continues. For camping, at least one leader present must have current Hazardous Weather Training; see the [camping guidance](https://www.scouting.org/health-and-safety/gss/gss03/) for all applicable requirements.
 
 
 <a id="trips-involving-swimming-and-or-boating"></a>
 
 ### Trips Involving Swimming and/or Boating
 
-If swimming is involved, one adult leader must hold a current BSA Safe Swim Defense certification. If boating or any other form of watercraft activity is involved, in addition to BSA Safe Swim Defense, one adult must hold a current BSA Safety Afloat. A good place for information about these safety programs is [www.macscouter.com](http://www.macscouter.com) -- specifically,
-
-[http://www.macscouter.com/usscouts/safety/ssdsa.asp](http://www.macscouter.com/usscouts/safety/ssdsa.asp)
+Swimming activities follow Safe Swim Defense; boating follows Safety Afloat. Other water-entry activities may also require Safe Swim Defense. Both require qualified supervision and compliance with their full safety procedures. See [aquatics guidance](https://www.scouting.org/health-and-safety/gss/gss02/).
 
 
 <a id="trips-involving-climbing"></a>
 
 ### Trips Involving Climbing
 
-For climbing and rappelling events led by the Troop (and not a third party, such as an accredited climbing school), at least one adult leader must hold a current BSA Climb on Safely certification. See [http://www.usscouts.org/safety/ClimbOnSafely.asp](http://www.usscouts.org/safety/ClimbOnSafely.asp) for more information.
+Follow [Climb On Safely](https://www.scouting.org/health-and-safety/safety-moments/climbing/), including qualified supervision, instructor ratios, first aid and CPR, suitable equipment, and planning. Verify responsibilities and current requirements even when an outside provider is involved.
 
 
 <a id="tour-permit"></a>
@@ -105,15 +101,15 @@ For climbing and rappelling events led by the Troop (and not a third party, such
 
 For certain activities, the individual in charge of the trip must submit to the Scoutmaster a list of the Scouts and adults who are going on the trip. Drivers must submit the following information to the trip leader, who compiles the information for submittal to the Scoutmaster:
 
-- The vehicle owner's name, driver's license number, and insurance information. All adult drivers must certain BSA established insurance limits.
+- The vehicle owner's name, driver's license number, and insurance information. Drivers must meet applicable insurance requirements.
 
 - The vehicle make, model, and year
 
 - The number of passengers
 
-This information must be submitted one week prior to the trip so that the necessary Tour Permit application can be processed at the Nashua Valley Council office.
+The 2013 handbook required this information one week in advance for a Tour Permit. Confirm current forms, approvals, privacy practices, and deadlines with Heart of New England Council and troop leaders.
 
-Online registration is possible through the Troop 1 website: [www.troop1bolton.org/all-events-sign-up](http://www.troop1bolton.org/all-events-sign-up). A tour permit is also available on the web site:
+Ask troop leaders for the current event signup process.
 
 
 <a id="driving-rules-and-regulations"></a>
@@ -122,14 +118,14 @@ Online registration is possible through the Troop 1 website: [www.troop1bolton.o
 
 Scouts are always transported by adult leaders to Troop outings and events. Normally, personal motor vehicles owned by the adult leaders are used to transport the Scouts to the event. For most outings, the Troop assembles at the parking lot of the First Parish of Bolton. Gear is loaded from the Troop storage shed into vehicles, and each Scout selects a vehicle in which to ride.
 
-Formal rules and regulations for adults driving Scouts to and from events are thoroughly spelled out by the BSA on the BSA website: [http://www.scouting.org/scoutsource/HealthandSafety/GSS/gss12.aspx](http://www.scouting.org/scoutsource/HealthandSafety/GSS/gss12.aspx)
+Follow current [Scouting America transportation guidance](https://www.scouting.org/health-and-safety/gss/gss11/) and [Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/), including two-deep leadership and no one-on-one contact during transportation.
 
 
 <a id="page-29"></a>
 
 *Source PDF page 29.*
 
-Troop 1 firmly adheres to all rules set forth in the BSA policy. Some of the more important rules are summarized here:
+The 2013 handbook summarized several driving rules below; confirm local practices and follow current national guidance:
 
 - Seat belts must be worn by all occupants whenever the vehicle is in motion
 
@@ -141,7 +137,9 @@ Troop 1 firmly adheres to all rules set forth in the BSA policy. Some of the mor
 
 - No driver under the age of 21 is permitted to drive Scouts
 
-A Scout with a valid driver's license will not transport other Scouts unless a serious emergency prevents an adult leader from continuing on an outing (for example a heart attack or other medical emergency), and then only if no other adult licensed driver is available.
+National transportation guidance prohibits youth drivers and requires drivers to be at least 18. The 2013 troop policy above was stricter, requiring drivers to be at least 21; confirm whether the troop retains that local rule. Arrange emergency assistance rather than relying on the historical youth-driver exception.
+
+National guidance also requires a pre-trip vehicle inspection and insurance meeting applicable state requirements, and limits driving to 10 hours in a 24-hour period. See the full transportation guidance for details.
 
 
 <a id="trip-cancellation"></a>

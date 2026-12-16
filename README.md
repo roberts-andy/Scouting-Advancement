@@ -1,7 +1,7 @@
 # Scouting Advancement
 
-Parent and counselor resources, with an archival Markdown conversion of the
-**Bolton Troop 1 Handbook: A Guide for Scouts and Parents (September 2013)**.
+Parent and counselor resources, with a draft revision of the
+**Bolton Troop 1 Handbook: A Guide for Scouts and Parents**, based on its September 2013 edition.
 
 ## Converted handbook
 
@@ -10,11 +10,13 @@ Parent and counselor resources, with an archival Markdown conversion of the
 - [Chapter Markdown files](handbook/chapters/)
 - [Original 44-page PDF](handbook/source/bolton-troop-1-handbook-2013.pdf)
 - [Unedited, page-delimited text extraction](handbook/source/extracted-layout.txt)
+- [Editorial audit and update decisions](reviews/2013-handbook-editorial-audit.md)
 
-The handbook includes all eleven chapters and the parent interest survey,
-including the three-column merit badge choices. It is an archive, **not current
-troop policy, safety guidance, or advancement requirements**. Policies and links
-are intentionally not modernized. Check current official guidance before use.
+The handbook includes all eleven chapters and the parent interest survey. It is
+**a revision in progress, not an approved troop handbook**. Selected policy,
+terminology, and editorial updates have been made; local details and other
+decisions still need troop confirmation. Check current official guidance before
+use. The [original PDF](handbook/source/bolton-troop-1-handbook-2013.pdf) remains unchanged.
 
 ## Editing and rebuilding
 
@@ -92,15 +94,15 @@ needed. The raw layout extraction is included for independent comparison.
   extracted without recompression.
 - Printed contents on pages 2-4 are replaced by linked web contents; the printed
   version remains in the PDF and extracted text.
-- All body text on pages 5-41 is retained, with headings, paragraphs, and lists
-  reflowed. Source page markers make comparison possible, including paragraphs
-  or list items continued across pages.
+- Body text on pages 5-41 was originally transcribed with headings, paragraphs,
+  and lists reflowed. It has since been selectively revised; source page markers
+  indicate the original location, not verbatim correspondence.
 - Survey pages 42-44 are reconstructed as labeled blank fields, task lists, and
   three-column tables. Printed checkbox glyphs and writing-line lengths are
   normalized; this is not an interactive submission form.
-- Original wording, apparent typos, dated terminology, and historical URLs are
-  retained. Wrapped URLs are rejoined and bare domains are made clickable using
-  `http://`; old external destinations have not been verified or replaced.
+- Selected wording, typos, terminology, safety and advancement guidance, and
+  links have been updated. Other historical local details remain for troop
+  review. The original PDF and extraction preserve the 2013 wording.
 - Text wrapping, fonts, decorative list bullets, page numbers, and exact
   pagination are not reproduced. The PDF has one substantive embedded image
   (the cover photograph); its other image objects are small list-marker glyphs

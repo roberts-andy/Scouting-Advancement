@@ -46,7 +46,7 @@ foreach ($file in @($landing) + $chapters) {
     if ($file.FullName -eq $landing.FullName) {
         $body = [regex]::Replace($body, '(href="chapters/[^"#]+)\.md(?=[#"])', '$1.html')
         $target = Join-Path $handbook 'index.html'
-        $title = 'Bolton Troop 1 Handbook (September 2013)'
+        $title = 'Bolton Troop 1 Handbook - Revision in Progress'
         $assetPrefix = ''
         $handbookHome = './'
         $chapterPrefix = 'chapters/'

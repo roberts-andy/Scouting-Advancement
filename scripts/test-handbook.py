@@ -1,5 +1,6 @@
-"""Check transcription coverage, chapter navigation, and project-site links."""
+"""Check handbook provenance, revised content, navigation, and project-site links."""
 from collections import Counter
+from difflib import SequenceMatcher
 from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
@@ -12,6 +13,7 @@ HANDBOOK = ROOT / "handbook"
 CHAPTERS = HANDBOOK / "chapters"
 SOURCE_SHA256 = "22d3cbccca79a71a2d16c42bad4e9de38777dd71c5e1bda6000032d269d51490"
 PREFIX = "/Scouting-Advancement/"
+UNCHANGED_SOURCE_PAGES = {16, 21, 34, 40}
 
 
 class Document(HTMLParser):
@@ -155,16 +157,54 @@ def check():
         )
         actual = "".join(pages[number])
         actual = re.sub(rf"Source PDF page {number}\.", "", actual)
-        assert compact(original) == compact(actual), f"Text differs on page {number}"
-    print("PASS: body text preserved in source order on pages 5-41.")
+        if number in UNCHANGED_SOURCE_PAGES:
+            assert compact(original) == compact(actual), f"Unexpected change on page {number}"
+        else:
+            # Revised pages may differ substantially; overlap catches wholesale loss, not factual errors.
+            original_words = re.findall(r"[a-z0-9]+", original.lower())
+            actual_words = re.findall(r"[a-z0-9]+", actual.lower())
+            overlap = SequenceMatcher(None, original_words, actual_words, autojunk=False).ratio()
+            assert overlap >= 0.30, f"Insufficient source overlap on revised page {number}: {overlap:.2f}"
+    print("PASS: unchanged source pages match; revised body pages retain source context.")
 
     for number in range(42, 45):
         original = re.sub(rf"\n\s*{number}\s*$", "", source[number - 1])
+        if number == 42:
+            original = original[original.index("Personal Information"):]
         expected = Counter(re.findall(r"[a-z0-9]+", original.lower()))
         actual = Counter(re.findall(r"[a-z0-9]+", "".join(pages[number]).lower()))
         missing = expected - actual
+        replacements = {
+            42: Counter(),
+            43: Counter({"auto": 1, "cinematography": 1, "communications": 1, "computers": 1}),
+            44: Counter({"lore": 1, "medicine": 1, "motor": 1, "boating": 1}),
+        }
+        missing -= replacements[number]
         assert not missing, f"Survey page {number} missing words: {missing}"
-    print("PASS: all survey words retained; all 44 source pages accounted for.")
+    print("PASS: survey fields and choices retained apart from documented name updates.")
+
+    required = {
+        "01-introduction": ["Scouting America", "seven ranks", "As an American"],
+        "02-troop-activities": ["two registered adult leaders age 21", "liquid fuels must not be used to start fires", "Summit Bechtel Reserve"],
+        "03-troop-organization": ["Heart of New England Council", "Scout Life"],
+        "04-expectations-of-the-scouts": ["assistant patrol leader is not", "alternative does not apply to Eagle"],
+        "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook"],
+        "06-troop-committee": ["Safeguarding Youth training", "annually"],
+        "07-scout-advancement": ["Scout rank does not require one", "not a retest"],
+        "08-troop-administration": ["more than 72 hours", "prohibits youth drivers", "4.2.1.2"],
+        "09-troop-policies-and-procedures": ["Scout spirit is not measured by counting attendance", "two-year youth age-gap rule"],
+        "10-bottles-and-cans": ["two registered adult leaders age 21", "Forbush Mill Road"],
+        "11-parental-involvement": ["qualifying adult registration", "separate application"],
+        "12-parent-interest-survey": ["American Indian Culture", "Health Care Professions", "Digital Technology"],
+    }
+    for name, phrases in required.items():
+        document = documents[CHAPTERS / f"{name}.html"]
+        text = " ".join("".join(part) for part in document.pages.values())
+        for phrase in phrases:
+            assert phrase in text, f"{name}: revised content missing: {phrase}"
+    for path in html_files:
+        assert "Revision in progress" in path.read_text(encoding="utf-8"), f"{path}: missing draft notice"
+    print("PASS: key policy and editorial updates and draft notices appear in generated pages.")
 
     for path, document in documents.items():
         check_links(path, document.links, documents)

@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-9"></a>
 
@@ -24,29 +24,31 @@ Troop 1 typically schedules outdoor trips once a month during the school year. T
 
 - Troop overnights -- Troop 1 takes trips all over New England, including Vermont's Green Mountains, the White Mountains in New Hampshire, New York State's Adirondacks, the lakes and rivers of Maine, and our own Cape and the Islands. While camping is the central activity on most outdoor trips, our Scouts often find themselves getting around by bicycle and canoe, as well as by foot.
 
-- Camporees - Several times each year, Troop 1 has the opportunity to participate in local and regional joint-troop campouts like winter camping at Camp Wanocksett in Jaffrey, NH; the mid-winter `Freeze-out'; and the Pioneering Camporee. Camporees tend to be theme oriented and provide competitions for demonstrating a required skill at the troop and patrol level. Camporees are a great opportunity to meet Scouts from other towns, states, and countries.
+- Camporees - Several times each year, Troop 1 has the opportunity to participate in local and regional joint-troop campouts like winter camping at Camp Wanocksett in Dublin, NH; the mid-winter `Freeze-out'; and the Pioneering Camporee. Camporees tend to be theme oriented and provide competitions for demonstrating a required skill at the troop and patrol level. Camporees are a great opportunity to meet Scouts from other towns, states, and countries.
 
-- Long-weekend trips - Every two years or so, the Troop departs for Nantucket. This trip allows the Scouts to bond while providing light skills training (but it's really a vacation with the Boy Scouts!). After taking the ferry to the island, the Troop rents bicycles for the ride to Camp Richard. The "Nantucket trip" usually occurs on Columbus Day weekend. See [www.camprichard.org](http://www.camprichard.org) for more information about this great facility.
+- Long-weekend trips - Every two years or so, the Troop departs for Nantucket. This trip allows the Scouts to bond while providing light skills training. After taking the ferry to the island, the Troop rents bicycles for the ride to Camp Richard. The "Nantucket trip" usually occurs on Columbus Day weekend. See [www.camprichard.org](http://www.camprichard.org) for more information about this great facility.
 
 - Extended trips -- Troop 1 occasionally embarks on more adventurous expeditions, such as a recent 5-day trip to the backwoods and waters of Maine. This was a point-to-point trip requiring a great deal of planning, preparation, and organization. Trips like these are typically reserved for older Scouts who have completed Swimming, Canoeing, and First Aid Merit Badges, and they are quite rigorous in nature.
 
 - Summer Camp - Each summer, Troop 1 Scouts and several parents depart for a week of summer camp at Camp Wanocksett in Dublin, NH. Located on Thorndike Pond in the <a id="page-10"></a>
 shadow of Mount Monadnock, Camp Wanocksett is a great experience, filled with fun, new friends, and new experiences. Scouts attending summer camp can earn merit badges and complete other rank advancement requirements. Scouts in Troop 1 are strongly encouraged to attend Summer Camp every year.
 
-- High Adventure Camps - Boy Scouts of America operates several High Adventure camps designed to provide older, more experienced Scouts with the ultimate in outdoor adventure experiences. High Adventure camps are located in the Sangre de Cristo range of the Rocky Mountains in New Mexico, on the lakes and woods of Ely, Minnesota, and in the Florida Keys. Scouts in Troop 1 have been to all three High Adventure camps.
+Adults staying overnight at a Scouts BSA activity must have qualifying adult registration, as explained in [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/). Confirm current camp plans with troop leaders.
 
-Trips to High Adventure camps require a greater level of commitment, planning, physical preparation, and financing than any other activities in which Troop 1 participates. Accordingly, these trips are reserved for older Scouts who have had several years of scouting and camping experience and are typically offered every two to three years. To participate, a Scout must certain age requirements established by each camp.
+- High Adventure Camps - Scouting America operates four [national high-adventure bases](https://www.scouting.org/partnerwithus/highadventure/): Philmont in New Mexico, Northern Tier in Minnesota, Sea Base in Florida, and Summit Bechtel Reserve in West Virginia. The 2013 handbook reported Troop 1 visits to the first three.
 
-Prior to achieving the rank of Eagle, every Scout in Troop 1 is strongly encouraged to complete at least one High Adventure experience or similar program approved in advance by the Scoutmaster.
+Trips to High Adventure camps require a greater level of commitment, planning, physical preparation, and financing than many other activities. The 2013 troop practice reserved them for older, experienced Scouts and described trips every two to three years; ask troop leaders whether that practice continues. Scouts must meet the eligibility requirements established by each base.
 
-For more information on Boy Scouts of America High Adventure camps, see [http://www.scouting.org/scoutsource/HighAdventure.aspx](http://www.scouting.org/scoutsource/HighAdventure.aspx).
+The 2013 handbook encouraged a High Adventure experience before Eagle. Such a trip is not a national Eagle rank requirement.
+
+For details, consult the [national high-adventure bases](https://www.scouting.org/partnerwithus/highadventure/).
 
 
 <a id="trip-announcement-sign-up-and-fees"></a>
 
 ### Trip Announcement, Sign-up, and Fees
 
-The year's campout schedule is published in the troop calendar, which is prepared for the first troop meeting of the year and is always available throughout the year on the troop website ([www.troop1bolton.org](http://www.troop1bolton.org)).
+Ask troop leaders for the current campout schedule and calendar.
 
 Scouts and interested parents are requested to commit to attending camping trips two meetings prior to the trip's scheduled date. We understand plans change, but without a timely commitment, obtaining an accurate headcount for planning purposes (arranging food, transportation, a sufficient number of adult leaders, and so on) is difficult.
 
@@ -64,12 +66,14 @@ Fees for most trips are limited to the cost for food (typically $15 per person),
 
 Campfires are an important part of Scouting adventures, and each Scout is expected to learn how to properly build, light, maintain and then properly extinguish a campfire. Coleman style and propane stoves and grills are used on most campouts to cook food several times per day. Each Scout is expected to learn to set-up, fuel, light, maintain, and pack-up a Coleman style stove as well as Coleman style lanterns. Scouts will observe posted fire regulations in any area where they camp.
 
+A knowledgeable adult should supervise youth handling chemical fuels or fuel-burning equipment. Follow manufacturer instructions; liquid fuels must not be used to start fires, and flames are prohibited in tents. See [chemical fuel safety](https://www.scouting.org/health-and-safety/gss/gss06/).
+
 
 <a id="personal-cleanliness"></a>
 
 ### Personal Cleanliness
 
-Scouts are encouraged to maintain personal cleanliness during campouts and trips, but ultimately it is each Scout's personal responsibility to attend to his own hygiene. Adult leaders who observe repeated poor hygienic practices will discuss the matter with the Scout's parents, and this may result in disciplinary action.
+Scouts are encouraged to maintain personal cleanliness during campouts and trips. The 2013 handbook suggested parent discussion and possible discipline for repeated hygiene concerns; leaders should review this local policy with attention to health, disability, privacy, and dignity before applying it.
 
 
 <a id="advancement-and-training"></a>
@@ -78,14 +82,14 @@ Scouts are encouraged to maintain personal cleanliness during campouts and trips
 
 All Scouts in Troop 1 have the opportunity to take part in numerous programs, training opportunities and honorary societies that enhance the Scouting experience.
 
-- Merit Badge College - The Nashua Valley Council conducts a merit badge college on three Saturday mornings in February and March. The Merit Badge College allows Scouts to earn a few merit badges for personal interest and advancement.
+- Merit Badge College - The 2013 handbook described an event run by the former Nashua Valley Council. Ask Heart of New England Council or troop leaders about current opportunities.
 
-Scouting offers over 120 merit badges in multiple areas of interest. See [www.meritbadge.com](http://www.meritbadge.com) for more information.
+Scouting offers merit badges in many areas of interest. See the [official merit badge catalog](https://www.scouting.org/skills/merit-badges/all/) and current program updates.
 
-- National Youth Leadership Training (also known as Rover Scout Training) - Rover Scout Training is a leadership training opportunity made available by Nashua Valley Council at Camp Wanocksett at the end of August each year. Our Troop is eligible to send at least two Scouts to this program. Scouts are selected by the Scoutmaster, and the Troop pays the fees for the Scouts to attend. For additional information on Rover training, go to [www.nashuavalleybsa.org](http://www.nashuavalleybsa.org), on the left side of the home page click Training then click Youth Training.
+- National Youth Leadership Training - The 2013 handbook called the local course Rover Scout Training. Consult [national youth training](https://www.scouting.org/training/youth/) and ask troop leaders or the council about current dates, eligibility, selection, and fees.
 
-- The Order of the Arrow -- The Order of the Arrow (OA) is an honorary, boy-led camping and service to scouting society into which Scouts are elected by a majority <a id="page-12"></a>
-vote of their peers in the troop. Candidates are nominated annually by the Scoutmaster based on the qualifications set forth by the Order of the Arrow, among them camping requirements and Scout Spirit. Those who are elected and complete their Ordeal are eligible to wear the Grand Monadnock Lodge #309 flap on the right pocket flap of their Scout uniform. The OA Lodge holds its own campouts and an Annual Conclave for all OA members. Our Troop's OA Lodge is the Grand Monadnock Lodge # 309.
+- The Order of the Arrow -- The Order of the Arrow (OA) is Scouting's honor society for camping and service. Youth eligibility includes rank, camping, leader approval, and election requirements; see [OA membership](https://noac.oa-scouting.org/about/membership). <a id="page-12"></a>
+The 2013 handbook named Grand Monadnock Lodge #309; ask the council to confirm the troop's current lodge and chapter.
 
 
 <a id="service-to-the-community"></a>
@@ -110,7 +114,7 @@ Fundraising is a necessary activity to our Troop: the funds raised by the Scouts
 
 ## Youth Safety
 
-"Two Deep Leadership" is adhered to by the adult leaders on all Troop activities, campouts, and all interactions with the Scouts. Two Deep Leadership means that at a minimum, at least one trained and properly certified Adult Leader and one parent or a Scout 18 years and older are present at all activities at all times. For more information about procedures and practices followed by the Troop to ensure a safe environment for all Scouts, see [http://www.scouting.org/scoutsource/HealthandSafety/GSS/gss01.aspx](http://www.scouting.org/scoutsource/HealthandSafety/GSS/gss01.aspx).
+Scouting America requires at least two registered adult leaders age 21 or older at all Scouting activities, including meetings. Every unit serving females must have a registered female adult leader age 21 or older; a registered female leader age 21 or older must be present at activities involving female youth or female adult program participants. One-on-one adult leader/youth contact is prohibited. Adults staying overnight must have qualifying registration. Review the full [Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/) and current [Safeguarding Youth training](https://www.scouting.org/training/safeguarding-youth/) requirements.
 
 <!-- chapter-end -->
 

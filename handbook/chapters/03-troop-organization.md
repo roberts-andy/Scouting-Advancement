@@ -1,6 +1,6 @@
 [Handbook contents](../README.md) | [Site home](../../) | [Original PDF](../source/bolton-troop-1-handbook-2013.pdf)
 
-> **Historical document (September 2013), not current policy.** Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance before use.
+> **Revision in progress, not an approved troop handbook.** Based on the September 2013 edition; local details still need confirmation. Consult current [safety](https://www.scouting.org/health-and-safety/gss/) and [advancement](https://www.scouting.org/resources/guide-to-advancement/) guidance and troop leaders before use.
 
 <a id="page-13"></a>
 
@@ -16,24 +16,24 @@ This section describes how the Troop fits into the national Scouting organizatio
 
 <a id="boy-scouts-of-america-national-council"></a>
 
-## Boy Scouts of America National Council
+## Scouting America National Council
 
 The Boy Scouts of America was incorporated on February 8, 1910, and chartered by Congress in 1916 to provide an education program for boys and young adults. Boy Scouting was modeled after the Scouting movement founded by Robert S.S. Baden-Powell in England in 1908.
 
-The BSA's National Council is led by a volunteer board of directors, the National Executive Board. The administration is performed by a staff of professional Scouters. Among its major functions, the National Council develops programs; sets and maintains quality standards in training, leadership selection, uniforming, registration records, literature development, and advancement requirements; and publishes Boys Life and Scouting magazines.
+Scouting America's National Council develops programs and standards for training, leadership, registration, literature, and advancement. The 2013 handbook described a volunteer National Executive Board supported by professional Scouters and also named Scouting magazine. Its youth magazine is [Scout Life](https://www.scouting.org/resources/scout-life-magazine/), formerly known as Boys' Life.
 
-The National Council maintains national high-adventure bases for use by Scouts in Minnesota, Florida, and New Mexico. It also organizes a national Scout jamboree every 4 years.
+Scouting America maintains four [national high-adventure bases](https://www.scouting.org/partnerwithus/highadventure/) in Minnesota, Florida, New Mexico, and West Virginia and organizes national Scout jamborees.
 
 
 <a id="local-council-nashua-valley-council"></a>
 
-## LOCAL COUNCIL - Nashua Valley Council
+## Local Council - Heart of New England Council
 
-Troop 1 is a member of the Nashua Valley Council and is in the Massasoit District. The United States and its territories are divided into 327 local councils. The Council office is located at the intersection of Routes 2 and 70 in North Lancaster, MA. Hours are Monday through Friday from 9AM to 4:30PM. The New England Scout Shop, from which you can purchase uniforms, advancement materials, and camping supplies, is located on the lower level of the Council office.
+Troop 1 is in Heart of New England Council. The 2013 handbook identified the former Nashua Valley Council and Massasoit District; ask troop leaders or the council to confirm the current district, office, and Scout Shop arrangements.
 
-Nashua Valley Council administers the Scouting program within its geographical boundaries. Like the National Council, the local council is led by volunteers, with administration performed by a staff of professional Scouters. The council president is the top volunteer, and the Scout Executive is the top professional.
+The local council administers the Scouting program within its geographical boundaries. Like the National Council, it is led by volunteers, with administration performed by professional Scouters.
 
-Nashua Valley Council's responsibilities include:
+Council responsibilities include:
 
 - Granting charters to community organizations
 
@@ -54,14 +54,14 @@ Nashua Valley Council's responsibilities include:
 
 - The Council provides registration credentials and the annual membership cards for each Scout and adult Scouter
 
-- For additional information on Nashua Valley Council, please refer to: [www.nashuavalleybsa.org](http://www.nashuavalleybsa.org)
+- For current information, contact [Heart of New England Council](https://reservations.hnescouting.org/contacts/).
 
 
 <a id="chartering-organization"></a>
 
 ## Chartering Organization
 
-Every Troop in the BSA is required to have a sponsor, or chartering organization. Troop 1 Bolton is chartered by the First Parish of Bolton. As the chartering organization, the First Parish provides our Troop with facilities to hold our meetings and store our equipment, and assist the Troop and its Scouts in areas of advancement and personal and organizational growth.
+Scouts BSA troops generally partner with a chartered organization; Scouting America also describes council-sponsored units. The 2013 handbook identified First Parish of Bolton as Troop 1's charter partner, providing meeting and equipment-storage facilities and support for the Scouts. Ask troop leaders to confirm the current partner and facilities.
 
 
 <a id="troop-structure"></a>
@@ -105,7 +105,7 @@ In addition to patrol leadership positions, Scouts have the opportunity to perfo
 
 ### Chaplain aide
 
-The Chaplain Aide works the Scouts to meet the religious needs of Scouts in the Troop. He also works to promote the religious awards program. "Duty to God" is one of the core beliefs of Scouting. The Chaplain Aide helps everyone in the Troop by preparing short religious observations for campouts and other functions. The Chaplain Aide does not always lead the observation himself and can have other Troop members' help.
+The Chaplain Aide works with the Scouts to meet the religious needs of Scouts in the Troop. The aide also promotes the religious awards program. "Duty to God" is one of the core beliefs of Scouting. The Chaplain Aide helps everyone in the Troop by preparing short religious observances for campouts and other functions, with help from other Troop members.
 
 
 <a id="den-chief"></a>
@@ -185,7 +185,7 @@ This Scout is both a leader and a mentor to the members of a new-Scout patrol (t
 
 ### Scoutmaster
 
-The Scoutmaster is appointed by the chartered organization. The Scoutmaster has the overall responsibility to conduct the Troop in accordance with the Boy Scouts of America's program, using the Scoutmaster's Handbook and other literature to carry out his task. The Scoutmaster also receives training through courses such as Rawhide and Wood Badge. One of the Scoutmaster's most important responsibilities is to provide the direction, coaching, and training to help the boys acquire the skills they need to lead the Troop.
+The Scoutmaster is appointed by the chartered organization. The Scoutmaster has overall responsibility to conduct the Troop in accordance with Scouting America's program and provides direction, coaching, and training to help Scouts lead the Troop. The 2013 handbook cited Rawhide and Wood Badge training; ask the council about current role training.
 
 
 <a id="troop-committee"></a>
