@@ -18,7 +18,7 @@ Troop 1 is fortunate to be able to offer a wide variety of activities for Scouts
 
 ## Outdoor Activities
 
-Troop 1 typically schedules outdoor trips once a month during the school year. These trips can vary from day hikes, to overnights within an hour's drive from Bolton, to long weekends on Nantucket and Cape Cod. Here are some examples of recent (and current) Troop 1 trips:
+Troop 1 typically schedules outdoor trips once a month during the school year. The 2013 handbook described trips ranging from day hikes to overnight and long-weekend outings, including the examples below; confirm which destinations and arrangements are current.
 
 - Day hikes - Day hikes to local mountains like Mount Wachusett and Mount Monadnock are used as training exercises, for skills reinforcement, and for team-building.
 
@@ -30,10 +30,10 @@ Troop 1 typically schedules outdoor trips once a month during the school year. T
 
 - Extended trips -- Troop 1 occasionally embarks on more adventurous expeditions, such as a recent 5-day trip to the backwoods and waters of Maine. This was a point-to-point trip requiring a great deal of planning, preparation, and organization. Trips like these are typically reserved for older Scouts who have completed Swimming, Canoeing, and First Aid Merit Badges, and they are quite rigorous in nature.
 
-- Summer Camp - Each summer, Troop 1 Scouts and several parents depart for a week of summer camp at Camp Wanocksett in Dublin, NH. Located on Thorndike Pond in the <a id="page-10"></a>
-shadow of Mount Monadnock, Camp Wanocksett is a great experience, filled with fun, new friends, and new experiences. Scouts attending summer camp can earn merit badges and complete other rank advancement requirements. Scouts in Troop 1 are strongly encouraged to attend Summer Camp every year.
+- Summer Camp - The troop offers two one-week summer camp opportunities each year: Treasure Valley and Camp Wanocksett. The 2013 handbook described Camp Wanocksett in Dublin, NH, on Thorndike Pond near <a id="page-10"></a>
+Mount Monadnock. Scouts attending summer camp can earn merit badges and complete other rank advancement requirements.
 
-Adults staying overnight at a Scouts BSA activity must have qualifying adult registration, as explained in [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/). Confirm current camp plans with troop leaders.
+Adults staying overnight at a Scouts BSA activity must have qualifying adult registration, as explained in [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/).
 
 - High Adventure Camps - Scouting America operates four [national high-adventure bases](https://www.scouting.org/partnerwithus/highadventure/): Philmont in New Mexico, Northern Tier in Minnesota, Sea Base in Florida, and Summit Bechtel Reserve in West Virginia. The 2013 handbook reported Troop 1 visits to the first three.
 
