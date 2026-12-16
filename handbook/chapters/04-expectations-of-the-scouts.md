@@ -50,7 +50,7 @@ Star, Life, and Eagle ranks require service in specified positions of responsibi
 
 For Star and Life, an approved leadership project may be an alternative to a listed position under the applicable rank requirement. This project alternative does not apply to Eagle.
 
-To help further leadership skills, the Scout might be selected to participate in the Rover Scout Training program. This is a focused scout leadership training course that helps the Scout develop basic leadership skills and use those skills in each of a progression of leadership roles in the Troop.
+Scouts can develop leadership skills through [Introduction to Leadership Skills for Troops (ILST)](https://www.scouting.org/training/youth/) and [National Youth Leadership Training (NYLT)](https://www.scouting.org/programs/scouts-bsa/resources/nylt/). ILST helps Scouts understand their troop leadership roles and is a national prerequisite for Scouts BSA members attending NYLT; the NYLT page lists all current eligibility requirements. Ask troop leaders about local selection and opportunities.
 
 
 <a id="service"></a>
