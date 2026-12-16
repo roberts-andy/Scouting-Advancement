@@ -9,8 +9,6 @@ Troop 1, Bolton, Massachusetts - Scouting America, Heart of New England Council,
 
 <a id="page-1"></a>
 
-![Historical Nashua Valley Council shoulder patch above the red Troop 1 numeral, from the 2013 cover.](assets/troop-1-patch.jpg)
-
 <a id="contents"></a>
 
 ## Contents
@@ -40,7 +38,7 @@ The linked contents below replace the printed contents on PDF pages 2-4. Page ma
   - [Youth Safety](chapters/02-troop-activities.md#youth-safety)
 - [3. Troop Organization](chapters/03-troop-organization.md#troop-organization)
   - [Scouting America National Council](chapters/03-troop-organization.md#boy-scouts-of-america-national-council)
-  - [Local Council - Heart of New England Council](chapters/03-troop-organization.md#local-council-nashua-valley-council)
+  - [Local Council - Heart of New England Council](chapters/03-troop-organization.md#local-council-heart-of-new-england-council)
   - [Chartering Organization](chapters/03-troop-organization.md#chartering-organization)
   - [Troop Structure](chapters/03-troop-organization.md#troop-structure)
     - [Patrols](chapters/03-troop-organization.md#patrols)

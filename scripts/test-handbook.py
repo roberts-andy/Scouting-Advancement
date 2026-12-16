@@ -13,7 +13,7 @@ HANDBOOK = ROOT / "handbook"
 CHAPTERS = HANDBOOK / "chapters"
 SOURCE_SHA256 = "22d3cbccca79a71a2d16c42bad4e9de38777dd71c5e1bda6000032d269d51490"
 PREFIX = "/Scouting-Advancement/"
-UNCHANGED_SOURCE_PAGES = {34, 40}
+UNCHANGED_SOURCE_PAGES = {34}
 
 
 class Document(HTMLParser):
@@ -139,8 +139,18 @@ def check():
         assert not set(document.pages) & set(pages), f"{path}: duplicate source page"
         pages.update(document.pages)
         documents[path] = document
-    assert documents[html_files[0]].image_count == 1, "Cover photograph missing"
-    assert sum(doc.tables for doc in documents.values()) == 3, "Survey tables missing"
+    assert documents[html_files[0]].image_count == 0, "Historical patch must not appear on the cover"
+    council = documents[CHAPTERS / "03-troop-organization.html"]
+    assert "local-council-heart-of-new-england-council" in council.ids
+    assert "local-council-nashua-valley-council" in council.ids, "Historical anchor compatibility lost"
+    for path in html_files:
+        visible = " ".join("".join(part) for part in documents[path].pages.values())
+        for former in ("Nashua Valley Council", "Massasoit District", "Grand Monadnock Lodge"):
+            assert former not in visible, f"{path}: former affiliation still visible: {former}"
+    assert "Mount Monadnock" in "".join(
+        "".join(part) for part in documents[CHAPTERS / "02-troop-activities.html"].pages.values()
+    ), "Geographical reference removed"
+    assert sum(doc.tables for doc in documents.values()) == 1, "Survey contact table missing"
     assert set(pages) == {1, *range(5, 45)}, "Source page markers missing"
 
     for number in range(5, 42):
@@ -167,21 +177,21 @@ def check():
             assert overlap >= 0.30, f"Insufficient source overlap on revised page {number}: {overlap:.2f}"
     print("PASS: unchanged source pages match; revised body pages retain source context.")
 
-    for number in range(42, 45):
-        original = re.sub(rf"\n\s*{number}\s*$", "", source[number - 1])
-        if number == 42:
-            original = original[original.index("Personal Information"):]
-        expected = Counter(re.findall(r"[a-z0-9]+", original.lower()))
-        actual = Counter(re.findall(r"[a-z0-9]+", "".join(pages[number]).lower()))
-        missing = expected - actual
-        replacements = {
-            42: Counter(),
-            43: Counter({"auto": 1, "bolton": 1, "cinematography": 1, "communications": 1, "computers": 1, "fair": 1, "fundraising": 1, "activities": 1}),
-            44: Counter({"lore": 1, "medicine": 1, "motor": 1, "boating": 1}),
-        }
-        missing -= replacements[number]
-        assert not missing, f"Survey page {number} missing words: {missing}"
-    print("PASS: survey fields and choices retained apart from documented updates and removals.")
+    survey_md = (CHAPTERS / "12-parent-interest-survey.md").read_text(encoding="utf-8")
+    survey = documents[CHAPTERS / "12-parent-interest-survey.html"]
+    survey_text = " ".join("".join(part) for part in survey.pages.values())
+    for text in (survey_md, survey_text):
+        for phrase in ("Preferred email", "Phone", "favorite hobbies and activities", "favorite sports",
+                       "Campouts (attend)", "Troop Committee membership", "First aid", "Outdoor cooking",
+                       "Merit badges or counseling interests", "Additional interests", "Print this page",
+                       "this site does not collect or submit personal information", "separate application"):
+            assert phrase in text, f"Printable survey missing: {phrase}"
+        for phrase in ("Phone (days)", "Phone (nights)", "Cell Phone", "Home E-mail address",
+                       "Work E-mail address", "American Business", "American Indian Culture"):
+            assert phrase not in text, f"Obsolete survey field or badge list remains: {phrase}"
+    assert "| Address |" not in survey_md, "Postal address should not be requested"
+    assert "https://www.scouting.org/skills/merit-badges/all/" in survey.links
+    print("PASS: printable survey retains volunteering and interests with simplified fields.")
 
     required = {
         "01-introduction": ["Scouting America", "seven ranks", "As an American", "First Parish of Bolton is Troop 1's chartered organization", "Tuesdays during the school year from 7:00 to 8:30 PM in Davis Hall", "Scouts learn from the example set by their adult leaders"],
@@ -193,9 +203,9 @@ def check():
         "07-scout-advancement": ["Scout rank does not require one", "not a retest", "review their progress"],
         "08-troop-administration": ["more than 72 hours", "prohibits youth drivers", "4.2.1.2", "whose Scout needs assistance with activity fees or required gear", "All inquiries are kept in strict confidence", "Current trip fees, payment arrangements, subsidies, and refunds remain to be confirmed", "registered female adult leader"],
         "09-troop-policies-and-procedures": ["Scout spirit is not measured by counting attendance", "two-year youth age-gap rule"],
-        "10-bottles-and-cans": ["two registered adult leaders age 21", "Forbush Mill Road", "primary fundraising activity"],
+        "10-bottles-and-cans": ["two registered adult leaders age 21", "primary fundraising activity"],
         "11-parental-involvement": ["qualifying adult registration", "separate application"],
-        "12-parent-interest-survey": ["American Indian Culture", "Health Care Professions", "Digital Technology"],
+        "12-parent-interest-survey": ["Merit badges or counseling interests", "official merit badge catalog"],
     }
     for name, phrases in required.items():
         document = documents[CHAPTERS / f"{name}.html"]
@@ -227,6 +237,29 @@ def check():
         rendered = " ".join("".join(part) for part in documents[CHAPTERS / f"{name}.html"].pages.values())
         for phrase in phrases:
             assert phrase in markdown and phrase in rendered, f"{name}: uniform guidance missing: {phrase}"
+    sorting = CHAPTERS / "10-bottles-and-cans.md"
+    sorting_markdown = sorting.read_text(encoding="utf-8")
+    sorting_html = " ".join("".join(part) for part in documents[sorting.with_suffix(".html")].pages.values())
+    for text in (sorting_markdown, sorting_html):
+        for phrase in (
+            "Two or three Scouts coordinate as a sorting team",
+            "usually on Saturday afternoon",
+            "find a replacement in advance",
+            "communicated in advance to the Bottles and Cans Coordinator",
+            "Work as a team until the sorting and cleanup are complete",
+            "Sorting on Sunday or after public hours requires permission",
+            "Confirm current access and permission with the town and troop coordinator",
+            "non-latex option",
+            "handle broken glass safely",
+            "Take an inventory of the shed supplies",
+            "confirm the current rule with the town",
+            "The 2013 handbook described hauling typically on Saturdays",
+        ):
+            assert phrase in text, f"Sorting guidance missing: {phrase}"
+        for phrase in ("25 empty boxes", "Collect beer case boxes", "Good sources for these boxes",
+                       "Firewater", "Country Cupboard", "Colonial Spirits", "Bacon's Wine",
+                       "case boxes you brought", "You remembered to bring boxes"):
+            assert phrase not in text, f"Removed box procurement still present: {phrase}"
     for path in CHAPTERS.glob("*.md"):
         text = path.read_text(encoding="utf-8").lower()
         assert "sole source of funds" not in text and "bolton fair" not in text, path
@@ -293,7 +326,7 @@ def check():
         check_links(path, links, markdown_docs)
     print("PASS: chapter contents, previous/next navigation, and HTML/Markdown links.")
     print("PASS: shared site navigation and stylesheet on every page.")
-    print("PASS: PDF checksum, heading structure, survey tables, and cover image.")
+    print("PASS: PDF checksum, heading structure, survey tables, and cover.")
 
 
 if __name__ == "__main__":

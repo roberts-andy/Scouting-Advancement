@@ -21,12 +21,8 @@ Scouting depends on youth and adult participation. The Troop 1 Scoutmaster and T
 | Field | Response |
 | --- | --- |
 | Name | ____________________ |
-| Address | ____________________ |
-| Phone (days) | ____________________ |
-| Phone (nights) | ____________________ |
-| Cell Phone | ____________________ |
-| Home E-mail address | ____________________ |
-| Work E-mail address | ____________________ |
+| Preferred email | ____________________ |
+| Phone | ____________________ |
 | List some of your favorite hobbies and activities: | ____________________ |
 | List some of your favorite sports: | ____________________ |
 
@@ -85,61 +81,17 @@ Expressing interest does not itself authorize overnight participation, driving, 
 
 ### Merit Badge Counseling
 
-If you have an interest, skill, or professional background that you think might lend itself to merit badge counseling, check all those that apply.
+If you have an interest, skill, or professional background that might lend itself to merit badge counseling, consult the [official merit badge catalog](https://www.scouting.org/skills/merit-badges/all/) and write in the badges or subjects that interest you.
 
-Counselors must complete a separate application, council review, and required training; see [counselor guidance](https://www.scouting.org/merit-badge-tips-guide/merit-badge-counselor/). The tables retain the historical survey's three-column choices with selected name corrections, not a complete current list. Consult the [merit badge catalog](https://www.scouting.org/skills/merit-badges/all/) and current program updates. Print this page or edit the Markdown to mark choices; this site does not collect or submit personal information.
+Counselors must complete a separate application, council review, and required training; see [counselor guidance](https://www.scouting.org/merit-badge-tips-guide/merit-badge-counselor/). Print this page to complete it; this site does not collect or submit personal information.
 
-| Choice | Choice | Choice |
-| --- | --- | --- |
-| American Business | American Cultures | American Heritage |
-| American Labor | Animal Science | Archaeology |
-| Archery | Architecture | Art |
-| Astronomy | Athletics | Automotive Maintenance |
-| Aviation | Backpacking | Basketry |
-| Bird Study | Bugling | Camping |
-| Canoeing | Chemistry | Moviemaking |
-| Citizenship in the Community | Citizenship in the Nation | Citizenship in the World |
-| Climbing | Coin Collecting | Collections |
-| Communication | Composite Materials | Digital Technology |
-| Cooking | Crime Prevention | Cycling |
-| Dentistry | Disabilities Awareness | Dog Care |
-| Drafting | Electricity | Electronics |
+Merit badges or counseling interests: ________________________________________
 
+Additional interests: ________________________________________
 
 <a id="page-44"></a>
 
-*Source PDF page 44 (survey continued).*
-
-| Choice | Choice | Choice |
-| --- | --- | --- |
-| Emergency Preparedness | Energy | Engineering |
-| Entrepreneurship | Environmental Science | Family Life |
-| Farm Mechanics | Fingerprinting | Fire Safety |
-| First Aid | Fish and Wildlife Management | Fishing |
-| Fly Fishing | Forestry | Gardening |
-| Genealogy | Geology | Golf |
-| Graphic Arts | Hiking | Home Repairs |
-| Horsemanship | American Indian Culture | Insect Study |
-| Journalism | Landscape Architecture | Law |
-| Leatherwork | Lifesaving | Mammal Study |
-| Health Care Professions | Metalwork | Model Design and Building |
-| Motorboating | Music | Nature |
-| Nuclear Science | Oceanography | Orienteering |
-| Painting | Personal Fitness | Personal Management |
-| Pets | Photography | Pioneering |
-| Plant Science | Plumbing | Pottery |
-| Public Health | Public Speaking | Pulp and Paper |
-| Radio | Railroading | Reading |
-| Reptile and Amphibian Study | Rifle Shooting | Rowing |
-| Safety | Salesmanship | Scholarship |
-| Scuba Diving | Sculpture | Shotgun Shooting |
-| Skating | Small-Boat Sailing | Snow Sports |
-| Soil and Water Conservation | Space Exploration | Sports |
-| Stamp Collecting | Surveying | Swimming |
-| Textile | Theater | Traffic Safety |
-| Truck Transportation | Veterinary Medicine | Water Sports |
-| Weather | Whitewater | Wilderness Survival |
-| Wood Carving | Woodwork |  |
+*Source PDF page 44 continued the historical merit badge list, which is replaced above by the current catalog link and write-in field.*
 
 <!-- chapter-end -->
 

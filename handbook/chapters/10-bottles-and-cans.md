@@ -13,7 +13,7 @@
 
 The Troop has built a shed at the Bolton Transfer Station for the purpose of sorting returnable bottles and cans deposited in the shed by Bolton residents. This section describes the procedures to be followed by Scouts and their parents when it's their turn to sort.
 
-The local schedules, supplies, access, and sorting procedures below come from the 2013 handbook and require confirmation with the coordinator and town.
+The troop has confirmed the sorting arrangements described below. Other sorting, disposal, supply, and hauling details come from the 2013 handbook and require confirmation with the coordinator and town.
 
 Collecting and redeeming bottles and cans is the Troop's primary fundraising activity.
 
@@ -31,32 +31,15 @@ Ask troop leaders through [Troop 1 on TroopWebHost](https://www.troopwebhost.org
 
 Before heading to the shed:
 
-- Give the other member of the sorting team a call to confirm attendance and arrange a time to meet. The 2013 schedule assigned two or three Scouts and recommended sorting Saturday afternoon; ask the coordinator about current assignments and access.
+- Two or three Scouts coordinate as a sorting team. Contact the other team members to confirm attendance and arrange a time to meet, usually on Saturday afternoon.
 
 - If you cannot attend, it is the Scout's responsibility to find a replacement in advance of their sorting date and to trade with another Scout. This trade is to be communicated in advance to the Bottles and Cans Coordinator.
 
 - Ensure that at least two registered adult leaders age 21 or older supervise the activity; parents alone do not automatically satisfy this requirement. Apply the female-leader rule when applicable and follow [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/). Adults should plan for broken glass and emergencies.
 
-- Collect beer case boxes from local convenience and package stores. These boxes are required to organize the bottles that are returned to the redemption center (cans and plastic bottles are sorted in large plastic bags). It is the responsibility of each team member to bring as many boxes as they can collect. You can never have too many and in general each Scout should plan on bringing around 25 empty boxes each time they sort. It's quite common to fill 50 or more case boxes each weekend. If you leave the collection of boxes for the last minute, chances are you won't be able to find enough.
-
-
 <a id="page-38"></a>
 
 *Source PDF page 38.*
-
-Good sources for these boxes are:
-
-- Firewater on Forbush Mill Road
-
-- Country Cupboard on Main Street
-
-- Colonial Spirits in the Shaw's plaza in Stow
-
-- Bacon's Wine and Spirits in Hudson
-
-All you have to do is ask.
-
-When dealing with local businesses, Scouts should explain that boxes are for troop fundraising and community service, and be polite and courteous. Confirm that the historical box sources above are still available.
 
 - Check the weather. While it's possible to get out of the weather and sort inside the shed, it's often more convenient to sort outside.
 
@@ -74,7 +57,7 @@ When dealing with local businesses, Scouts should explain that boxes are for tro
 
 - Is there an adequate supply of bags for the following week's sorters;
 
-- Is there an adequate supply of Latex gloves for the following week's sorters;
+- Is there an adequate supply of protective gloves for the following week's sorters;
 
 and
 
@@ -91,7 +74,7 @@ It's quite simple, really:
 
 1. Use appropriate protective gloves, with a non-latex option for anyone with latex sensitivity. Ask adult leaders how to handle broken glass safely.
 
-2. Returnable/redeemable glass bottles are placed in the case boxes you brought, 24 bottles to a box. Use only case boxes (not, for example, wine boxes). (You remembered to bring boxes, right?)
+2. Returnable/redeemable glass bottles are placed in case boxes, 24 bottles to a box. Use only case boxes (not, for example, wine boxes).
 
 3. Returnable/redeemable cans (typically soda cans) and plastic bottles (soda and sparkling water) are placed in one of several bins in the sorting shed. There are separate bins for aluminum cans, and for plastic bottles of different sizes (2 liter, liter, and half-liter); the bins are marked to indicate the type of container they are intended for. Each bin is lined with a large plastic bag. (You will also find plastic bags in the sorting shed.)
 
@@ -126,11 +109,11 @@ Confirm current sorting rules with the coordinator and redemption operator. [Mas
 
 ## Are We Done Yet?
 
-You're done when there are no bottles and cans left to sort, the shed is swept clean, the garbage brought to the compactor, the non recyclable glass, cardboard and paper deposited in their respective containers, the supplies have been put away and you have taken the inventory of what you have sorted to report to the Bottles and Cans Coordinator. Does this mean you have to plan on a full day at the shed? No. But it does mean that you cannot arrive at, say, 10am and call it a day at noon, as additional bottles and cans will surely be deposited until the transfer station closes, at 3pm.
+Work as a team until the sorting and cleanup are complete. The 2013 handbook described finishing when there are no bottles and cans left to sort, the shed is swept clean, garbage and recyclables are deposited in their respective containers, supplies are put away, and the sorted inventory is ready to report to the Bottles and Cans Coordinator. Confirm current disposal arrangements with the town and coordinator.
 
-Your sorting team can come when it wants, but you need to stay until the job is done. If you leave before the job is done, you will be required to return the following weekend to help the other team.
+The 2013 handbook said a team leaving before the job was done would return the following weekend to help the other team. Confirm whether this arrangement still applies.
 
-The 2013 handbook described sorting after public hours or on Sunday with troop permission. Confirm current access and any after-hours permission with the town and troop coordinator before making plans; see [town hours](https://www.bolton-ma.gov/Directory.aspx?did=36).
+Sorting on Sunday or after public hours requires permission. Confirm current access and permission with the town and troop coordinator before making plans; see [town hours](https://www.bolton-ma.gov/Directory.aspx?did=36).
 
 One approach that seldom works is for the team to work separately (one member/parent in the morning, another member/parent in the afternoon) as it is difficult to anticipate, for the morning crew, how many bottles and cans were left during the week (the Transfer Station is open on Wednesday and Friday), or, for the afternoon crew, how many bottles and cans came after the morning crew left or will come during their shift. The Troop strongly discourages separate sorting and it also discourages parents subbing for their Scouts, although parents may assist with the sorting.
 
@@ -158,7 +141,7 @@ The following items should be set aside during the sorting process and recycled/
 
 - Wine and liquor bottles go in the glass bin (sorted by clear/colored)
 
-- Plastic bags should go in the trash. No sticker is required for trash collected by the Scouts during the sorting process.
+- Plastic bags should go in the trash. The 2013 handbook said no sticker was required for trash collected during sorting; confirm the current rule with the town.
 
 Scouts should use caution if walking to the recycling bins.
 
@@ -184,7 +167,7 @@ You need this information so you can report it to the Bottles and Cans Coordinat
 
 ## Hauling
 
-Hauling is done, typically on Saturdays, by assigned Scouts and parents. When the shed is full of sorted and bagged/boxed bottles and cans (as reported at Tuesday's meeting), the assigned hauling team should haul at the earliest opportunity. This ensures that the Troop gets the money that it has worked for, and that Scouts have room to work in the shed while sorting.
+The 2013 handbook described hauling typically on Saturdays by assigned Scouts and parents, at the earliest opportunity when the shed was full of sorted bottles and cans. Confirm the current hauling team, schedule, redemption site, and safety arrangements with the coordinator.
 
 <!-- chapter-end -->
 
