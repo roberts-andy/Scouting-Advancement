@@ -1,0 +1,92 @@
+# Scouting Advancement
+
+Parent and counselor resources, with an archival Markdown conversion of the
+**Bolton Troop 1 Handbook: A Guide for Scouts and Parents (September 2013)**.
+
+## Converted handbook
+
+- [Read the site](handbook/index.html)
+- [Edit or read the complete Markdown](handbook/handbook.md)
+- [Original 44-page PDF](handbook/source/bolton-troop-1-handbook-2013.pdf)
+- [Unedited, page-delimited text extraction](handbook/source/extracted-layout.txt)
+
+The handbook includes all eleven chapters and the parent interest survey,
+including the three-column merit badge choices. It is an archive, **not current
+troop policy, safety guidance, or advancement requirements**. Policies and links
+are intentionally not modernized. Check current official guidance before use.
+
+## Editing and rebuilding
+
+Edit `handbook/handbook.md`, then run from the repository root using PowerShell 7:
+
+```powershell
+.\scripts\build-handbook.ps1
+```
+
+Check source coverage and local links after rebuilding:
+
+```powershell
+python .\scripts\test-handbook.py
+```
+
+Commit both the Markdown and the generated `handbook/index.html`. The build uses
+PowerShell's bundled Markdown renderer; it needs no downloaded packages, browser
+JavaScript, Jekyll theme, or external assets. The HTML template lives in
+`scripts/handbook-template.html`. Existing site sections are unchanged.
+
+For a local preview with Python:
+
+```powershell
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open `http://localhost:8000/handbook/`. Stop the server with Ctrl+C when finished.
+The Markdown itself also reads directly on GitHub.
+
+## Hosting on GitHub Pages
+
+No hosting or repository settings have been changed by this conversion.
+
+1. Review the content and confirm you have permission to publish the handbook,
+   cover photograph, and PDF. The original does not state a redistribution
+   license; this repository's software license does not establish those rights.
+   The handbook contains historical names, contacts, and local procedures.
+2. Merge or copy the reviewed changes to your intended publishing branch
+   (normally `main`).
+3. If you choose to publish, open **Settings > Pages**, select **Deploy from a
+   branch**, then choose that branch and **/(root)** and save.
+4. Use the site URL GitHub reports. The handbook is at `handbook/` beneath that
+   URL; the root home page includes a link to it.
+
+The checked-in static HTML works under a repository project-site prefix as well
+as a custom domain because all local links are relative. Do not select `docs/`;
+the site entry point is in the repository root. No Actions workflow is required.
+
+## Conversion provenance and limitations
+
+Source: user-provided `201721921461731416914554449.pdf`, 44 pages, dated September
+2013. The local original was read only. The repository PDF is a byte-for-byte copy.
+The transcription was extracted locally using Xpdf `pdftotext` 4.06; no OCR was
+needed. The raw layout extraction is included for independent comparison.
+
+- PDF page 1 becomes the title and cover photograph. The embedded JPEG was
+  extracted without recompression.
+- Printed contents on pages 2-4 are replaced by linked web contents; the printed
+  version remains in the PDF and extracted text.
+- All body text on pages 5-41 is retained, with headings, paragraphs, and lists
+  reflowed. Source page markers make comparison possible, including paragraphs
+  or list items continued across pages.
+- Survey pages 42-44 are reconstructed as labeled blank fields, task lists, and
+  three-column tables. Printed checkbox glyphs and writing-line lengths are
+  normalized; this is not an interactive submission form.
+- Original wording, apparent typos, dated terminology, and historical URLs are
+  retained. Wrapped URLs are rejoined and bare domains are made clickable using
+  `http://`; old external destinations have not been verified or replaced.
+- Text wrapping, fonts, decorative list bullets, page numbers, and exact
+  pagination are not reproduced. The PDF has one substantive embedded image
+  (the cover photograph); its other image objects are small list-marker glyphs
+  and their masks, represented as Markdown bullets.
+- A full visual rendering comparison of every PDF page was not available:
+  no local PDF renderer was installed, and downloading one failed at TLS
+  negotiation. Text coverage and the extracted figure were inspected locally.
+  Consult the retained PDF for exact visual layout.
