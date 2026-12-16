@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T01:40:24.030-05:00",
+  "title": "Design System: Troop adventure calendar",
+  "extensions": {
+    "shadows": [
+      { "name": "image-dialog", "value": "0 20px 70px rgba(0,0,0,.4)", "purpose": "Image dialog only; ordinary cards remain flat." }
+    ],
+    "motion": [
+      { "name": "image-hover", "value": "transform 450ms cubic-bezier(.16,1,.3,1)", "purpose": "Story and outing images scale to 1.035 on hover; reduced motion disables transitions." }
+    ],
+    "breakpoints": [
+      { "name": "compact-header", "value": "1000px" },
+      { "name": "stacked", "value": "720px" },
+      { "name": "wide-hero", "value": "1600px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square default action.",
+      "html": "<button class=\"ds-primary\">Explore adventure</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:14px 22px;border:1px solid var(--pine);border-radius:0;background:var(--pine);color:var(--white);font:700 13px/1.6 var(--body);cursor:pointer}.ds-primary:hover{background:var(--deep)}.ds-primary:focus-visible{outline:3px solid #3475b0;outline-offset:5px}.ds-primary:disabled{opacity:.6;cursor:wait}"
+    },
+    {
+      "name": "Trail Button",
+      "kind": "button",
+      "refersTo": "button-trail",
+      "description": "Chartreuse invitation action.",
+      "html": "<button class=\"ds-trail\">Explore adventure</button>",
+      "css": ".ds-trail{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:14px 22px;border:1px solid var(--trail);border-radius:0;background:var(--trail);color:var(--deep);font:700 13px/1.6 var(--body);cursor:pointer}.ds-trail:hover{background:#e9f8b6}.ds-trail:focus-visible{outline:3px solid #3475b0;outline-offset:5px}.ds-trail:disabled{opacity:.6;cursor:wait}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Transparent secondary action.",
+      "html": "<button class=\"ds-outline\">View calendar</button>",
+      "css": ".ds-outline{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:14px 22px;border:1px solid var(--pine);border-radius:0;background:transparent;color:var(--pine);font:700 13px/1.6 var(--body);cursor:pointer}.ds-outline:hover{background:#e5e9dd}.ds-outline:focus-visible{outline:3px solid #3475b0;outline-offset:5px}.ds-outline:disabled{opacity:.6;cursor:wait}"
+    },
+    {
+      "name": "Category Filter",
+      "kind": "chip",
+      "description": "Rounded category selector with pressed-state styling.",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">All adventures</button>",
+      "css": ".ds-filter{padding:7px 17px;border:1px solid var(--line);border-radius:24px;background:transparent;color:var(--ink);font:650 12px/1.6 var(--body);min-height:38px;cursor:pointer}.ds-filter:hover{border-color:var(--pine)}.ds-filter[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:white}.ds-filter:focus-visible{outline:3px solid #3475b0;outline-offset:5px}"
+    },
+    {
+      "name": "Preparation Select",
+      "kind": "input",
+      "description": "Native selection control within a frost preparation panel.",
+      "html": "<label class=\"ds-prep\">Sample preparation<select><option>Choose a sample</option></select></label>",
+      "css": ".ds-prep{display:block;color:var(--ink);font:600 13px/1.6 var(--body)}.ds-prep select{width:100%;padding:9px;margin-top:7px;color:var(--ink);background:white;border:1px solid #899b9c;font:inherit;cursor:pointer}.ds-prep select:focus-visible{outline:3px solid #3475b0;outline-offset:5px}"
+    },
+    {
+      "name": "Navigation Links",
+      "kind": "nav",
+      "description": "Quiet body-type navigation with underline state.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#adventures\" aria-current=\"page\">Adventures</a><a href=\"#calendar\">Calendar</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:28px;background:var(--paper);color:var(--ink);font-family:var(--body)}.ds-nav a{text-decoration:none;font-size:13px;font-weight:650;padding:9px 0;border-bottom:2px solid transparent}.ds-nav a:hover,.ds-nav a[aria-current]{border-color:var(--pine)}.ds-nav a:focus-visible{outline:3px solid #3475b0;outline-offset:5px}"
+    },
+    {
+      "name": "Logistics Panel",
+      "kind": "card",
+      "description": "Flat white operational container with ruled facts.",
+      "html": "<section class=\"ds-logistics\"><h2>At a glance</h2><dl><div><dt>Details</dt><dd>Editorial draft</dd></div></dl></section>",
+      "css": ".ds-logistics{background:white;color:var(--ink);padding:28px;border:1px solid var(--line);font:16px/1.6 var(--body)}.ds-logistics h2{margin:0;font:700 22px/.98 var(--body);letter-spacing:-.015em}.ds-logistics dl{margin:20px 0 27px}.ds-logistics dl>div{border-top:1px solid var(--line);padding:13px 0}.ds-logistics dt{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}.ds-logistics dd{margin:5px 0 0;font-size:14px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Outdoor field journal",
+    "overview": "Forest-green framing, frost-toned preparation areas, chartreuse trail markers, compressed display lettering, and landscape photography establish the built editorial world. This records the isolated local prototype, not a replacement identity for the existing site.\n\nExpressive story areas coexist with restrained planning surfaces. Calendar, list, logistics, and synthetic preparation controls use clear body type and visible structure rather than oversized display treatment.",
+    "keyCharacteristics": [
+      "Image-led stories; practical dates and preparation remain explicit.",
+      "Flat, square editorial layouts with selective rounded markers.",
+      "System fonts and responsive, keyboard-visible controls."
+    ],
+    "rules": [
+      { "name": "The Trail Marker Rule", "body": "Chartreuse marks invitation and emphasis; normal planning text stays ink on a light ground.", "section": "colors" },
+      { "name": "The Two Voices Rule", "body": "Display type introduces the adventure; body type carries calendar headings, event titles, logistics, and controls.", "section": "typography" }
+    ],
+    "dos": [
+      "Do preserve distinct editorial and operational type roles.",
+      "Do retain visible focus, image-overlay contrast, reduced-motion handling, and calendar/list alternatives.",
+      "Do label illustrative stock and editorial or synthetic content honestly."
+    ],
+    "donts": [
+      "Don't turn practical calendar and preparation screens into a display-type poster.",
+      "Don't apply pill corners or dialog shadows to every card.",
+      "Don't present stock landscapes as troop photography or a member-preview switch as authentication."
+    ]
+  }
+}

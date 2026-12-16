@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "previewDate": "2026-12-16",
+  "source": "https://www.troopwebhost.org/Troop1Bolton/Index.htm",
+  "media": {
+    "winter": {"src": "assets/winter.jpg", "alt": "Snow-laden evergreen trees in an illustrative winter forest", "caption": "Winter in Finland · Illustrative photograph, not a troop outing"},
+    "coast": {"src": "assets/coast.jpg", "alt": "Two bicycles beside a sandy coastline, an illustrative scene", "caption": "Coastal cycling mood · Illustrative photograph, not Nantucket or a troop outing"},
+    "mountain": {"src": "assets/mountain.jpg", "alt": "Autumn foliage across a New Hampshire mountain landscape", "caption": "New Hampshire landscape · Illustrative photograph, not Mount Wachusett"}
+  },
+  "events": [
+    {
+      "id": "klondike",
+      "title": "Klondike Derby",
+      "date": "2027-01-29",
+      "deadline": "2027-01-13",
+      "category": "Winter",
+      "image": "winter",
+      "tagline": "Trade the ordinary for a little winter.",
+      "description": "There is a different kind of quiet in the winter woods. The air feels sharper. Every step sounds a little louder. The Klondike Derby puts a winter adventure on the horizon—and gives your patrol a reason to get outside together.",
+      "invitation": "Pull on the layers. Bring your curiosity. Make room for a story that starts in the cold.",
+      "highlights": ["A winter outing to look forward to", "A chance to get outside with your patrol", "Preparation that is part of the adventure"],
+      "editorialNote": "Draft invitation inspired by the event name. Program, conditions, duration, and activities have not been verified.",
+      "logistics": {"Location": "To be confirmed by troop leaders", "Time & duration": "See official event details", "Cost": "Not supplied in this prototype", "Preparation": "Confirm the official packing list and leader guidance"}
+    },
+    {
+      "id": "wreaths",
+      "title": "Wreaths Across America",
+      "date": "2026-12-19",
+      "category": "Service",
+      "image": null,
+      "tagline": "A small act. A moment that matters.",
+      "description": "Some days are about going farther. This one is about pausing. Make space in a busy December for service, reflection, and being there alongside your troop.",
+      "invitation": "Bring a thoughtful spirit. Let the day be about something bigger than the calendar.",
+      "highlights": ["Service at the heart of the day", "Time together with purpose", "A different pace for December"],
+      "editorialNote": "Draft invitation only. Exact service activities and arrangements must be confirmed.",
+      "logistics": {"Location": "See official event details", "Time & duration": "To be confirmed", "What to bring": "Follow troop leader instructions"}
+    },
+    {
+      "id": "meeting",
+      "title": "Troop Meeting",
+      "date": "2026-12-22",
+      "category": "Meetings",
+      "image": null,
+      "tagline": "The next adventure starts before the trailhead.",
+      "description": "Catch up with your patrol and keep the next outing on your radar. A meeting is where an idea can begin to turn into a plan.",
+      "invitation": "Bring your questions and your next big idea.",
+      "highlights": ["Connect with your troop", "Look ahead together"],
+      "editorialNote": "Draft invitation, not a confirmed meeting agenda.",
+      "logistics": {"Location": "See official event details", "Time": "See official event details"}
+    },
+    {
+      "id": "wachusett",
+      "title": "Mount Wachusett Qualifying Hike",
+      "shortTitle": "A different point of view.",
+      "date": "2026-11-14",
+      "category": "Hiking",
+      "image": "mountain",
+      "tagline": "Leave the everyday at the trailhead.",
+      "description": "Boots on a trail. A little more sky between the trees. The Mount Wachusett hike is the starting point for a story about getting out of the usual routine and seeing the world from somewhere else.",
+      "invitation": "Imagine the trail story here—told by the troop, in their own words.",
+      "highlights": ["A mountain setting", "Room for a Scout-written trail story", "A place for permission-cleared photographs"],
+      "editorialNote": "Illustrative story draft, not a record of the hike, weather, route, accomplishments, or attendance.",
+      "logistics": {"Record": "Public event name and date only", "Trip recap": "Awaiting a verified, anonymized troop story"}
+    },
+    {
+      "id": "nantucket",
+      "title": "Nantucket Camp and Bike",
+      "shortTitle": "An island. Two wheels. A whole new pace.",
+      "date": "2026-10-10",
+      "category": "Cycling",
+      "image": "coast",
+      "tagline": "The adventure starts where the road meets the water.",
+      "description": "A ferry crossing changes the rhythm of a trip. The mainland slips away, an island comes into view, and two wheels become a new way to explore. Nantucket Camp and Bike brings camping, cycling, and an island horizon into one adventure.",
+      "invitation": "Salt air, spinning wheels, and somewhere new to pitch a tent: the ingredients for a story worth sharing.",
+      "highlights": ["Ferry to an island setting", "Camping and cycling", "A different way to explore"],
+      "editorialNote": "Draft editorial framing based on the public trip name and ferry/cycling context. Not a verified recap; no route, conditions, or participant experience is claimed.",
+      "logistics": {"Record": "Public event name and date; island ferry/cycling context", "Trip recap": "Awaiting a verified, anonymized troop story"}
+    },
+    {
+      "id": "corn-maze",
+      "title": "Corn Maze Campout",
+      "date": "2026-09-18",
+      "category": "Camping",
+      "image": null,
+      "tagline": "Take the scenic route. Even when it is a dead end.",
+      "description": "Not every adventure needs a mountain. Sometimes it starts with a maze, a campsite, and the promise of doing something a little different together.",
+      "invitation": "A good place for the troop's own story about an autumn escape.",
+      "highlights": ["An autumn campout setting", "A maze-inspired adventure"],
+      "editorialNote": "Illustrative draft, not a verified account of activities, weather, or attendance.",
+      "logistics": {"Record": "Public event name and date only", "Trip recap": "Awaiting a verified, anonymized troop story"}
+    },
+    {
+      "id": "operation-elf",
+      "title": "Operation Elf",
+      "date": "2026-12-13",
+      "category": "Service",
+      "image": null,
+      "tagline": "Make a little room for giving.",
+      "description": "December can fill up fast. Operation Elf makes space in the calendar for a different kind of story—one with service at its center.",
+      "invitation": "The real story belongs to the troop. This space is ready when they are.",
+      "highlights": ["A December service event", "Room for an anonymized troop-written reflection"],
+      "editorialNote": "Illustrative editorial draft. No recipients, activities, outcomes, or participant details are asserted.",
+      "logistics": {"Record": "Public event name and date only", "Trip recap": "Awaiting a verified, anonymized troop story"}
+    }
+  ]
+}

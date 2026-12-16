@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "notice": "Entirely synthetic demonstration. Not real member information, registration, or safety guidance.",
+  "events": {
+    "klondike": {
+      "rsvp": "Not decided",
+      "checklist": ["Read the official winter packing list", "Discuss preparation with a parent or guardian", "Check the official event for final arrangements"]
+    },
+    "wreaths": {
+      "rsvp": "Not decided",
+      "checklist": ["Read the official event instructions", "Confirm arrangements with a parent or guardian"]
+    },
+    "meeting": {
+      "rsvp": "Not decided",
+      "checklist": ["Check the official meeting notice"]
+    }
+  }
+}
