@@ -1,4 +1,4 @@
-"""Check transcription coverage, generated HTML, and project-site links locally."""
+"""Check transcription coverage, chapter navigation, and project-site links."""
 from collections import Counter
 from hashlib import sha256
 from html.parser import HTMLParser
@@ -9,7 +9,9 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 HANDBOOK = ROOT / "handbook"
+CHAPTERS = HANDBOOK / "chapters"
 SOURCE_SHA256 = "22d3cbccca79a71a2d16c42bad4e9de38777dd71c5e1bda6000032d269d51490"
+PREFIX = "/Scouting-Advancement/"
 
 
 class Document(HTMLParser):
@@ -43,9 +45,31 @@ class Document(HTMLParser):
         if self.page is not None:
             self.pages[self.page].append(data)
 
+    def handle_comment(self, data):
+        if data.strip() == "chapter-end":
+            self.page = None
+
 
 def compact(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def check_links(path, links, documents):
+    base = "https://example.test" + PREFIX + path.relative_to(ROOT).as_posix()
+    for link in links:
+        parts = urlsplit(link)
+        if parts.scheme or parts.netloc:
+            continue
+        resolved = urlsplit(urljoin(base, link))
+        assert resolved.path.startswith(PREFIX), f"{path}: escapes project prefix: {link}"
+        target = ROOT / unquote(resolved.path[len(PREFIX):])
+        if target.is_dir():
+            target /= "index.html"
+        assert target.is_file(), f"{path}: missing target: {link}"
+        if resolved.fragment and target in documents:
+            assert unquote(resolved.fragment) in documents[target].ids, (
+                f"{path}: missing anchor: {link}"
+            )
 
 
 def check():
@@ -55,13 +79,28 @@ def check():
         encoding="utf-8"
     ).split("\f")
     assert len(source) == 45 and not source[-1].strip(), "Expected 44 source pages"
-    document = Document()
-    document.feed((HANDBOOK / "index.html").read_text(encoding="utf-8"))
-    assert not [k for k, v in Counter(document.ids).items() if v > 1], "Duplicate IDs"
-    assert document.heading_counts["h1"] == 1
-    assert document.heading_counts["h2"] == 13, "Contents, eleven chapters, survey"
-    assert document.tables == 3, "Personal fields and two merit badge tables"
-    assert document.image_count == 1, "Cover photograph missing"
+
+    markdown_files = sorted(CHAPTERS.glob("*.md"))
+    assert len(markdown_files) == 12, "Expected eleven chapters and the parent survey"
+    html_files = [HANDBOOK / "index.html"] + [
+        path.with_suffix(".html") for path in markdown_files
+    ]
+    assert set(CHAPTERS.glob("*.html")) == set(html_files[1:]), "Unexpected HTML pages"
+    documents = {}
+    pages = {}
+    for path in html_files:
+        document = Document()
+        document.feed(path.read_text(encoding="utf-8"))
+        assert not [k for k, v in Counter(document.ids).items() if v > 1], (
+            f"{path}: duplicate IDs"
+        )
+        assert document.heading_counts["h1"] == 1, f"{path}: expected one h1"
+        assert not set(document.pages) & set(pages), f"{path}: duplicate source page"
+        pages.update(document.pages)
+        documents[path] = document
+    assert documents[html_files[0]].image_count == 1, "Cover photograph missing"
+    assert sum(doc.tables for doc in documents.values()) == 3, "Survey tables missing"
+    assert set(pages) == {1, *range(5, 45)}, "Source page markers missing"
 
     for number in range(5, 42):
         lines = source[number - 1].splitlines()
@@ -70,39 +109,54 @@ def check():
         assert lines.pop().strip() == str(number), f"Source footer page {number}"
         original = "\n".join(lines)
         original = re.sub(r"(?m)^\s*o ", "", original)
-        original = re.sub(r"(?m)^(\s*)\d+\.\s+(?!Introduction|Troop|Expectations|Scout|Bottles|Parental)", r"\1", original)
-        actual = "".join(document.pages[number])
+        original = re.sub(
+            r"(?m)^(\s*)\d+\.\s+(?!Introduction|Troop|Expectations|Scout|Bottles|Parental)",
+            r"\1",
+            original,
+        )
+        actual = "".join(pages[number])
         actual = re.sub(rf"Source PDF page {number}\.", "", actual)
         assert compact(original) == compact(actual), f"Text differs on page {number}"
-    print("PASS: source text preserved in order on all 37 body pages (5-41).")
+    print("PASS: body text preserved in source order on pages 5-41.")
 
-    # Survey columns are intentionally reconstructed, so compare token coverage
-    # instead of the layout extractor's interleaved column reading order.
     for number in range(42, 45):
         original = re.sub(rf"\n\s*{number}\s*$", "", source[number - 1])
         expected = Counter(re.findall(r"[a-z0-9]+", original.lower()))
-        actual = Counter(re.findall(r"[a-z0-9]+", "".join(document.pages[number]).lower()))
+        actual = Counter(re.findall(r"[a-z0-9]+", "".join(pages[number]).lower()))
         missing = expected - actual
         assert not missing, f"Survey page {number} missing words: {missing}"
-    print("PASS: all survey words retained on pages 42-44; all 44 pages accounted for.")
+    print("PASS: all survey words retained; all 44 source pages accounted for.")
 
-    site_prefix = "/Scouting-Advancement/"
-    for link in document.links:
-        parts = urlsplit(link)
-        if parts.scheme or parts.netloc:
-            continue
-        resolved = urlsplit(urljoin("https://example.test" + site_prefix + "handbook/", link))
-        assert resolved.path.startswith(site_prefix), f"Escapes project prefix: {link}"
-        relative = unquote(resolved.path[len(site_prefix):])
-        path = ROOT / relative
-        if path.is_dir():
-            path /= "index.html"
-        assert path.is_file(), f"Missing local target: {link}"
-        if resolved.fragment and path == HANDBOOK / "index.html":
-            assert unquote(resolved.fragment) in document.ids, f"Missing anchor: {link}"
+    for path, document in documents.items():
+        check_links(path, document.links, documents)
+    landing = documents[html_files[0]]
+    for index, path in enumerate(html_files[1:]):
+        relative = "chapters/" + path.name
+        assert any(link.startswith(relative + "#") for link in landing.links), (
+            f"Missing contents link to {path.name}"
+        )
+        links = documents[path].links
+        assert "../index.html" in links, f"Missing contents navigation in {path.name}"
+        if index:
+            assert html_files[index].name in links, f"Missing previous link in {path.name}"
+        if index + 2 < len(html_files):
+            assert html_files[index + 2].name in links, f"Missing next link in {path.name}"
     assert 'href="handbook/"' in (ROOT / "index.html").read_text(encoding="utf-8")
-    print(f"PASS: {len(document.links)} link/image targets and all handbook anchors resolve.")
-    print("PASS: original PDF checksum, heading structure, tables, and cover image.")
+
+    # Validate links in the Markdown source as well as in the generated site.
+    markdown_paths = [HANDBOOK / "README.md"] + markdown_files
+    markdown_docs = {}
+    for path in markdown_paths:
+        text = path.read_text(encoding="utf-8")
+        document = Document()
+        document.ids = re.findall(r'<a id="([^"]+)"></a>', text)
+        markdown_docs[path] = document
+    for path in markdown_paths:
+        text = path.read_text(encoding="utf-8")
+        links = re.findall(r"\]\(([^)]+)\)", text)
+        check_links(path, links, markdown_docs)
+    print("PASS: chapter contents, previous/next navigation, and HTML/Markdown links.")
+    print("PASS: PDF checksum, heading structure, survey tables, and cover image.")
 
 
 if __name__ == "__main__":

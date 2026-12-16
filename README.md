@@ -6,7 +6,8 @@ Parent and counselor resources, with an archival Markdown conversion of the
 ## Converted handbook
 
 - [Read the site](handbook/index.html)
-- [Edit or read the complete Markdown](handbook/handbook.md)
+- [Browse the Markdown contents and chapter links](handbook/README.md)
+- [Chapter Markdown files](handbook/chapters/)
 - [Original 44-page PDF](handbook/source/bolton-troop-1-handbook-2013.pdf)
 - [Unedited, page-delimited text extraction](handbook/source/extracted-layout.txt)
 
@@ -17,7 +18,8 @@ are intentionally not modernized. Check current official guidance before use.
 
 ## Editing and rebuilding
 
-Edit `handbook/handbook.md`, then run from the repository root using PowerShell 7:
+Edit `handbook/README.md` for the contents or the corresponding file in
+`handbook/chapters/`, then run from the repository root using PowerShell 7:
 
 ```powershell
 .\scripts\build-handbook.ps1
@@ -29,7 +31,9 @@ Check source coverage and local links after rebuilding:
 python .\scripts\test-handbook.py
 ```
 
-Commit both the Markdown and the generated `handbook/index.html`. The build uses
+Commit the Markdown and the corresponding generated HTML, including
+`handbook/index.html` for the contents and the `.html` pages alongside their
+chapter Markdown files. The build uses
 PowerShell's bundled Markdown renderer; it needs no downloaded packages, browser
 JavaScript, Jekyll theme, or external assets. The HTML template lives in
 `scripts/handbook-template.html`. Existing site sections are unchanged.
@@ -41,7 +45,8 @@ python -m http.server 8000 --bind 127.0.0.1
 ```
 
 Open `http://localhost:8000/handbook/`. Stop the server with Ctrl+C when finished.
-The Markdown itself also reads directly on GitHub.
+The Markdown links point to Markdown files for GitHub; the build translates them
+to the equivalent HTML links for the site. The Markdown also reads directly on GitHub.
 
 ## Hosting on GitHub Pages
 
