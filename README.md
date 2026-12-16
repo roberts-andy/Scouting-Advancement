@@ -35,8 +35,16 @@ Commit the Markdown and the corresponding generated HTML, including
 `handbook/index.html` for the contents and the `.html` pages alongside their
 chapter Markdown files. The build uses
 PowerShell's bundled Markdown renderer; it needs no downloaded packages, browser
-JavaScript, Jekyll theme, or external assets. The HTML template lives in
-`scripts/handbook-template.html`. Existing site sections are unchanged.
+JavaScript libraries, Jekyll theme, or external assets. The HTML template lives in
+`scripts/handbook-template.html`; the chapter sidebar is generated from the
+contents in `handbook/README.md`. JavaScript enhances the responsive menu and
+current-section indicator; links and the expanded menu still work without it.
+Existing site sections are unchanged.
+
+The handbook navigation and link presentation are adapted from the
+[IQP Writing Guide](https://github.com/ProfRobertsWPI/iqp), which is dedicated
+to the public domain under [CC0 1.0](https://github.com/ProfRobertsWPI/iqp/blob/main/LICENSE).
+No guide text or institutional branding is reused.
 
 For a local preview with Python:
 

@@ -24,6 +24,9 @@ class Document(HTMLParser):
         self.heading_counts = Counter()
         self.tables = 0
         self.image_count = 0
+        self.chapter_links = []
+        self.section_links = []
+        self.home_links = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -32,10 +35,18 @@ class Document(HTMLParser):
             if re.fullmatch(r"page-\d+", attrs["id"]):
                 self.page = int(attrs["id"][5:])
                 self.pages[self.page] = []
-        if tag in {"a", "img"}:
-            key = "href" if tag == "a" else "src"
+        if tag in {"a", "img", "link", "script"}:
+            key = "href" if tag in {"a", "link"} else "src"
             if key in attrs:
                 self.links.append(attrs[key])
+        if tag == "a":
+            classes = attrs.get("class", "").split()
+            if "chapter-link" in classes:
+                self.chapter_links.append(attrs)
+            if "section-link" in classes:
+                self.section_links.append(attrs)
+            if "home-link" in classes:
+                self.home_links.append(attrs)
         if re.fullmatch(r"h[1-6]", tag):
             self.heading_counts[tag] += 1
         self.tables += tag == "table"
@@ -82,6 +93,12 @@ def check():
 
     markdown_files = sorted(CHAPTERS.glob("*.md"))
     assert len(markdown_files) == 12, "Expected eleven chapters and the parent survey"
+    contents = (HANDBOOK / "README.md").read_text(encoding="utf-8")
+    toc_entries = re.findall(
+        r"(?m)^( +)- \[[^\]]+\]\(chapters/([^#]+)\.md#([^)]+)\)",
+        contents,
+    )
+    expected_sections = Counter(f"{name}.html#{anchor}" for _, name, anchor in toc_entries)
     html_files = [HANDBOOK / "index.html"] + [
         path.with_suffix(".html") for path in markdown_files
     ]
@@ -95,6 +112,18 @@ def check():
             f"{path}: duplicate IDs"
         )
         assert document.heading_counts["h1"] == 1, f"{path}: expected one h1"
+        assert len(document.chapter_links) == 12, f"{path}: incomplete chapter navigation"
+        actual_sections = Counter(
+            link["href"].removeprefix("chapters/") for link in document.section_links
+        )
+        assert actual_sections == expected_sections, f"{path}: section navigation differs from contents"
+        assert len(document.home_links) == 1, f"{path}: missing contents navigation"
+        current = [link for link in document.chapter_links + document.home_links if link.get("aria-current") == "page"]
+        assert len(current) == 1, f"{path}: expected one current-page navigation link"
+        if path == html_files[0]:
+            assert current[0] in document.home_links, f"{path}: wrong current page"
+        else:
+            assert current[0].get("href") == path.name, f"{path}: wrong current chapter"
         assert not set(document.pages) & set(pages), f"{path}: duplicate source page"
         pages.update(document.pages)
         documents[path] = document
