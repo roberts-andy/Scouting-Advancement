@@ -202,6 +202,31 @@ def check():
         text = " ".join("".join(part) for part in document.pages.values())
         for phrase in phrases:
             assert phrase in text, f"{name}: revised content missing: {phrase}"
+    uniform_phrases = {
+        "05-troop-meetings": [
+            "The 2013 handbook also described the following uniform details, which need confirmation",
+            "Neckerchief slide",
+        ],
+        "09-troop-policies-and-procedures": [
+            "Scout Shirt and the Troop's grey/red neckerchief",
+            "acceptable alternative to the neckerchief at Troop meetings for Scouts who have attained the rank of Star",
+            "Scout pants, belt and socks are encouraged but are not required",
+            "Neat, clean blue jeans may be worn instead of Scout pants to meetings",
+            "Class A uniforms must be worn to all meetings",
+            "any event in which the Troop is seen by the general public",
+            "Troop's gray t-shirt or another t-shirt from an approved Scouting event",
+            "whenever the planned event involves strenuous physical activity",
+            "One Class B t-shirt is provided by the Troop to each Scout",
+            "This historical sash guidance needs troop confirmation",
+            "Confirm current sash guidance with troop leaders",
+            "must not reject a candidate solely for uniforming or require purchasing clothing",
+        ],
+    }
+    for name, phrases in uniform_phrases.items():
+        markdown = (CHAPTERS / f"{name}.md").read_text(encoding="utf-8")
+        rendered = " ".join("".join(part) for part in documents[CHAPTERS / f"{name}.html"].pages.values())
+        for phrase in phrases:
+            assert phrase in markdown and phrase in rendered, f"{name}: uniform guidance missing: {phrase}"
     for path in CHAPTERS.glob("*.md"):
         text = path.read_text(encoding="utf-8").lower()
         assert "sole source of funds" not in text and "bolton fair" not in text, path

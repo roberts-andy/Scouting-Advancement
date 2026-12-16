@@ -20,11 +20,13 @@ Attendance is open to troop members, including Scouts, adult leaders, committee 
 
 ## Attendance
 
-Scouts and leaders are expected to arrive on time and wearing the troop's formal "Class A" field uniform. Scouts should also bring their Scouts BSA Handbook. The 2013 uniform description was:
+Scouts and leaders are expected to arrive on time and wearing the troop's formal "Class A" field uniform. Scouts should also bring their Scouts BSA Handbook. See [Uniforms](09-troop-policies-and-procedures.md#class-a-uniform) for the Scout shirt, troop neckerchief, and bolo option for eligible Scouts.
+
+The 2013 handbook also described the following uniform details, which need confirmation:
 
 - Button-down Scout shirt with all appropriate insignia; the shirt must be tucked into the Scout's pants.
 
-- Neckerchief and slide. (Scouts Star rank and higher can choose to wear a Scout bolo.)
+- Neckerchief slide.
 
 - Closed-toe shoes, boots, or sneakers.
 
