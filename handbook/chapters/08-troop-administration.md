@@ -18,7 +18,7 @@ This section describes some of the forms, procedures, rules, and regulations fol
 
 ## Dues
 
-Ask the Troop Committee for current dues, registration fees, billing dates, financial assistance, and whether a [Scout Life](https://www.scouting.org/resources/scout-life-magazine/) subscription is included. National registration and unit dues are distinct; a board of review must not be delayed merely because unit dues are unpaid. See the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/).
+Current dues, registration fees, billing dates, and whether a [Scout Life](https://www.scouting.org/resources/scout-life-magazine/) subscription is included remain to be confirmed. National registration and unit dues are distinct; a board of review must not be delayed merely because unit dues are unpaid. See the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/).
 
 
 <a id="membership-documents"></a>
@@ -32,9 +32,9 @@ Each Scout receives a membership card for the current year. The Scoutmaster keep
 
 ## Activities Fees
 
-The Troop typically charges $15.00 per participant in advance when the Scout commits to attend a specific activity for most campouts to partially cover the cost of the food; the balance of the costs associated with most camping trips comes from the bottles and cans fund. This amount may be higher if the trip involves special activities. On special trips such as Nantucket (involving the rental of bicycles, ferry fees, etc.), the cost of the activity is estimated and collected in advance. For trips to Philmont or other High Adventure camps and other special excursions or events, the fee is determined well in advance of the event so that payments can be paid over a period of time. The fee for summer camp is also made known well in advance of the due date. Once the Troop has made a financial commitment on behalf of the participant, a refund of the pre-paid amount may not be feasible.
+The 2013 handbook described a typical $15.00 advance charge per participant for most campouts, with other costs covered by bottles-and-cans funds. It described higher or separately estimated fees for special trips and summer camp, advance payment arrangements, and the possibility that a refund might not be feasible after the Troop made a financial commitment. Current trip fees, payment arrangements, subsidies, and refunds remain to be confirmed.
 
-No Scout is ever denied the opportunity to participate in any activity because of a lack of funds. For activities such as Philmont and Wanocksett summer camp, funding resources are available to the Scoutmaster to assist in payment of these fees. Any parent or guardian whose Scout needs financial assistance or assistance with required gear should contact the Scoutmaster. All inquiries are kept in strict confidence.
+No Scout is ever denied the opportunity to participate in any activity because of a lack of funds. Any parent or guardian whose Scout needs assistance with activity fees or required gear should contact the Scoutmaster. All inquiries are kept in strict confidence.
 
 
 <a id="page-27"></a>

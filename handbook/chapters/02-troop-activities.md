@@ -57,7 +57,7 @@ Scouts and interested parents are requested to commit to attending camping trips
 
 *Source PDF page 11.*
 
-Fees for most trips are limited to the cost for food (typically $15 per person), as other fees associated with most trips are typically subsidized by the Troop with funds raised from redeemed bottles and cans. Some trips (like the one to Camp Richard on Nantucket) have larger fees as they involve transportation and lodging costs. Checks for trip fees should be made payable to "Troop 1 Bolton" and must be handed in at the meeting two weeks prior to the trip.
+The 2013 handbook described most trip fees as the cost of food, typically $15 per person, with other costs subsidized by bottles-and-cans funds. It also described higher fees for some trips and checks payable to "Troop 1 Bolton" two weeks in advance. Current trip fees, subsidies, payment arrangements, and refunds remain to be confirmed.
 
 
 <a id="fires-and-cooking"></a>
