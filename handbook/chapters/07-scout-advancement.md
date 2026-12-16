@@ -47,7 +47,7 @@ As Scouts advance in Scouting, they are expected to assume positions of responsi
 
 In addition to learning specific skills, a very important element of advancement is for a Scout to exhibit Scout Spirit and to participate in and contribute to Troop meetings and activities. The 2013 handbook described Scout Spirit as follows:
 
-Scout spirit applies to how a Scout lives and conducts his `daily' life. He shows Scout spirit by being a role model to his peers, living by the Scout Oath and Law. The concept of Scout spirit is not based on how many Scouting events or outings a Scout attends, but rather by how he helps bring out the best in others as a reflection of his own character and attitude in his `daily' life.
+Scout spirit applies to how a Scout lives and conducts daily life. Scouts show Scout spirit by being role models to their peers and living by the Scout Oath and Law. The concept of Scout spirit is not based on how many Scouting events or outings a Scout attends, but rather on how Scouts help bring out the best in others as a reflection of their character and attitude in daily life.
 
 
 <a id="page-24"></a>
@@ -63,15 +63,15 @@ Scouts are encouraged to participate in troop and patrol activities and to fulfi
 
 In short, a Scout advances by:
 
-- Learning and mastering required subjects for his rank
+- Learning and mastering required subjects for their rank
 
 - Meeting other requirements specific to each rank
 
-- Being tested on what he has learned
+- Being tested on what they have learned
 
 - Participating in a board of review when required for the rank; Scout rank does not require one
 
-- Being recognized for his achievements.
+- Being recognized for their achievements.
 
 The Leadership, it's Scoutmaster and Advancement Chair (a Troop Committee position), along with the other adult leaders assist and motivate each Scout to learn and develop the specific skills necessary to achieve the next Scout rank. Where practical, advancement is pursued in groups of other Scouts seeking to attain the same rank. Adult leaders and older Scouts usually instruct during meetings and on activities to help the Scouts learn the skills and obtain merit badges required for advancement in rank.
 
@@ -80,7 +80,7 @@ The Leadership, it's Scoutmaster and Advancement Chair (a Troop Committee positi
 
 ## Scoutmaster's Conference and Boards of Review
 
-A Scout may at any time request an informal conference with the Scoutmaster or Committee Members to review his progress or discuss any issues or concerns.
+A Scout may at any time request an informal conference with the Scoutmaster or Committee Members to review their progress or discuss any issues or concerns.
 
 The Scoutmaster's conference is an opportunity to discuss a Scout's progress and goals. It need not be the last requirement completed before a board of review. A board of review is not a retest; membership and procedures depend on the rank. See the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/).
 

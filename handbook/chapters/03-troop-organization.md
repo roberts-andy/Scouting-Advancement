@@ -75,7 +75,7 @@ At a bird's eye view, the Troop's structure is organized as follows:
 
 ### Patrols
 
-The Scouts in the Troop are organized into patrols, each one typically consisting of six to eight Scouts led by a Patrol Leader and his Assistant Patrol Leader. The Patrol Method is a central tenet of scouting and around which concept the Troop is organized. With the assistance of the Senior Patrol Leader (an older Scout who oversees all Patrol Leaders) and adult leaders, the Patrol Leaders learn leadership skills and foster teamwork as they teach the other Scouts in the patrol new skills. Patrol leaders are elected annually by their Patrol.
+The Scouts in the Troop are organized into patrols, each one typically consisting of six to eight Scouts led by a Patrol Leader and an Assistant Patrol Leader. The Patrol Method is a central tenet of scouting and around which concept the Troop is organized. With the assistance of the Senior Patrol Leader (an older Scout who oversees all Patrol Leaders) and adult leaders, the Patrol Leaders learn leadership skills and foster teamwork as they teach the other Scouts in the patrol new skills. Patrol leaders are elected annually by their Patrol.
 
 
 <a id="senior-patrol-leader"></a>
@@ -91,7 +91,7 @@ Overseeing all Patrol Leaders is the Senior Patrol Leader, the Troop's effective
 
 The Senior Patrol Leader, in consultation with the Scoutmaster, appoints certain other scout leadership positions in the Troop such as the Assistant Senior Patrol Leader, Chaplain Aide, Historian, Librarian, Quartermaster and Scribe. These positions report to the Assistant Senior Patrol Leader.
 
-The Senior Patrol Leader, his Assistant Patrol Leader, the Patrol Leaders, and the Troop Guide form the voting members of the Patrol Leader's Council (PLC). The PLC, with the advice and counsel of the Scoutmaster, decides, plans and manages the Troop's agenda, activity calendar and plans the Troop's weekly meetings. If a Patrol has a concern or problem, it is the Patrol Leader's responsibility to bring the concern or problem to the attention of the PLC. The PLC usually meets on the last Sunday of the month at 6:30 PM in Davis Hall.
+The Senior Patrol Leader, an Assistant Patrol Leader, the Patrol Leaders, and the Troop Guide form the voting members of the Patrol Leader's Council (PLC). The PLC, with the advice and counsel of the Scoutmaster, decides, plans and manages the Troop's agenda, activity calendar and plans the Troop's weekly meetings. If a Patrol has a concern or problem, it is the Patrol Leader's responsibility to bring the concern or problem to the attention of the PLC. The PLC usually meets on the last Sunday of the month at 6:30 PM in Davis Hall.
 
 
 <a id="other-troop-positions"></a>
@@ -119,7 +119,7 @@ The Den Chief works with the Cub Scouts, Webelos Scouts and Den Leaders in the C
 
 ### Historian
 
-This Scout collects and preserves Troop photographs, news stories, trophies, flags, scrapbooks, awards, and other memorabilia. He might also collect and organize information about former Scouts and leaders and make materials available for Scouting activities, media contacts and Troop history projects.
+This Scout collects and preserves Troop photographs, news stories, trophies, flags, scrapbooks, awards, and other memorabilia. They might also collect and organize information about former Scouts and leaders and make materials available for Scouting activities, media contacts and Troop history projects.
 
 
 <a id="page-16"></a>
@@ -138,21 +138,21 @@ This Scout oversees the care and use of Troop books, pamphlets, magazines, audio
 
 ### Order of the Arrow Troop Representative
 
-This Scout, who must be an elected member of the Order of the Arrow, serves as a communication link between the Troop and the local Order of the Arrow lodge or chapter. By enhancing the image of the Order as a service arm to the Troop, he promotes the OA in the Troop while encouraging year-round and resident camping in the Troop and participation of older Scouts in high-adventure programs. The Order of the Arrow Representative is appointed by the Scoutmaster and reports to both the Scoutmaster and the Lodge Chapter Chief.
+This Scout, who must be an elected member of the Order of the Arrow, serves as a communication link between the Troop and the local Order of the Arrow lodge or chapter. By enhancing the image of the Order as a service arm to the Troop, they promote the OA in the Troop while encouraging year-round and resident camping in the Troop and participation of older Scouts in high-adventure programs. The Order of the Arrow Representative is appointed by the Scoutmaster and reports to both the Scoutmaster and the Lodge Chapter Chief.
 
 
 <a id="quartermaster"></a>
 
 ### Quartermaster
 
-This Scout is the supply and equipment boss. He keeps a current inventory of Troop's equipment and sees that it is in good condition. He works with Patrols as they check equipment in and out of the equipment shed. He may work closely with a member of the Troop Committee in this very important role - it's no fun getting to a camp site and learning that your tent doesn't have all its poles!
+This Scout is the supply and equipment boss. They keep a current inventory of Troop's equipment and see that it is in good condition. They work with Patrols as they check equipment in and out of the equipment shed. They may work closely with a member of the Troop Committee in this very important role - it's no fun getting to a camp site and learning that your tent doesn't have all its poles!
 
 
 <a id="scribe"></a>
 
 ### Scribe
 
-This Scout is the Troop's secretary. He attends meetings of the Patrol Leaders' Council as a non-voting member and keeps a log of their discussions. During Troop meetings, he records attendance and dues payments. He may work closely with a member of the Troop Committee.
+This Scout is the Troop's secretary. They attend meetings of the Patrol Leaders' Council as a non-voting member and keep a log of their discussions. During Troop meetings, they record attendance and dues payments. They may work closely with a member of the Troop Committee.
 
 
 <a id="instructor"></a>
@@ -171,14 +171,14 @@ This is an older Scout and Troop member proficient both in a particular Scouting
 
 ### Junior Assistant Scoutmaster
 
-This is a Scout of at least 16 years of age who has shown outstanding leadership skills. This position is appointed by the Scoutmaster. The Junior Assistant Scoutmaster (JASM) follows the guidance of the Scoutmaster in providing support and supervision to other Scout leaders in the Troop. They are members of the PLC. Upon his 18th birthday, a JASM is eligible to become an Assistant Scoutmaster. The JASM is appointed by and reports to the Scoutmaster.
+This is a Scout of at least 16 years of age who has shown outstanding leadership skills. This position is appointed by the Scoutmaster. The Junior Assistant Scoutmaster (JASM) follows the guidance of the Scoutmaster in providing support and supervision to other Scout leaders in the Troop. They are members of the PLC. Upon their 18th birthday, a JASM is eligible to become an Assistant Scoutmaster. The JASM is appointed by and reports to the Scoutmaster.
 
 
 <a id="troop-guide"></a>
 
 ### Troop Guide
 
-This Scout is both a leader and a mentor to the members of a new-Scout patrol (that is, a patrol consisting mostly of first-year Scouts). The Troop Guide is an older Scout, at least First Class in rank, and his role is to help the Patrol Leader of a new-Scout patrol in much the same way that a Scoutmaster works with a SPL - providing direction, coaching, and support as determined by the skill level and morale of the Patrol Leader and members of the new-Scout patrol. The Troop Guide is appointed by and reports to the Scoutmaster.
+This Scout is both a leader and a mentor to the members of a new-Scout patrol (that is, a patrol consisting mostly of first-year Scouts). The Troop Guide is an older Scout, at least First Class in rank, and their role is to help the Patrol Leader of a new-Scout patrol in much the same way that a Scoutmaster works with a SPL - providing direction, coaching, and support as determined by the skill level and morale of the Patrol Leader and members of the new-Scout patrol. The Troop Guide is appointed by and reports to the Scoutmaster.
 
 
 <a id="scoutmaster"></a>
@@ -192,7 +192,7 @@ The Scoutmaster is appointed by the chartered organization. The Scoutmaster has 
 
 ### Troop Committee
 
-The Troop Committee consists of several positions, or chairs, staffed by adult volunteers. Positions on the Troop Committee include the Troop Committee Chair and the Advancement Chair. The Committee has the responsibility to advise the Scoutmaster and Assistant Scoutmasters; support the "boy-led Troop" by being the adult volunteers facilitating activities, raise the necessary funds to keep the Troop on a sound financial footing; purchase equipment for the Troop to use for camping and training; and, through the chartered organization representative, maintain contact with the Chartering Organization.
+The Troop Committee consists of several positions, or chairs, staffed by adult volunteers. Positions on the Troop Committee include the Troop Committee Chair and the Advancement Chair. The Committee has the responsibility to advise the Scoutmaster and Assistant Scoutmasters; support the youth-led Troop by being the adult volunteers facilitating activities, raise the necessary funds to keep the Troop on a sound financial footing; purchase equipment for the Troop to use for camping and training; and, through the chartered organization representative, maintain contact with the Chartering Organization.
 
 <!-- chapter-end -->
 

@@ -41,7 +41,7 @@ See Attendance for more information about attendance expectations. See Uniforms 
 
 Specifics vary, but a typical meeting looks like this:
 
-Opening Ceremony - The Senior Patrol Leader or his assistant performs the opening.
+Opening Ceremony - The Senior Patrol Leader or their assistant performs the opening.
 
 Skills session - After the opening, Scouts participate in a 30 to 45 minute skill session that is based on the monthly feature led by older Scouts (cold-weather camping, for example) or they participate in merit badge sessions. The skill sessions might be broken down into different groups based on level of experience. Scouts, who are more advanced in rank work on more challenging skills, usually merit badges; newer Scouts concentrate on the basic skills needed to work on advancement toward First Class.
 
@@ -54,7 +54,7 @@ Patrol Time - After the game the Scouts meet with their Patrols. Based upon the 
 
 *Source PDF page 21.*
 
-Closing Ceremony - After the Patrol meetings the Senior Patrol Leader conducts the closing ceremony. The prior weekend's Bottles and Cans sorters report on the condition of the shed and the sorters for the following weekend are reminded of their assignment. Notifications about upcoming trips and activities are also made during this time. The Scoutmaster often takes this opportunity to address the Scouts. After the closing ceremony, the boys clean up the area and they are dismissed. The Senior Patrol Leaders Council led by the SPL meets briefly to review that week's meeting and to ensure that the leadership is prepared for the following meeting.
+Closing Ceremony - After the Patrol meetings the Senior Patrol Leader conducts the closing ceremony. The prior weekend's Bottles and Cans sorters report on the condition of the shed and the sorters for the following weekend are reminded of their assignment. Notifications about upcoming trips and activities are also made during this time. The Scoutmaster often takes this opportunity to address the Scouts. After the closing ceremony, the Scouts clean up the area and are dismissed. The Senior Patrol Leaders Council led by the SPL meets briefly to review that week's meeting and to ensure that the leadership is prepared for the following meeting.
 
 <!-- chapter-end -->
 

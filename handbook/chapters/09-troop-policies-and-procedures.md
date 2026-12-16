@@ -83,7 +83,7 @@ Private electronic communication between an adult leader and a youth must includ
 
 You can write the webmaster at any time to add or remove an email address or to correct an error. Multiple email addresses for a family are fine.
 
-If a Scout or his parents do not have access to email, communications will be sent via regular US Mail.
+If a Scout or their parents or guardians do not have access to email, communications will be sent via regular US Mail.
 
 
 <a id="uniforms"></a>
@@ -276,7 +276,7 @@ Generally speaking, the Quartermaster creates and maintains an inventory of all 
 
 During a campout, adult leaders approve tenting arrangements under [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/), including separate youth/adult and male/female accommodations and the two-year youth age-gap rule, subject to the stated exceptions. When the trip ends, one Scout is given responsibility for the tent and reports the tent number to the Quartermaster or other Scout responsible for the gear on that trip.
 
-The Scout responsible for the tent must bring the tent home, set it up in a dry place (a garage or basement), and inspect it for any damage or missing parts. When aired out and dry, he must sweep the tent clean of any leaves or other debris and then carefully repack it. The tent must be returned to the Quartermaster at the next possible Troop meeting. When returning the tent, the Quartermaster must be advised of any damage that needs to be repaired or of any missing parts. If, upon inspection by the Quartermaster the tent's condition or packing is below standard, the tent will be reassigned to the Scout and he must rectify any issues.
+The Scout responsible for the tent must bring the tent home, set it up in a dry place (a garage or basement), and inspect it for any damage or missing parts. When aired out and dry, they must sweep the tent clean of any leaves or other debris and then carefully repack it. The tent must be returned to the Quartermaster at the next possible Troop meeting. When returning the tent, the Quartermaster must be advised of any damage that needs to be repaired or of any missing parts. If, upon inspection by the Quartermaster the tent's condition or packing is below standard, the tent will be reassigned to the Scout and they must rectify any issues.
 
 
 <a id="page-36"></a>

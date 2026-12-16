@@ -51,9 +51,9 @@ Fitness includes the body, mind, and emotions. Leadership develops through pract
 
 To accomplish these aims, Scouts BSA uses eight methods.
 
-1. Ideals. The ideals of Scouting are spelled out in the Scout Oath, Law, Motto, and Slogan. The scout measures himself against these ideals and continually tries to improve.
+1. Ideals. The ideals of Scouting are spelled out in the Scout Oath, Law, Motto, and Slogan. Scouts measure themselves against these ideals and continually try to improve.
 
-2. Patrols. The patrol method gives Scouts an experience in group living and participating citizenship. It places a certain amount of responsibility on young shoulders and teaches boys how to accept it.
+2. Patrols. The patrol method gives Scouts an experience in group living and participating citizenship. It places a certain amount of responsibility on young shoulders and teaches Scouts how to accept it.
 
 > "The patrol system is not one method in which Scouting for boys can be carried on.\
 > It is the only method.'"
@@ -64,14 +64,14 @@ To accomplish these aims, Scouts BSA uses eight methods.
 
 4. Advancement. Scouting provides a series of surmountable obstacles and steps to overcome them through the advancement method. Scouts plan their advancement and progress at their own pace as they meet each challenge. Recognition helps build self-confidence, self-reliance, and the ability to help others.
 
-5. Adult Association. Boys learn from the example set by their adult leaders. Troop leadership may be male or female, and associations with adults of high character are encouraged at this stage of a young man's development.
+5. Adult Association. Scouts learn from the example set by their adult leaders. Associations with adults of high character are encouraged as Scouts develop.
 
-6. Personal Growth. As Scouts plan their activities and progress toward their goals, they experience personal growth. The Good Turn concept is a major part of the personal growth method of Scouting. Boys grow as they participate in community service projects and do Good Turns for others. The religious emblems program is also a large part of the personal growth method.
+6. Personal Growth. As Scouts plan their activities and progress toward their goals, they experience personal growth. The Good Turn concept is a major part of the personal growth method of Scouting. Scouts grow as they participate in community service projects and do Good Turns for others. The religious emblems program is also a large part of the personal growth method.
 
 7. Leadership Development. Scouts BSA encourages Scouts to learn and practice leadership skills. Every Scout has the opportunity to participate in both shared leadership and total <a id="page-7"></a>
 leadership situations. Understanding leadership helps Scouts accept the leadership roles of others and supports citizenship.
 
-8. Uniform. The uniform makes the Scout Troop visible as a force for good and creates a positive youth image in the community. Wearing the uniform is an action that shows each Scout's commitment to the aims and purposes of Scouting. The uniform gives the Scout identity in a world brotherhood of youth who believe in the same ideals.
+8. Uniform. The uniform makes the Scout Troop visible as a force for good and creates a positive youth image in the community. Wearing the uniform is an action that shows each Scout's commitment to the aims and purposes of Scouting. The uniform gives the Scout identity in a worldwide fellowship of youth who believe in the same ideals.
 
 
 <a id="advancement"></a>
@@ -95,7 +95,7 @@ A number of factors contribute to the success Troop 1 has enjoyed in the past, i
 
 - The right program - We strive to make scouting a safe and fun adventure as well as a learning experience. Camping trips, community service, and high-adventure experiences are examples of activities Scouts and families may enjoy.
 
-- An expectation of excellence - The Scout Oath begins "On my honor, I will do my best..." and that is what Troop 1 expects - a pledge by each Scout to always do his best. The Troop helps make sure he has fun doing it.
+- An expectation of excellence - The Scout Oath begins "On my honor, I will do my best..." and that is what Troop 1 expects - a pledge by each Scout to always do their best. The Troop helps make sure Scouts have fun doing it.
 
 - Strong motivation - The Troop motivates Scouts to grow, mature and do their best with positive encouragement and supported challenges.
 

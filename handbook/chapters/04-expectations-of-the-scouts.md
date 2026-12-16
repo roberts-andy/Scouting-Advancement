@@ -11,7 +11,7 @@
 
 # 4. Expectations of the Scouts
 
-The development of a Scout is a lengthy process and comes about in various ways: from advancing in rank, camping with other Scouts, competing with other Scouts, and from serving in Troop leadership roles. Each of these activities and others contribute to the ongoing development of the Scout's leadership, personality, and character. Throughout his participation in Troop 1, it is expected that each Scout exhibit his evolving leadership and character primarily by his own good example.
+The development of a Scout is a lengthy process and comes about in various ways: from advancing in rank, camping with other Scouts, competing with other Scouts, and from serving in Troop leadership roles. Each of these activities and others contribute to the ongoing development of the Scout's leadership, personality, and character. Throughout participation in Troop 1, each Scout is expected to exhibit evolving leadership and character primarily by their own good example.
 
 The Troop aims to provide a fun, challenging, and rewarding environment in which each Scout can learn, apply new skills, and grow. This section describes expectations for Scouts, adult leaders, and parent participants.
 
@@ -20,7 +20,7 @@ The Troop aims to provide a fun, challenging, and rewarding environment in which
 
 ## Scout Spirit
 
-The essence of expectations for the Scout is Scout Spirit, which is living to the code of conduct set forth in the Scout Law and in the Scout Oath. It is our objective to teach each Scout the meaning of the Scout Law and the Scout Oath as it relates to his everyday life, and to assist him in attaining and promoting Scout Spirit. The Scouting movement is designed to teach values of good citizenship as the Scout develops his duty to God, country, others, and himself. Scouts are expected to demonstrate Scout Spirit in their conduct at all Scouting activities, including Troop Meetings and on Troop outings, and to set the example through their behavior.
+The essence of expectations for the Scout is Scout Spirit, which is living to the code of conduct set forth in the Scout Law and in the Scout Oath. It is our objective to teach each Scout the meaning of the Scout Law and the Scout Oath as it relates to everyday life, and to assist Scouts in attaining and promoting Scout Spirit. The Scouting movement is designed to teach values of good citizenship as Scouts develop their duty to God, country, others, and themselves. Scouts are expected to demonstrate Scout Spirit in their conduct at all Scouting activities, including Troop Meetings and on Troop outings, and to set the example through their behavior.
 
 
 <a id="participation"></a>
@@ -34,7 +34,7 @@ Scouts are encouraged to participate in troop meetings, campouts, service projec
 
 ## Advancement
 
-For a Scout to benefit from the Scouting Experience, he must grow, learn, and mature. Advancement is an indication of a Scout's progress in the Troop and his evolving maturity and leadership. Advancement requirements are to be performed by the Scout, with guidance from older Scouts and adult leaders. Parents must refrain from attempting to do the work for the Scout. Advancement is not always all fun and requires some real work from the Scout for him to progress. Occasionally, it requires him to do something he would rather not do, such as speak before a group or assume a burdensome responsibility. Nonetheless, we expect that the Scout will accept the challenge of advancement and progress in rank throughout his involvement in Scouting.
+For Scouts to benefit from the Scouting Experience, they must grow, learn, and mature. Advancement is an indication of a Scout's progress in the Troop and evolving maturity and leadership. Advancement requirements are to be performed by the Scout, with guidance from older Scouts and adult leaders. Parents must refrain from attempting to do the work for the Scout. Advancement is not always all fun and requires some real work for Scouts to progress. Occasionally, it requires a Scout to do something they would rather not do, such as speak before a group or assume a burdensome responsibility. Nonetheless, we expect that Scouts will accept the challenge of advancement and progress in rank throughout their involvement in Scouting.
 
 
 <a id="page-19"></a>
@@ -57,7 +57,7 @@ To help further leadership skills, the Scout might be selected to participate in
 
 ## Service
 
-Much of the essence of the Scout Oath has to do with service... service to others, to country, to community, and to our environment. Service is essential to a Scout's advancement and it is also an essential element of Scout Spirit and the greater Scouting program. Each Scout is expected to support the Troop and his fellow Scouts in planned and supervised service projects on a regular basis.
+Much of the essence of the Scout Oath has to do with service... service to others, to country, to community, and to our environment. Service is essential to a Scout's advancement and it is also an essential element of Scout Spirit and the greater Scouting program. Each Scout is expected to support the Troop and fellow Scouts in planned and supervised service projects on a regular basis.
 
 Certain ranks and merit badges require service. Follow the specific requirement and its approval provisions; consult the Scoutmaster or merit badge counselor before planning a project.
 

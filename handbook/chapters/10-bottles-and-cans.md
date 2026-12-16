@@ -33,7 +33,7 @@ Before heading to the shed:
 
 - Give the other member of the sorting team a call to confirm attendance and arrange a time to meet. The 2013 schedule assigned two or three Scouts and recommended sorting Saturday afternoon; ask the coordinator about current assignments and access.
 
-- If you cannot attend, it is the Scout's responsibility to find a replacement in advance of his sorting date and to trade with another Scout. This trade is to be communicated in advance to the Bottles and Cans Coordinator.
+- If you cannot attend, it is the Scout's responsibility to find a replacement in advance of their sorting date and to trade with another Scout. This trade is to be communicated in advance to the Bottles and Cans Coordinator.
 
 - Ensure that at least two registered adult leaders age 21 or older supervise the activity; parents alone do not automatically satisfy this requirement. Apply the female-leader rule when applicable and follow [Scouting's Barriers to Abuse](https://www.scouting.org/health-and-safety/gss/gss01/). Adults should plan for broken glass and emergencies.
 
@@ -132,7 +132,7 @@ Your sorting team can come when it wants, but you need to stay until the job is 
 
 The 2013 handbook described sorting after public hours or on Sunday with troop permission. Confirm current access and any after-hours permission with the town and troop coordinator before making plans; see [town hours](https://www.bolton-ma.gov/Directory.aspx?did=36).
 
-One approach that seldom works is for the team to work separately (one member/parent in the morning, another member/parent in the afternoon) as it is difficult to anticipate, for the morning crew, how many bottles and cans were left during the week (the Transfer Station is open on Wednesday and Friday), or, for the afternoon crew, how many bottles and cans came after the morning crew left or will come during his shift. The Troop strongly discourages separate sorting and it also discourages parents subbing for their Scouts, although parents may assist with the sorting.
+One approach that seldom works is for the team to work separately (one member/parent in the morning, another member/parent in the afternoon) as it is difficult to anticipate, for the morning crew, how many bottles and cans were left during the week (the Transfer Station is open on Wednesday and Friday), or, for the afternoon crew, how many bottles and cans came after the morning crew left or will come during their shift. The Troop strongly discourages separate sorting and it also discourages parents subbing for their Scouts, although parents may assist with the sorting.
 
 The bottom line is to work as a team and confirm the current schedule and access arrangements with the coordinator.
 
