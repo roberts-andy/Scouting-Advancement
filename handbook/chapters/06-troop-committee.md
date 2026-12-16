@@ -40,7 +40,7 @@ The Troop Committee is made up of:
 
 - Webmaster
 
-The Committee meets the last Sunday of each month in Davis Hall of the First Parish of Bolton. The agenda for all Committee meetings is prepared by its elected Chairman and is e-mailed to the Committee members in advance of each meeting. Following the meeting, minutes of the meeting are also e-mailed to the committee and ultimately posted on the Troop website.
+The Committee meets on the first Sunday of each month at 7:00 PM in Davis Hall at First Parish of Bolton. The 2013 handbook described the chair as elected and said the chair emailed agendas in advance and minutes were emailed and posted on the Troop website. Confirm the current chair selection and agenda and minutes distribution.
 
 
 <a id="new-members-welcome"></a>

@@ -199,7 +199,7 @@ def check():
         "03-troop-organization": ["Quinapoxet District, Heart of New England Council", "Scout Life", "First Parish of Bolton is Troop 1's chartered organization"],
         "04-expectations-of-the-scouts": ["assistant patrol leader is not", "alternative does not apply to Eagle", "Scouts develop their duty to God", "ILST helps Scouts understand their troop leadership roles", "national prerequisite for Scouts BSA members attending NYLT"],
         "05-troop-meetings": ["Scouts should also bring their Scouts BSA Handbook", "each Tuesday during the school year from 7 PM to 8:30 PM in Davis Hall", "cancelled if schools are closed for a holiday or due to inclement weather", "visitors interested in learning more about the troop", "the Scouts clean up the area"],
-        "06-troop-committee": ["Safeguarding Youth training", "annually"],
+        "06-troop-committee": ["Safeguarding Youth training", "annually", "The Committee meets on the first Sunday of each month at 7:00 PM in Davis Hall at First Parish of Bolton", "Confirm the current chair selection and agenda and minutes distribution"],
         "07-scout-advancement": ["Scout rank does not require one", "not a retest", "review their progress"],
         "08-troop-administration": ["more than 72 hours", "prohibits youth drivers", "4.2.1.2", "whose Scout needs assistance with activity fees or required gear", "All inquiries are kept in strict confidence", "Current trip fees, payment arrangements, subsidies, and refunds remain to be confirmed", "registered female adult leader"],
         "09-troop-policies-and-procedures": ["Scout spirit is not measured by counting attendance", "two-year youth age-gap rule"],
@@ -212,6 +212,9 @@ def check():
         text = " ".join("".join(part) for part in document.pages.values())
         for phrase in phrases:
             assert phrase in text, f"{name}: revised content missing: {phrase}"
+    committee = (CHAPTERS / "06-troop-committee.md").read_text(encoding="utf-8")
+    assert "The Committee meets on the first Sunday of each month at 7:00 PM in Davis Hall" in committee
+    assert "The Committee meets the last Sunday" not in committee
     uniform_phrases = {
         "05-troop-meetings": [
             "The 2013 handbook also described the following uniform details, which need confirmation",
