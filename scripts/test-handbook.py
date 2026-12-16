@@ -27,9 +27,13 @@ class Document(HTMLParser):
         self.chapter_links = []
         self.section_links = []
         self.home_links = []
+        self.site_links = []
+        self.in_site_nav = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "nav" and "app-nav" in attrs.get("class", "").split():
+            self.in_site_nav = True
         if "id" in attrs:
             self.ids.append(attrs["id"])
             if re.fullmatch(r"page-\d+", attrs["id"]):
@@ -40,6 +44,8 @@ class Document(HTMLParser):
             if key in attrs:
                 self.links.append(attrs[key])
         if tag == "a":
+            if self.in_site_nav:
+                self.site_links.append(attrs)
             classes = attrs.get("class", "").split()
             if "chapter-link" in classes:
                 self.chapter_links.append(attrs)
@@ -51,6 +57,10 @@ class Document(HTMLParser):
             self.heading_counts[tag] += 1
         self.tables += tag == "table"
         self.image_count += tag == "img"
+
+    def handle_endtag(self, tag):
+        if tag == "nav":
+            self.in_site_nav = False
 
     def handle_data(self, data):
         if self.page is not None:
@@ -172,6 +182,28 @@ def check():
             assert html_files[index + 2].name in links, f"Missing next link in {path.name}"
     assert 'href="handbook/"' in (ROOT / "index.html").read_text(encoding="utf-8")
 
+    site_pages = [
+        (ROOT / "index.html", ""),
+        (ROOT / "boards-of-review" / "index.html", "boards-of-review/"),
+        (ROOT / "advancement" / "index.html", "advancement/"),
+    ] + [(path, "handbook/") for path in html_files]
+    expected_routes = [PREFIX, PREFIX + "handbook/", PREFIX + "boards-of-review/", PREFIX + "advancement/"]
+    for path, current_route in site_pages:
+        doc = documents.get(path) or Document()
+        if path not in documents:
+            doc.feed(path.read_text(encoding="utf-8"))
+        base = "https://example.test" + PREFIX + path.relative_to(ROOT).as_posix()
+        routes = [urlsplit(urljoin(base, link["href"])).path.removesuffix("index.html") for link in doc.site_links]
+        assert routes == expected_routes, f"{path}: site navigation routes differ"
+        current = [link for link in doc.site_links if link.get("aria-current") == "page"]
+        assert len(current) == 1 and routes[doc.site_links.index(current[0])] == PREFIX + current_route, (
+            f"{path}: incorrect current site section"
+        )
+        assert any(urlsplit(urljoin(base, link)).path == PREFIX + "assets/site.css" for link in doc.links), (
+            f"{path}: shared stylesheet missing"
+        )
+        check_links(path, [link["href"] for link in doc.site_links], documents)
+
     # Validate links in the Markdown source as well as in the generated site.
     markdown_paths = [HANDBOOK / "README.md"] + markdown_files
     markdown_docs = {}
@@ -185,6 +217,7 @@ def check():
         links = re.findall(r"\]\(([^)]+)\)", text)
         check_links(path, links, markdown_docs)
     print("PASS: chapter contents, previous/next navigation, and HTML/Markdown links.")
+    print("PASS: shared site navigation and stylesheet on every page.")
     print("PASS: PDF checksum, heading structure, survey tables, and cover image.")
 
 

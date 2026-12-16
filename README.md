@@ -39,12 +39,18 @@ JavaScript libraries, Jekyll theme, or external assets. The HTML template lives 
 `scripts/handbook-template.html`; the chapter sidebar is generated from the
 contents in `handbook/README.md`. JavaScript enhances the responsive menu and
 current-section indicator; links and the expanded menu still work without it.
-Existing site sections are unchanged.
+The shared visual theme for the homepage and all sections lives in
+`assets/site.css`. The handbook's reading and chapter navigation styles live in
+`handbook/assets/handbook.css`.
 
 The handbook navigation and link presentation are adapted from the
 [IQP Writing Guide](https://github.com/ProfRobertsWPI/iqp), which is dedicated
 to the public domain under [CC0 1.0](https://github.com/ProfRobertsWPI/iqp/blob/main/LICENSE).
 No guide text or institutional branding is reused.
+
+The site's blue navigation, neutral workspace, and panel styling are inspired by
+public [Scoutbook Plus help screenshots](https://help.scoutbook.scouting.org/knowledge-base/getting-a-unit-started-in-scoutbook/).
+No Scoutbook logos or branding are used.
 
 For a local preview with Python:
 

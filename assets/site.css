@@ -1,0 +1,97 @@
+:root {
+  --cp-bg: #ededed;
+  --cp-bg-elevated: #f5f6f7;
+  --cp-surface: #fff;
+  --cp-surface-soft: #f3f5f7;
+  --cp-border: #d4d9de;
+  --cp-border-strong: #8b98a4;
+  --cp-text: #26333e;
+  --cp-text-muted: #465563;
+  --cp-text-soft: #526170;
+  --cp-accent: #0069c7;
+  --cp-accent-hover: #0054a0;
+  --cp-accent-soft: #e8f3fd;
+  --cp-accent-fg: #fff;
+  --cp-link: #005da9;
+  --cp-shadow: 0 2px 5px rgba(21, 39, 55, .1);
+  --cp-panel-strong: #fff;
+}
+html[data-theme="dark"] {
+  --cp-bg: #17212b;
+  --cp-bg-elevated: #1d2b37;
+  --cp-surface: #23323e;
+  --cp-surface-soft: #2b3c49;
+  --cp-border: #506273;
+  --cp-border-strong: #8193a3;
+  --cp-text: #f0f5f8;
+  --cp-text-muted: #d0dde6;
+  --cp-text-soft: #bfced9;
+  --cp-accent: #93caff;
+  --cp-accent-hover: #b7dcff;
+  --cp-accent-soft: #314e65;
+  --cp-accent-fg: #102434;
+  --cp-link: #9bd0ff;
+  --cp-shadow: 0 2px 6px rgba(0, 0, 0, .3);
+  --cp-panel-strong: #23323e;
+}
+.app-header {
+  background: #063e79;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .16);
+}
+.app-header-inner {
+  max-width: 1180px;
+  min-height: 3.75rem;
+  margin: 0 auto;
+  padding: .5rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem 1.5rem;
+}
+.app-brand {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.app-brand:hover { color: #fff; text-decoration: underline; }
+.app-nav { display: flex; flex-wrap: wrap; gap: .15rem; }
+.app-nav a {
+  display: block;
+  padding: .45rem .65rem;
+  border-radius: .25rem;
+  color: #fff;
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.app-nav a:hover, .app-nav a[aria-current] { background: rgba(255, 255, 255, .18); color: #fff; }
+:focus-visible { outline: 3px solid var(--cp-link); outline-offset: 3px; }
+.app-header :focus-visible { outline-color: #fff; }
+.page .hero, .page .card, .page .content, .page .guide, .page .sidebar {
+  border-radius: .375rem;
+}
+.page .hero { padding: 1.5rem; }
+.page .hero h1 { font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: 1.2; color: var(--cp-text); }
+.page .hero p { margin-top: .75rem; font-size: 1rem; }
+.page .hero .section-context { color: var(--cp-link); font-size: .9rem; font-weight: 600; }
+.page .card { min-height: 0; }
+.page .card h2 { color: var(--cp-link); font-size: 1.2rem; }
+.page .card:hover { background: var(--cp-surface); }
+.page .card[href]:hover { background: var(--cp-accent-soft); }
+.page .button, .page button.rank-button, .page select, .page .folder-links a, .page .tag { border-radius: .25rem; }
+.page .note, .page .callout { border: 1px solid var(--cp-border); }
+.page .content, .page .guide { min-width: 0; overflow-wrap: break-word; }
+.page .content table, .page .guide-content table { display: block; max-width: 100%; overflow-x: auto; }
+@media (max-width: 600px) {
+  .app-header-inner { padding: .6rem 1rem; }
+  .app-nav { width: 100%; }
+  .app-nav a { padding: .4rem .5rem; }
+  .page { padding: 1rem 1rem 3rem; }
+  .page .hero, .page .content, .page .guide { padding: 1.25rem; }
+}
+@media print {
+  .app-header { display: none; }
+}
