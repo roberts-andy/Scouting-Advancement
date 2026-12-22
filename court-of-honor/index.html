@@ -67,6 +67,28 @@
             <input id="location" type="text" placeholder="Optional">
           </div>
         </div>
+        <fieldset class="ceremony-details">
+          <legend>Optional script details</legend>
+          <p>Leave any section blank if it will be provided separately.</p>
+          <div class="detail-fields">
+            <div class="field">
+              <label for="guests">Special guests</label>
+              <textarea id="guests" rows="4" placeholder="Names and introductions"></textarea>
+            </div>
+            <div class="field">
+              <label for="invocation">Invocation</label>
+              <textarea id="invocation" rows="4" placeholder="Speaker, wording, or other details"></textarea>
+            </div>
+            <div class="field">
+              <label for="announcements">Announcements</label>
+              <textarea id="announcements" rows="4" placeholder="Announcements to include"></textarea>
+            </div>
+            <div class="field">
+              <label for="scoutmaster-minute">Scoutmaster minute</label>
+              <textarea id="scoutmaster-minute" rows="4" placeholder="Speaker or remarks"></textarea>
+            </div>
+          </div>
+        </fieldset>
         <button type="submit">Generate resources</button>
       </form>
       <p id="status" role="status" aria-live="polite"></p>

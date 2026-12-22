@@ -100,7 +100,11 @@ function createScript(records, details) {
   add(root, "p", "[Color guard: post the colors. Lead the Pledge of Allegiance, Scout Oath, Scout Law, and Outdoor Code as appropriate. Invite Scouts to be seated.]", "direction");
   add(root, "h3", "Welcome and introductions");
   add(root, "p", "Welcome, Scouts, families, leaders, and guests to our court of honor. Tonight we recognize the achievements and service of our Scouts.");
-  add(root, "p", "[Welcome guests, arrange an invocation if desired, and introduce the Scoutmasters.]", "direction");
+  add(root, "h3", "Special guests");
+  add(root, "p", details.guests || "[Welcome special guests, if applicable.]", details.guests ? "entered-text" : "direction");
+  add(root, "h3", "Invocation");
+  add(root, "p", details.invocation || "[Invocation, if applicable; details may be provided separately.]", details.invocation ? "entered-text" : "direction");
+  add(root, "p", "[Introduce the Scoutmasters.]", "direction");
   for (const group of ["Merit badges", "Awards and other recognitions", "Rank advancements"]) {
     const selected = records.filter(record => category(record.type) === group);
     if (!selected.length) continue;
@@ -119,8 +123,10 @@ function createScript(records, details) {
       add(list, "li", `${name}: ${recognitions.join("; ")}`);
     });
   }
-  add(root, "h3", "Announcements and Scoutmaster minute");
-  add(root, "p", "[Add troop announcements and invite the Scoutmaster to speak.]", "direction");
+  add(root, "h3", "Announcements");
+  add(root, "p", details.announcements || "[Announcements, if applicable; details may be provided separately.]", details.announcements ? "entered-text" : "direction");
+  add(root, "h3", "Scoutmaster minute");
+  add(root, "p", details.scoutmasterMinute || "[Invite the Scoutmaster to speak; remarks may be provided separately.]", details.scoutmasterMinute ? "entered-text" : "direction");
   add(root, "h3", "Closing ceremony");
   add(root, "p", "Congratulations to all of our Scouts, and thank you to the families and leaders who support them.");
   add(root, "p", "[Arrange a benediction if desired, retire the colors, and dismiss the assembly.]", "direction");
@@ -210,7 +216,11 @@ form.addEventListener("submit", async event => {
     const details = {
       unit: document.getElementById("unit").value.trim(),
       date: rawDate ? new Intl.DateTimeFormat(undefined, { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${rawDate}T00:00:00Z`)) : "",
-      location: document.getElementById("location").value.trim()
+      location: document.getElementById("location").value.trim(),
+      guests: document.getElementById("guests").value.trim(),
+      invocation: document.getElementById("invocation").value.trim(),
+      announcements: document.getElementById("announcements").value.trim(),
+      scoutmasterMinute: document.getElementById("scoutmaster-minute").value.trim()
     };
     document.getElementById("script").replaceChildren(createScript(records, details));
     document.getElementById("shopping").replaceChildren(createShopping(records));

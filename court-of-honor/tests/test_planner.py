@@ -126,6 +126,30 @@ class PlannerTests(unittest.TestCase):
         expect(self.page.locator("#script")).to_be_hidden()
         expect(self.page.locator("#shopping")).to_be_hidden()
 
+    def test_optional_details_appear_in_printable_script(self):
+        self.page.get_by_label("Special guests").fill("Guest One\nGuest Two")
+        self.page.get_by_label("Invocation").fill("Led by <speaker>\nA moment of reflection")
+        self.page.get_by_label("Announcements").fill("Summer camp registration")
+        self.page.get_by_label("Scoutmaster minute").fill("Thoughts on service")
+        self.upload("Name,Type,Recognition\nAlex Example,Rank,Scout\n")
+        script = self.page.locator("#script")
+        for heading, content in (
+            ("Special guests", "Guest One\nGuest Two"),
+            ("Invocation", "Led by <speaker>\nA moment of reflection"),
+            ("Announcements", "Summer camp registration"),
+            ("Scoutmaster minute", "Thoughts on service"),
+        ):
+            section = script.get_by_role("heading", name=heading, exact=True)
+            paragraph = section.locator("xpath=following-sibling::p[1]")
+            self.assertEqual(paragraph.text_content(), content)
+            self.assertEqual(paragraph.evaluate("e => getComputedStyle(e).whiteSpace"), "pre-wrap")
+        self.assertEqual(script.locator("speaker").count(), 0)
+        self.page.evaluate("window.print = () => {}")
+        self.page.get_by_role("button", name="Print script").click()
+        self.page.emulate_media(media="print")
+        expect(script).to_contain_text("Summer camp registration")
+        expect(self.page.locator("#shopping")).to_be_hidden()
+
 
 if __name__ == "__main__":
     unittest.main()
