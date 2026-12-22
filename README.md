@@ -3,6 +3,23 @@
 Parent and counselor resources, with a revised edition of the
 **Bolton Troop 1 Handbook: A Guide for Scouts and Parents**, based on its September 2013 edition.
 
+## Court of honor planner
+
+[Open the planner](court-of-honor/). Upload a Scoutbook troop recognition report
+CSV with `Name`, `Type`, and `Recognition` columns, then generate an editable,
+printable ceremony script, shopping list, and setup instructions. The individual recognition rows
+are used; the report's summary section is ignored. Uploads are processed locally
+in the browser and are not saved or sent by the page. Printed pages and saved
+PDFs contain Scout information.
+
+Review the draft and counts against official records. Card quantities are
+estimates: confirm the correct pocket certificates or recognition cards,
+availability, and purchase requirements for each recognition with the Scout
+Shop. The script is a starting point for the troop's own ceremony; edits are
+replaced when resources are generated again. For bag order, names without a
+comma are sorted using their final word as the surname (excluding common
+suffixes); check compound surnames and duplicate names against troop records.
+
 ## Converted handbook
 
 - [Read the site](handbook/index.html)

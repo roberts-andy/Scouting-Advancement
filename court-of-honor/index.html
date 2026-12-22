@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Court of Honor Planner</title>
+  <script>
+    const theme = new URLSearchParams(location.search).get("clawpilotTheme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = theme;
+  </script>
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="planner.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <a class="app-brand" href="../">Scouting Advancement</a>
+      <nav class="app-nav" aria-label="Site sections">
+        <a href="../">Home</a>
+        <a href="../handbook/">Handbook</a>
+        <a href="../boards-of-review/">Boards of Review</a>
+        <a href="../advancement/">Merit Badges</a>
+        <a href="./" aria-current="page">Court of Honor</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <section class="panel intro">
+      <p class="eyebrow">Advancement coordinator toolkit</p>
+      <h1>Court of Honor Planner</h1>
+      <p>Turn a troop recognition report into a ceremony script, shopping list, and setup instructions. Review them against your advancement records before the ceremony.</p>
+      <p class="privacy"><strong>Private by design:</strong> Your CSV is processed in this browser and is not uploaded or saved by this page. Printed pages and saved PDFs may contain Scout names.</p>
+    </section>
+
+    <section class="panel controls">
+      <h2>Plan your ceremony</h2>
+      <details class="report-instructions">
+        <summary>How to download the recognition report</summary>
+        <ol>
+          <li>Log in to Scoutbook Plus and select <strong>Troop Recognition Report</strong>.</li>
+          <li>Set the start date to the date of the last court of honor and the end date to the current date.</li>
+          <li>Select <strong>Include Awarded Within Date Range</strong>, <strong>Include Not-Awarded Regardless of Date Range</strong>, and <strong>Include Data for Current Members Only</strong>.</li>
+          <li>Under <strong>Sort By</strong>, select <strong>Name</strong>.</li>
+          <li>Select <strong>CSV</strong> to download the report, then choose that file below.</li>
+        </ol>
+        <p>The report can include recognitions already awarded and unawarded recognitions outside the date range. Review the report and generated counts against troop records before presenting or purchasing items.</p>
+      </details>
+      <form id="planner-form">
+        <div class="fields">
+          <div class="field file-field">
+            <label for="report">Recognition report CSV <span aria-hidden="true">*</span></label>
+            <input id="report" type="file" accept=".csv,text/csv" required aria-describedby="report-help">
+            <small id="report-help">Use a Scoutbook troop recognition report with Name, Type, and Recognition columns. Its summary section is not imported.</small>
+          </div>
+          <div class="field">
+            <label for="unit">Unit name</label>
+            <input id="unit" type="text" placeholder="e.g., Troop 1">
+          </div>
+          <div class="field">
+            <label for="date">Ceremony date</label>
+            <input id="date" type="date">
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <input id="location" type="text" placeholder="Optional">
+          </div>
+        </div>
+        <button type="submit">Generate resources</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+      <div id="warnings" role="alert"></div>
+    </section>
+
+    <section id="results" hidden>
+      <div class="panel result-actions">
+        <div>
+          <h2>Your resources</h2>
+          <p>Click the script to edit it before printing. Generating again replaces those edits.</p>
+        </div>
+        <div class="buttons">
+          <button type="button" id="print-script">Print script</button>
+          <button type="button" id="print-shopping" class="secondary">Print shopping list</button>
+          <button type="button" id="print-setup" class="secondary">Print setup instructions</button>
+        </div>
+      </div>
+      <article id="script" class="paper" role="textbox" aria-multiline="true" aria-label="Editable ceremony script" contenteditable="true" spellcheck="true" tabindex="0"></article>
+      <article id="shopping" class="paper" aria-label="Shopping list"></article>
+      <article id="setup" class="paper" aria-label="Setup instructions"></article>
+    </section>
+  </main>
+</body>
+</html>
