@@ -43,6 +43,7 @@ class PlannerTests(unittest.TestCase):
         self.page.keyboard.press("Enter")
         expect(instructions).to_have_attribute("open", "")
         expect(instructions).to_contain_text("Include Not-Awarded Regardless of Date Range")
+        expect(instructions).not_to_contain_text("Include Awarded Within Date Range")
         expect(instructions).to_contain_text("last court of honor")
         summary.click()
         self.assertIsNone(instructions.get_attribute("open"))
