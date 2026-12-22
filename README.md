@@ -12,6 +12,9 @@ are used; the report's summary section is ignored. Uploads are processed locally
 in the browser and are not saved or sent by the page. Printed pages and saved
 PDFs contain Scout information.
 
+The unit, location, and ceremony date default to Troop 1 Bolton, David Hall,
+and the current local date; each can be changed before generating a script.
+
 Review the draft and counts against official records. Card quantities are
 estimates: confirm the correct pocket certificates or recognition cards,
 availability, and purchase requirements for each recognition with the Scout
