@@ -65,6 +65,8 @@ When I was looking at some other information on the troop website, I saw that ou
 
 [Troop policy handbook](https://roberts-andy.github.io/Scouting-Advancement/handbook/)
 
+[2013 handbook (original PDF)](https://troopwebhost.blob.core.windows.net/troop1botlon/201721921461731416914554449.pdf)
+
 I kept an audit log of all the changes that we made, included links back to scouting.org and other sites to make sure the next leaders know where to find relevant information. I have tried to keep working as static as possible, pointing back to authoritative resources so the handbook will have less year-to-year change. 
 
 ### Who benefited from these efforts?
