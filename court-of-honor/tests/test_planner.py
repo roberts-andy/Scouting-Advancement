@@ -151,6 +151,19 @@ class PlannerTests(unittest.TestCase):
         expect(script).to_contain_text("Summer camp registration")
         expect(self.page.locator("#shopping")).to_be_hidden()
 
+    def test_optional_fields_fill_their_columns(self):
+        for width in (360, 1200):
+            self.page.set_viewport_size({"width": width, "height": 900})
+            for field in self.page.locator(".detail-fields textarea").all():
+                dimensions = field.evaluate("""element => ({
+                    box: element.getBoundingClientRect().width,
+                    container: element.parentElement.getBoundingClientRect().width
+                })""")
+                self.assertAlmostEqual(dimensions["box"], dimensions["container"], delta=1)
+            self.assertTrue(self.page.evaluate(
+                "document.documentElement.scrollWidth <= window.innerWidth"
+            ))
+
 
 if __name__ == "__main__":
     unittest.main()
