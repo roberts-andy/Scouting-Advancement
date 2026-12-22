@@ -22,7 +22,7 @@ I will support Scout advancement and troop communication by serving as a merit b
 |Course / Patrol|N1-230-25 / \[Patrol]|
 |Ticket start date|October 15, 2025|
 |Target completion date|April 15, 2027|
-|Ticket counselor|Lois Horron|
+| Ticket counselor | Lois Horton |
 |Primary beneficiaries|Scouts, troop parents, youth and adult leaders, and future troop volunteers|
 
 ## 
@@ -75,9 +75,9 @@ This came about when we were scrambing last minute for a script (partly my fault
 * How did the updated handbook and website migration proposal support troop communication?
 When I was looking at some other information on the troop website, I saw that our posted policy handbook was grossly out of date (last updated in 2013.) I have moved the policy handbook out of the locked PDF version, and into a set of markdown files that are more easily editable - and can be presented easily as HTML. I have posted a draft of the new handbook at: 
 
-  [Troop policy handbook](https://roberts-andy.github.io/Scouting-Advancement/handbook/)
+        [Troop policy handbook](https://roberts-andy.github.io/Scouting-Advancement/handbook/)
 
-    I kept an audit log of all the changes that we made, included links back to scouting.org and other sites to make sure the next leaders know where to find relevant information. I have tried to keep working as static as possible, pointing back to authoritative resources so the handbook will have less year-to-year change. 
+I kept an audit log of all the changes that we made, included links back to scouting.org and other sites to make sure the next leaders know where to find relevant information. I have tried to keep working as static as possible, pointing back to authoritative resources so the handbook will have less year-to-year change. 
 
 - Who benefited from these efforts?
 Most of these changes benefitted Troop 1 Bolton leadership and parents.The merit badge counseling is a benefit to the Troop's scouts and potentially other scouts who I work with in the future. 
