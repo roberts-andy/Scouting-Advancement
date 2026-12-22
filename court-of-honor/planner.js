@@ -193,6 +193,12 @@ const results = document.getElementById("results");
 const status = document.getElementById("status");
 const warnings = document.getElementById("warnings");
 let generation = 0;
+const today = new Date();
+document.getElementById("date").value = [
+  today.getFullYear(),
+  String(today.getMonth() + 1).padStart(2, "0"),
+  String(today.getDate()).padStart(2, "0")
+].join("-");
 
 form.addEventListener("input", () => {
   generation++;

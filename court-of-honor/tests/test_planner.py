@@ -1,6 +1,7 @@
 """Browser checks for the court of honor planner."""
 
 from pathlib import Path
+from datetime import datetime, timezone
 import unittest
 
 from playwright.sync_api import expect, sync_playwright
@@ -47,6 +48,30 @@ class PlannerTests(unittest.TestCase):
         expect(instructions).to_contain_text("last court of honor")
         summary.click()
         self.assertIsNone(instructions.get_attribute("open"))
+
+    def test_editable_defaults_use_current_local_date(self):
+        context = self.browser.new_context(timezone_id="America/Los_Angeles")
+        page = context.new_page()
+        try:
+            page.clock.set_fixed_time(datetime(2026, 1, 1, 2, 30, tzinfo=timezone.utc))
+            page.goto(PAGE)
+            expect(page.get_by_label("Unit name")).to_have_value("Troop 1 Bolton")
+            expect(page.get_by_label("Location")).to_have_value("David Hall")
+            expect(page.get_by_label("Ceremony date")).to_have_value("2025-12-31")
+            page.get_by_label("Unit name").fill("Troop 2")
+            page.get_by_label("Location").fill("Community Center")
+            page.get_by_label("Ceremony date").fill("2026-02-01")
+            page.locator("#report").set_input_files({
+                "name": "report.csv",
+                "mimeType": "text/csv",
+                "buffer": b"Name,Type,Recognition\nAlex Example,Rank,Scout\n",
+            })
+            page.get_by_role("button", name="Generate resources").click()
+            expect(page.locator("#script .subtitle")).to_have_text(
+                "Troop 2 | February 1, 2026 | Community Center"
+            )
+        finally:
+            context.close()
 
     def test_import_counts_quoted_fields_and_summary(self):
         self.upload(
