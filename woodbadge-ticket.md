@@ -68,7 +68,9 @@ Initial feedback from parents who are attending their first boards of review ind
 
 * How did the court of honor and reusable script creation tool benefit the troop?
 This came about when we were scrambing last minute for a script (partly my fault) -it was not clear who was responsible for the script, what needed to go in it, what format the data needed to be in for an easy script creation. Our ceremony in the spring will be the first test of the script and the checklist. 
-[Court of honor planner](https://roberts-andy.github.io/Scouting-Advancement/court-of-honor/)
+
+
+  [Court of honor planner](https://roberts-andy.github.io/Scouting-Advancement/court-of-honor/)
 
 * How did the updated handbook and website migration proposal support troop communication?
 When I was looking at some other information on the troop website, I saw that our posted policy handbook was grossly out of date (last updated in 2013.) I have moved the policy handbook out of the locked PDF version, and into a set of markdown files that are more easily editable - and can be presented easily as HTML. I have posted a draft of the new handbook at: 

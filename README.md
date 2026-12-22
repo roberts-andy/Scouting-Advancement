@@ -16,7 +16,9 @@ Review the draft and counts against official records. Card quantities are
 estimates: confirm the correct pocket certificates or recognition cards,
 availability, and purchase requirements for each recognition with the Scout
 Shop. The script is a starting point for the troop's own ceremony; edits are
-replaced when resources are generated again. For bag order, names without a
+replaced when resources are generated again. Special guests, invocation,
+announcements, and Scoutmaster minute details can be added to the script or
+provided separately. For bag order, names without a
 comma are sorted using their final word as the surname (excluding common
 suffixes); check compound surnames and duplicate names against troop records.
 
